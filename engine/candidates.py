@@ -1,6 +1,7 @@
 """The creator proposes words; code decides which ones are allowed."""
 import logging
 import re
+import unicodedata
 from collections import Counter
 
 import llm
@@ -11,7 +12,9 @@ log = logging.getLogger("candidates")
 SYSTEM = """You write news crossword clues. Use only the numbered articles.
 Answers are single English words or well-known names, 3-9 letters, no spaces or hyphens.
 Use a person's name only if a general reader would recognise it.
-Never write a clue that gives a first name and asks for the surname.
+When the answer is part of a person's name, the clue must ask for the "surname" or the
+"first name" in those words, and must not contain any other part of that name.
+Every clue must read as a clear question or description, even to someone new to the story.
 A clue must point to exactly one answer and must not contain it or a form of it.
 `evidence` is one sentence or headline copied exactly from that article, containing the answer.
 `difficulty` is easy, medium or hard. Prefer fun, concrete answers over dull ones.
@@ -19,11 +22,37 @@ Reply as JSON: {"candidates":[{"answer","clue","article","evidence","difficulty"
 
 CHECK_SYSTEM = """You review crossword clues against their evidence.
 Reject only clues that are ambiguous, misleading or not supported by the evidence.
+Also reject a clue for part of a person's name if it does not say "surname" or "first name",
+or if it contains another part of that name.
 Reply as JSON: {"reject":[{"index","reason"}]}"""
 
 
 def _squash(text: str) -> str:
     return " ".join(words_in(text))
+
+
+# capitalised words that can sit beside a name without being part of it
+NOT_NAMES = {"THE", "AN", "IN", "ON", "AT", "AS", "BUT", "AND", "FOR", "AFTER", "WHEN",
+             "WHILE", "MR", "MRS", "MS", "DR", "SIR", "PRIME", "PRESIDENT", "MINISTER"}
+
+
+def gives_other_name(answer: str, clue: str, evidence: str) -> bool:
+    """True if the clue contains a capitalised word that sits right beside the answer in
+    the evidence, such as "Sam" for ALTMAN."""
+    plain = unicodedata.normalize("NFKD", evidence).encode("ascii", "ignore").decode()
+    tokens = re.findall(r"[A-Za-z]+|[^A-Za-z\s]+", plain)  # punctuation separates names
+    clue_words = set(words_in(clue))
+    for i, token in enumerate(tokens):
+        if token.upper() != answer or not token[0].isupper():
+            continue
+        for j in (i - 1, i + 1):
+            if not 0 <= j < len(tokens):
+                continue
+            near = tokens[j]
+            if (len(near) > 1 and near[0].isupper() and near.upper() not in NOT_NAMES
+                    and near.upper() in clue_words):
+                return True
+    return False
 
 
 def check(raw: dict, articles: list[dict], day: str, taken: set[str]) -> tuple[dict | None, str]:
@@ -54,6 +83,8 @@ def check(raw: dict, articles: list[dict], day: str, taken: set[str]) -> tuple[d
         return None, "evidence not found in article"
     if answer not in words_in(evidence):
         return None, "answer is not a whole word in the evidence"
+    if gives_other_name(answer, clue, evidence):
+        return None, "clue gives the other part of the name"
     difficulty = raw.get("difficulty")
     return {
         "answer": answer, "clue": clue, "evidence": evidence, "article": number,

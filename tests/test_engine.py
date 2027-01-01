@@ -74,6 +74,15 @@ class CandidateTests(unittest.TestCase):
         self.assertIn("whole word", self.reason(answer="WICK"))
         self.assertIn("3-9", self.reason(answer="AB"))
 
+    def test_other_part_of_name_is_rejected(self):
+        gives = candidates.gives_other_name
+        evidence = "Critics said Sam Altman is eerily played."
+        self.assertTrue(gives("ALTMAN", "Sam is eerily played in Artificial.", evidence))
+        self.assertTrue(gives("SAM", "What is the first name of the boss Altman?", evidence))
+        self.assertFalse(gives("ALTMAN", "What is the surname of the OpenAI boss?", evidence))
+        self.assertFalse(gives("ARTETA", "What is the surname of the Arsenal manager?",
+                               "The Arsenal manager, Arteta, spoke."))
+
     def test_wrong_date(self):
         self.assertIn("date", candidates.check(
             self.raw(), fake_articles("2026-11-01"), self.day, set())[1])
