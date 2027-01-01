@@ -1,0 +1,5 @@
+# Only the web UI needs these. The command-line scripts use the standard library.
+streamlit>=1.40
+plotly>=5.20
+pandas>=2.0
+psutil>=5.9

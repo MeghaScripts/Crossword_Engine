@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1-2",
+  "news_date": "2026-12-22",
+  "grid": [
+    "#########",
+    "###B#B#H#",
+    "##GAZA#O#",
+    "#W#R#I#L#",
+    "KERR#L#L#",
+    "#S#Y#E#A#",
+    "#S##BYRNE",
+    "#E#####D#",
+    "#XAVIER##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "BARRY",
+      "clue": "Which England assistant was in talks to become the new manager of Ipswich?",
+      "topic": "sports",
+      "source": {
+        "title": "England assistant Anthony Barry in talks to become Ipswich manager",
+        "url": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "BAILEY",
+      "clue": "What is the surname of the central character played by James Stewart in the Christmas classic It's a Wonderful Life?",
+      "topic": "entertainment",
+      "source": {
+        "title": "It is a Christmas classic \u2013 but in 2026, It\u2019s a Wonderful Life is becoming an anxiety-inducing watch",
+        "url": "https://www.theguardian.com/film/2026/dec/23/christmas-classic-its-a-wonderful-life-an-anxiety-inducing-watch-in-2026",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "HOLLAND",
+      "clue": "Which UK-born bass virtuoso released the three-disc set Freedom Call celebrating his decades of jazz music?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The 10 best jazz albums of 2026",
+        "url": "https://www.theguardian.com/music/2026/dec/22/the-10-best-jazz-albums-of-2026",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "GAZA",
+      "clue": "Tragic reports emerged of a 12-day-old boy dying from hypothermia in which territory blockaded by aid restrictions?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
+        "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "WESSEX",
+      "clue": "The Environment Agency announced it would prosecute which water company for breaches of its permit?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tough new rules for water firms could blow \u00a34bn hole in public finances, No 10 told",
+        "url": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "KERR",
+      "clue": "Which Australia striker shocked the NWSL by rejoining Chelsea from Gotham FC?",
+      "topic": "sports",
+      "source": {
+        "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
+        "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "BYRNE",
+      "clue": "What is the surname of the business select committee chair who called Royal Mail bosses in for questioning?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MPs call in Royal Mail bosses to address \u2018national scandal\u2019 of very late deliveries",
+        "url": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "XAVIER",
+      "clue": "What was the first name of the Memphis football player who tragically died after a medical emergency?",
+      "topic": "sports",
+      "source": {
+        "title": "Memphis football player Xavier Miles dies after medical emergency at team facility",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/xavier-miles-university-of-memphis-football-dies",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BARRY"
+        },
+        {
+          "word": "2D",
+          "guess": "BAILEY"
+        },
+        {
+          "word": "3D",
+          "guess": "UNKNOWN"
+        },
+        {
+          "word": "4A",
+          "guess": "GAZA"
+        },
+        {
+          "word": "5D",
+          "guess": "THAMES"
+        },
+        {
+          "word": "6A",
+          "guess": "KERR"
+        },
+        {
+          "word": "7A",
+          "guess": "LYNCH"
+        },
+        {
+          "word": "8A",
+          "guess": "XAVIER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BARRY"
+        },
+        {
+          "word": "2D",
+          "guess": "BAILEY"
+        },
+        {
+          "word": "3D",
+          "guess": "HOLLAND"
+        },
+        {
+          "word": "4A",
+          "guess": "GAZA"
+        },
+        {
+          "word": "5D",
+          "guess": "THAMES"
+        },
+        {
+          "word": "6A",
+          "guess": "KERR"
+        },
+        {
+          "word": "7A",
+          "guess": "LYNCH"
+        },
+        {
+          "word": "8A",
+          "guess": "XAVIER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BARRY"
+        },
+        {
+          "word": "2D",
+          "guess": "BAILEY"
+        },
+        {
+          "word": "3D",
+          "guess": "JACPACO"
+        },
+        {
+          "word": "4A",
+          "guess": "GAZA"
+        },
+        {
+          "word": "5D",
+          "guess": "WESSEX"
+        },
+        {
+          "word": "6A",
+          "guess": "KERR"
+        },
+        {
+          "word": "7A",
+          "guess": "BYRNE"
+        },
+        {
+          "word": "8A",
+          "guess": "XAVIER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

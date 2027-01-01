@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-23",
+  "grid": [
+    "#DJELO###",
+    "##O###C##",
+    "##Y#T#O#D",
+    "##C#O#S#I",
+    "#KERR#M#X",
+    "####B#O#O",
+    "#ROBINSON",
+    "####T####",
+    "QUENTIN##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "DJELO",
+      "clue": "Venetia Williams trains this horse running in the King George VI Chase.",
+      "topic": "sports",
+      "source": {
+        "title": "King George VI Chase 2026: horse-by-horse guide to all the runners",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/king-george-vi-chase-2026-horse-racing-boxing-day-kitzbuhel-lulamba-banbridge",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "JOYCE",
+      "clue": "Ryan will face Michael van Gerwen after the PDC World Championship Christmas break.",
+      "topic": "sports",
+      "source": {
+        "title": "Michael van Gerwen marches on but more seeds are sent home before Christmas",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/pdc-world-championships-van-gerwen-barry-nijman-searle-woodhouse-heta",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "COSMOS",
+      "clue": "The New York club suspended operations after a single season in USL League One.",
+      "topic": "sports",
+      "source": {
+        "title": "New York Cosmos to cease operations amid unpaid wages and ownership breakdown",
+        "url": "https://www.theguardian.com/football/2026/dec/23/new-york-cosmos-usl-cease-operations",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "TORBITT",
+      "clue": "Former Labour aide Matthew was sentenced for a parliamentary expenses fraud.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Former Labour aide sentenced for \u00a36,000 fraud on train tickets and hotels",
+        "url": "https://www.theguardian.com/politics/2026/dec/23/former-labour-aide-sentenced-for-expenses",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "DIXON",
+      "clue": "Alesha joins the festive music quiz on Never Mind the Christmas Buzzcocks.",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Caroline Quentin kicks off a Dickensian Christmas ",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/23/tv-tonight-caroline-quentin-kicks-off-a-dickensian-christmas",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "KERR",
+      "clue": "Sam made a surprise return by re-signing for Chelsea on a three-and-a-half-year contract.",
+      "topic": "sports",
+      "source": {
+        "title": "Chelsea decide the best option to replace Sam Kerr \u2026 is to sign Sam Kerr",
+        "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "ROBINSON",
+      "clue": "This fast bowler claimed that England perform better without Ben Stokes in the lineup.",
+      "topic": "sports",
+      "source": {
+        "title": "Ollie Robinson says England are a stronger team without Stokes in bowling lineup",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/ollie-robinson-england-stronger-team-without-ben-stokes-cricket",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "QUENTIN",
+      "clue": "Caroline kicks off a Dickensian Christmas with her reading of Oliver Twist.",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Caroline Quentin kicks off a Dickensian Christmas ",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/23/tv-tonight-caroline-quentin-kicks-off-a-dickensian-christmas",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "DJELO"
+        },
+        {
+          "word": "2D",
+          "guess": "JOYCE"
+        },
+        {
+          "word": "3D",
+          "guess": "COSMOS"
+        },
+        {
+          "word": "4D",
+          "guess": "MATTHEW"
+        },
+        {
+          "word": "5D",
+          "guess": "DIXON"
+        },
+        {
+          "word": "6A",
+          "guess": "KERR"
+        },
+        {
+          "word": "7A",
+          "guess": "ROBINSON"
+        },
+        {
+          "word": "8A",
+          "guess": "QUENTIN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ROYAL"
+        },
+        {
+          "word": "2D",
+          "guess": "SMITH"
+        },
+        {
+          "word": "3D",
+          "guess": "COSMOS"
+        },
+        {
+          "word": "4D",
+          "guess": "MATTHEW"
+        },
+        {
+          "word": "5D",
+          "guess": "DIXON"
+        },
+        {
+          "word": "6A",
+          "guess": "KERR"
+        },
+        {
+          "word": "7A",
+          "guess": "ROBINSON"
+        },
+        {
+          "word": "8A",
+          "guess": "QUENTIN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ROYAL"
+        },
+        {
+          "word": "2D",
+          "guess": "RYAN"
+        },
+        {
+          "word": "3D",
+          "guess": "COSMOS"
+        },
+        {
+          "word": "4D",
+          "guess": "TORBITT"
+        },
+        {
+          "word": "5D",
+          "guess": "DIXON"
+        },
+        {
+          "word": "6A",
+          "guess": "KERR"
+        },
+        {
+          "word": "7A",
+          "guess": "ROBINSON"
+        },
+        {
+          "word": "8A",
+          "guess": "QUENTIN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

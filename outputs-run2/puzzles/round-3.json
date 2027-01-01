@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-24",
+  "grid": [
+    "#########",
+    "#SHARD###",
+    "#O#K###H#",
+    "#R#I#KHAN",
+    "#A#N###L#",
+    "#T##R##E#",
+    "JARROLDS#",
+    "####M####",
+    "TRIBE####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "SHARD",
+      "clue": "The Christmas Eve supermoon was photographed looming brightly over London landmarks including Battersea Power Station and the _____.",
+      "topic": "other",
+      "source": {
+        "title": "Stunning supermoon lights up Christmas Eve sky",
+        "url": "https://www.theguardian.com/science/2026/dec/24/supermoon-cold-moon-christmas-eve-sky-largest-since-2018",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "SORATA",
+      "clue": "Twenty-six Bolivian miners were rescued after being trapped underground following flash floods near the town of _____.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "26 Bolivian miners trapped by El Ni\u00f1o floods rescued after two days underground",
+        "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "AKIN",
+      "clue": "Turkey\u2019s justice minister, _____ G\u00fcrlek, was named on the Index on Censorship list alongside other controversial figures.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Index on Censorship blocked by countries named on its \u2018tyrant of the year\u2019 list",
+        "url": "https://www.theguardian.com/world/2026/dec/24/index-on-censorship-blocked-turkey-vietnam-tyrant-of-the-year-list",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "HALES",
+      "clue": "Alex _____ and Moeen Ali lost their appeals against the ECB over Afghanistan T20 league bans.",
+      "topic": "sports",
+      "source": {
+        "title": "Moeen Ali and Alex Hales lose appeals over ECB block on Afghanistan T20 league",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/moeen-ali-and-alex-hales-lose-appeals-over-ecb-block-on-afghanistan-t20-league",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 6,
+      "answer": "KHAN",
+      "clue": "Shah Rukh _____ starred in the Christmas action extravaganza King, which had early screenings from Mumbai to Dubai.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan mania hits India as \u2018king of Bollywood\u2019 returns to screens",
+        "url": "https://www.theguardian.com/film/2026/dec/24/shah-rukh-khan-mania-king-bollywood-movie-india",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "answer": "ROME",
+      "clue": "Emmanuel Macron previously petitioned to keep Emily in Paris in which Italian city instead of moving locations?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Emily in Paris final season review \u2013 watching this is an absolute chore",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/emily-in-paris-review-netflix",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "JARROLDS",
+      "clue": "The independent department store _____ in Norwich continues to thrive despite high street pressures closing competitors.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "\u2018Collective independence\u2019: how one UK department store has bucked the trend to thrive",
+        "url": "https://www.theguardian.com/business/2026/dec/24/jarrolds-norwich-department-store-thriving",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "TRIBE",
+      "clue": "Asa _____ missed training on Christmas Eve and was placed in isolation due to illness.",
+      "topic": "sports",
+      "source": {
+        "title": "Asa Tribe in isolation after missing training as illness fears hit England before Test",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/asa-tribe-isolation-miss-training-illness-fears-england-south-africa-second-test-cricket",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SHARD"
+        },
+        {
+          "word": "1D",
+          "guess": "SORATA"
+        },
+        {
+          "word": "2D",
+          "guess": "AKIN"
+        },
+        {
+          "word": "3D",
+          "guess": "HALES"
+        },
+        {
+          "word": "4A",
+          "guess": "KHAN"
+        },
+        {
+          "word": "5D",
+          "guess": "ROME"
+        },
+        {
+          "word": "6A",
+          "guess": "JARROLDS"
+        },
+        {
+          "word": "7A",
+          "guess": "TRIBE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SHARD"
+        },
+        {
+          "word": "1D",
+          "guess": "SORATA"
+        },
+        {
+          "word": "2D",
+          "guess": "AKIN"
+        },
+        {
+          "word": "3D",
+          "guess": "HALES"
+        },
+        {
+          "word": "4A",
+          "guess": "KHAN"
+        },
+        {
+          "word": "5D",
+          "guess": "ROME"
+        },
+        {
+          "word": "6A",
+          "guess": "JARROLDS"
+        },
+        {
+          "word": "7A",
+          "guess": "TRIBE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SHARD"
+        },
+        {
+          "word": "1D",
+          "guess": "SORATA"
+        },
+        {
+          "word": "2D",
+          "guess": "AKIN"
+        },
+        {
+          "word": "3D",
+          "guess": "HALES"
+        },
+        {
+          "word": "4A",
+          "guess": "KHAN"
+        },
+        {
+          "word": "5D",
+          "guess": "ROME"
+        },
+        {
+          "word": "6A",
+          "guess": "JARROLDS"
+        },
+        {
+          "word": "7A",
+          "guess": "TRIBE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

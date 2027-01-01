@@ -1,0 +1,453 @@
+{
+  "round": 5,
+  "news_date": "2026-12-26",
+  "models": {
+    "CREATOR_MODEL": "gemini:gemini-3.5-flash-lite,gemini:gemini-3.1-flash-lite",
+    "PLAYER_MODEL": "gemini:gemini-3.1-flash-lite",
+    "REFLECTION_MODEL": "gemini:gemini-3.5-flash-lite,gemini:gemini-3.1-flash-lite"
+  },
+  "puzzles_per_round": 2,
+  "puzzle_scores": [
+    {
+      "solved": {
+        "sports_fan": 7,
+        "entertainment_fan": 8,
+        "current_affairs_fan": 7
+      },
+      "mean_deviation": 1.833,
+      "worst_deviation": 2.5,
+      "in_target": 0,
+      "loss": 3.083
+    },
+    {
+      "solved": {
+        "sports_fan": 7,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 6
+      },
+      "mean_deviation": 0.833,
+      "worst_deviation": 1.5,
+      "in_target": 2,
+      "loss": 1.583
+    }
+  ],
+  "articles": 39,
+  "batches": 5,
+  "valid_candidates": 65,
+  "rejected": [
+    {
+      "answer": "Hinch",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "PICKLE",
+      "reason": "reviewer: The clue uses 'PICKLE' as a general answer, but the evidence refers specifically to 'pickle-flavoured drinks', making the clue's wording slightly imprecise compared to the full term or context."
+    },
+    {
+      "answer": "DONNARUMMA",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "HULL",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "BAVUMA",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "HINSHELWOOD",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "POCHETTINO",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "LUDWIG",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "ELBA",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "TAIZ",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "COLOGNE",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "GUADAGNINO",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "ISLAMABAD",
+      "reason": "evidence not found in article"
+    },
+    {
+      "answer": "CARLETONS",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Hinshelwood",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "Egan",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "ODUDU",
+      "reason": "reviewer: The evidence does not mention a buggy nightmare or anything related to a buggy, only that Odudu left the reality show."
+    },
+    {
+      "answer": "ARTETA",
+      "reason": "clue gives away the answer"
+    },
+    {
+      "answer": "HULKA",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "TRENT",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "CHILWES",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "KENDAL",
+      "reason": "clue gives away the answer"
+    },
+    {
+      "answer": "BURTON",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "ALEXIS",
+      "reason": "clue gives away the answer"
+    },
+    {
+      "answer": "HARRY",
+      "reason": "clue gives away the answer"
+    },
+    {
+      "answer": "VODKA",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "ALBA",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "NICO",
+      "reason": "clue gives away the answer"
+    },
+    {
+      "answer": "GREEN",
+      "reason": "clue gives away the answer"
+    },
+    {
+      "answer": "DAVIS",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "LULAMBA",
+      "reason": "clue gives away the answer"
+    },
+    {
+      "answer": "HAWKE",
+      "reason": "clue gives away the answer"
+    },
+    {
+      "answer": "ODUDU",
+      "reason": "clue gives away the answer"
+    },
+    {
+      "answer": "PFEIFFER",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "BLOBBY",
+      "reason": "clue gives away the answer"
+    },
+    {
+      "answer": "MEYERS",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "DONALD",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "ZAKAR",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "GISELE",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "ORTEGA",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "STARR",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "GILLIAN",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "MADDIE",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "LAVERN",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "KLOOP",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "BOONE",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "VANCE",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "DONNARUMMA",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "HINSHELWOOD",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "EGAN",
+      "reason": "clue gives away the answer"
+    },
+    {
+      "answer": "BAVUMA",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "LUDWIG",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "TAIZ",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "MOYES",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "POCHETTINO",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "LUDWIG",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "DYLAN",
+      "reason": "evidence not found in article"
+    },
+    {
+      "answer": "HARJO",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "PHILP",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "TAIZ",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "GUADAGNINO",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "HURSTVILLE",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "MARESCA",
+      "reason": "reviewer: Enzo Maresca is the manager of Chelsea, not Manchester City."
+    }
+  ],
+  "strategy_fit": -2.188,
+  "creator_models": [
+    "gemini:gemini-3.5-flash-lite"
+  ],
+  "answers": [
+    "ALCARAZ",
+    "HULL",
+    "ELBA",
+    "CASSIDY",
+    "ROOT",
+    "BRISTOL",
+    "TAIZ",
+    "SYBIHA",
+    "YOUGOV",
+    "SMITH",
+    "TAIZ",
+    "JUMANJI",
+    "AZTECA",
+    "PORTER",
+    "FINAN",
+    "ISLAMABAD"
+  ],
+  "solved": {
+    "sports_fan": 7.0,
+    "entertainment_fan": 7.0,
+    "current_affairs_fan": 6.5
+  },
+  "score": {
+    "solved": {
+      "sports_fan": 7.0,
+      "entertainment_fan": 7.0,
+      "current_affairs_fan": 6.5
+    },
+    "mean_deviation": 1.333,
+    "worst_deviation": 2.0,
+    "in_target": 0,
+    "loss": 2.333
+  },
+  "strategy_before": {
+    "topic_mix": {
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 4,
+      "other": 0
+    },
+    "difficulty": {
+      "easy": 3,
+      "medium": 4,
+      "hard": 1
+    },
+    "headline_words": 4,
+    "target_length": 5,
+    "clue_rules": [
+      "Write one clear sentence of at most 15 words.",
+      "Include a concrete detail from the article.",
+      "Avoid puns that hide what is being asked."
+    ]
+  },
+  "analysis": {
+    "sports_fan": {
+      "current_affairs": "8/8",
+      "body": "8/10",
+      "hard": "2/3",
+      "sports": "4/4",
+      "easy": "6/6",
+      "entertainment": "2/4",
+      "headline": "6/6",
+      "medium": "6/7"
+    },
+    "entertainment_fan": {
+      "current_affairs": "8/8",
+      "body": "8/10",
+      "hard": "2/3",
+      "sports": "2/4",
+      "easy": "5/6",
+      "entertainment": "4/4",
+      "headline": "6/6",
+      "medium": "7/7"
+    },
+    "current_affairs_fan": {
+      "current_affairs": "8/8",
+      "body": "7/10",
+      "hard": "1/3",
+      "sports": "3/4",
+      "easy": "6/6",
+      "entertainment": "2/4",
+      "headline": "6/6",
+      "medium": "6/7"
+    }
+  },
+  "observations": [
+    "All three players solved almost all current affairs clues, but struggled on some body clues like 'Which recalled batsman caught a Ryan Rickelton pull shot at midwicket?' and 'Which actor was described as incredible playing a philosophy teacher dealing with OCD?' which were missed by non-expert fans.",
+    "Clues that feature very specific sports terminology or niche actor details in the body text cause misses for personas not reading the full sports or entertainment articles."
+  ],
+  "weaknesses": [
+    "Body clues requiring specific expert knowledge from non-topic fans lead to misses."
+  ],
+  "expected_outcome": "Adding a rule for body clues should improve solve rates for non-specialist personas without hurting overall difficulty.",
+  "changes": [
+    {
+      "param": "add_rule",
+      "text": "For body visibility clues, include an unmistakable contextual synonym or broader descriptor to help non-specialist solvers."
+    }
+  ],
+  "change_source": "model",
+  "strategy_after": {
+    "topic_mix": {
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 3,
+      "other": 1
+    },
+    "difficulty": {
+      "easy": 3,
+      "medium": 4,
+      "hard": 1
+    },
+    "headline_words": 4,
+    "target_length": 5,
+    "clue_rules": [
+      "Write one clear sentence of at most 15 words.",
+      "Include a concrete detail from the article.",
+      "Avoid puns that hide what is being asked.",
+      "For body visibility clues, include an unmistakable contextual synonym or broader descriptor to help non-specialist solvers."
+    ]
+  },
+  "strategy_verdict": "rolled back",
+  "next_strategy_tested": false,
+  "best_so_far": {
+    "round": 1,
+    "strategy": {
+      "topic_mix": {
+        "sports": 2,
+        "entertainment": 2,
+        "current_affairs": 3,
+        "other": 1
+      },
+      "difficulty": {
+        "easy": 3,
+        "medium": 4,
+        "hard": 1
+      },
+      "headline_words": 4,
+      "target_length": 5,
+      "clue_rules": [
+        "Write one clear sentence of at most 15 words.",
+        "Include a concrete detail from the article.",
+        "Avoid puns that hide what is being asked."
+      ]
+    },
+    "score": {
+      "solved": {
+        "sports_fan": 5.5,
+        "entertainment_fan": 5.5,
+        "current_affairs_fan": 7.0
+      },
+      "mean_deviation": 0.833,
+      "worst_deviation": 1.5,
+      "in_target": 2,
+      "loss": 1.583
+    }
+  }
+}

@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.tmp
+data/cache/
+data/news/
+outputs/run.log
+data/retries/
+outputs/ui/
+.venv/
