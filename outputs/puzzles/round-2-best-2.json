@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2-best-2",
+  "news_date": "2026-12-23",
+  "grid": [
+    "#HARKIN##",
+    "###A####J",
+    "###H####E",
+    "##QUENTIN",
+    "###L##U#S",
+    "##S###M#E",
+    "LEONE#B#N",
+    "##D###L##",
+    "TRAFFORD#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "HARKIN",
+      "clue": "What is the surname of the former senator leading the US Health and Education Trust?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Top UAE official offloads 49% stake in Trump family\u2019s World Liberty Financial",
+        "url": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "RAHUL",
+      "clue": "What is the surname of the Indian player who made 458 runs at an average of 76 in Test cricket?",
+      "topic": "sports",
+      "source": {
+        "title": "The Spin | The men\u2019s Test cricket team of the year: from KL Rahul to Mohammad Abbas",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/mens-test-cricket-team-of-the-year-2026",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "JENSEN",
+      "clue": "What is the first name of Nvidia's CEO who admitted to an affair with an alleged Chinese spy?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+        "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "QUENTIN",
+      "clue": "What is the surname of the presenter kicking off a Dickensian Christmas on BBC Four with an intimate reading of Oliver Twist?",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Caroline Quentin kicks off a Dickensian Christmas ",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/23/tv-tonight-caroline-quentin-kicks-off-a-dickensian-christmas",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "TUMBLR",
+      "clue": "What is the name of the website where an author's email leak history began in 2013 according to Have I Been Pwned?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "I tried to delete my online accounts to protect myself from cyber-attacks. Here\u2019s what happened ",
+        "url": "https://www.theguardian.com/technology/2026/dec/24/data-deletion-cyber-breach-protection-australia",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 3,
+      "answer": "SODA",
+      "clue": "What is the second part of the stage name of Australian artist Brae Luafalealo, who closed out the year on a high?",
+      "topic": "entertainment",
+      "source": {
+        "title": "\u2018I feel like a walking miracle\u2019: from Terrigal to Tokyo, Boy Soda closes out the year on a high",
+        "url": "https://www.theguardian.com/music/2026/dec/24/i-feel-like-a-walking-miracle-from-terrigal-to-tokyo-boy-soda-closes-out-the-year-on-a-high",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "LEONE",
+      "clue": "What is the surname of the director who teamed up with Clint Eastwood to reboot the western for 1960s audiences?",
+      "topic": "entertainment",
+      "source": {
+        "title": "A new kind of hero: Clint Eastwood\u2019s reinvention of the western was his finest achievement",
+        "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-westerns-modern-age-christopher-frayling",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "TRAFFORD",
+      "clue": "What is the surname of the goalkeeper Enzo Maresca sold to Leeds in the summer?",
+      "topic": "sports",
+      "source": {
+        "title": "Maresca has no regrets over Trafford sale despite Donnarumma\u2019s \u2018mistakes\u2019",
+        "url": "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "RAHUL"
+        },
+        {
+          "word": "6D",
+          "guess": "SODA"
+        },
+        {
+          "word": "4A",
+          "guess": "QUENTIN"
+        },
+        {
+          "word": "8A",
+          "guess": "TRAFFORD"
+        },
+        {
+          "word": "1A",
+          "guess": "BRIGGS"
+        },
+        {
+          "word": "3D",
+          "guess": "JENSEN"
+        },
+        {
+          "word": "5D",
+          "guess": "TWITTER"
+        },
+        {
+          "word": "7A",
+          "guess": "LEONE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "RAHUL"
+        },
+        {
+          "word": "3D",
+          "guess": "JENSEN"
+        },
+        {
+          "word": "4A",
+          "guess": "QUENTIN"
+        },
+        {
+          "word": "5D",
+          "guess": "TUMBLR"
+        },
+        {
+          "word": "6D",
+          "guess": "SODA"
+        },
+        {
+          "word": "7A",
+          "guess": "LEONE"
+        },
+        {
+          "word": "8A",
+          "guess": "TRAFFORD"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "HARKIN"
+        },
+        {
+          "word": "2D",
+          "guess": "RAHUL"
+        },
+        {
+          "word": "3D",
+          "guess": "JENSEN"
+        },
+        {
+          "word": "4A",
+          "guess": "QUENTIN"
+        },
+        {
+          "word": "5D",
+          "guess": "TUMBLR"
+        },
+        {
+          "word": "6D",
+          "guess": "SODA"
+        },
+        {
+          "word": "8A",
+          "guess": "TRAFFORD"
+        },
+        {
+          "word": "7A",
+          "guess": "LEONE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

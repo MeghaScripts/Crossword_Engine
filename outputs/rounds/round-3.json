@@ -1,0 +1,622 @@
+{
+  "round": 3,
+  "news_date": "2026-12-24",
+  "models": {
+    "CREATOR_MODEL": "gemini:gemini-3.5-flash-lite,gemini:gemini-3.1-flash-lite",
+    "PLAYER_MODEL": "gemini:gemini-3.1-flash-lite",
+    "REFLECTION_MODEL": "gemini:gemini-3.5-flash-lite,gemini:gemini-3.1-flash-lite"
+  },
+  "puzzles_per_round": 2,
+  "puzzle_scores": [
+    {
+      "solved": {
+        "sports_fan": 4,
+        "entertainment_fan": 2,
+        "current_affairs_fan": 5
+      },
+      "mean_deviation": 1.833,
+      "worst_deviation": 3.5,
+      "in_target": 1,
+      "loss": 3.583
+    },
+    {
+      "solved": {
+        "sports_fan": 1,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 5
+      },
+      "mean_deviation": 2.167,
+      "worst_deviation": 4.5,
+      "in_target": 1,
+      "loss": 4.417
+    }
+  ],
+  "articles": 39,
+  "batches": 5,
+  "valid_candidates": 78,
+  "rejected": [
+    {
+      "answer": "Doumb\u00e9",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "Calvert-Lewin",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "Mitchell",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Suhana",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "M\u00e9sz\u00e1ros",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "Emily",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Red",
+      "reason": "clue gives away the answer"
+    },
+    {
+      "answer": "Gosling",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Matchworks",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "Tribe",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "Tomasson",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "Mitchell",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Patel",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "Strachan",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Emily",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Disney",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Ashley",
+      "reason": "evidence not found in article"
+    },
+    {
+      "answer": "Rocky",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Wrobel",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "Matchworks",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "Sorata",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "Christopher",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "Healey",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "Doumb\u00e9",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "Beishon",
+      "reason": "evidence not found in article"
+    },
+    {
+      "answer": "Mitchell",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Suhana",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Coles",
+      "reason": "evidence not found in article"
+    },
+    {
+      "answer": "M\u00e9sz\u00e1ros",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "Emily",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Gosling",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Widdecombe",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "Matchworks",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "doumbe",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "calvert",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "tribe",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "sydney",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "glasgow",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "moeen",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "moyes",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "jansen",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "brighton",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "harkins",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "tomasson",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "mitchell",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "patel",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "suhana",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "chaimbeul",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "hart",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "m\u00e9sz\u00e1ros",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "rome",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "fender",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "seyfried",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "weir",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "shelter",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "oliver",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "wrobel",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "g\u00fcrlek",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "widdecombe",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "maile",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "matchworks",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "sorata",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "lonsdale",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "detrick",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "lammy",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "jarrolds",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "reddy",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "healey",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "collins",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "CALVERT",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "TOMASSON",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "PATEL",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "DARREN",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "STEINFELD",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "WROBEL",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "HEALEYS",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "TOMASSON",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "HARLES",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "MOYES",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "TRIBE",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "CHAIMBEUL",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "JANSEN",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "MACKINNON",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "DETRICK",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "LONSDALE",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "OLIVER",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "REDDY",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "JUDAH",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "JARROLDS",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "SORATA",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "ANDERSON",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "STEINFELD",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "GUZ",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "HALES",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "MAILE",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "HEALEY",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "HULKS",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "JANSEN",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "CALVERT",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "DARREN",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "DETRICK",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "MCKINNEY",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "TOMASSON",
+      "reason": "duplicate answer"
+    }
+  ],
+  "strategy_fit": -4.5,
+  "creator_models": [
+    "gemini:gemini-3.5-flash-lite"
+  ],
+  "answers": [
+    "PATEL",
+    "BEN",
+    "ASHLEY",
+    "TOMASSON",
+    "ANN",
+    "HART",
+    "HEALEY",
+    "MARTA",
+    "MAILE",
+    "HALES",
+    "HULKS",
+    "GUZ",
+    "DETRICK",
+    "REDDY",
+    "JUDAH",
+    "MOYES"
+  ],
+  "solved": {
+    "sports_fan": 2.5,
+    "entertainment_fan": 3.0,
+    "current_affairs_fan": 5.0
+  },
+  "strategy_before": {
+    "topic_mix": {
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 3,
+      "other": 1
+    },
+    "difficulty": {
+      "easy": 3,
+      "medium": 4,
+      "hard": 1
+    },
+    "headline_words": 6,
+    "target_length": 5,
+    "clue_rules": [
+      "Write one clear sentence of at most 15 words.",
+      "Include a concrete detail from the article.",
+      "Avoid puns that hide what is being asked."
+    ]
+  },
+  "score": {
+    "solved": {
+      "sports_fan": 2.5,
+      "entertainment_fan": 3.0,
+      "current_affairs_fan": 5.0
+    },
+    "mean_deviation": 2.0,
+    "worst_deviation": 4.0,
+    "in_target": 1,
+    "loss": 4.0
+  },
+  "champion_score": {
+    "solved": {
+      "sports_fan": 3.0,
+      "entertainment_fan": 4.5,
+      "current_affairs_fan": 6.0
+    },
+    "mean_deviation": 1.5,
+    "worst_deviation": 3.0,
+    "in_target": 1,
+    "loss": 3.0
+  },
+  "strategy_verdict": "rolled back",
+  "analysis": {
+    "sports_fan": {
+      "current_affairs": "1/4",
+      "body": "4/9",
+      "medium": "3/6",
+      "entertainment": "1/3",
+      "easy": "3/4",
+      "hard": "0/1",
+      "headline": "2/2",
+      "sports": "3/3",
+      "other": "1/1"
+    },
+    "entertainment_fan": {
+      "current_affairs": "1/5",
+      "body": "5/12",
+      "medium": "3/7",
+      "entertainment": "3/4",
+      "easy": "6/7",
+      "headline": "4/4",
+      "sports": "4/5",
+      "hard": "0/2",
+      "other": "1/2"
+    },
+    "current_affairs_fan": {
+      "current_affairs": "5/5",
+      "body": "8/12",
+      "medium": "6/7",
+      "entertainment": "2/4",
+      "easy": "5/7",
+      "headline": "4/4",
+      "sports": "4/5",
+      "hard": "1/2",
+      "other": "1/2"
+    }
+  },
+  "observations": [
+    "Current affairs fan solved 6 out of 8 words, performing best overall, while sports fan and entertainment fan struggled with hard and medium body clues.",
+    "Hard difficulty clues (e.g. MasterChef Christmas chef, Peel Hunt analyst) failed across multiple players, showing they are too obscure for body-only or headline-only context limits."
+  ],
+  "weaknesses": [
+    "Hard difficulty clues are missing too frequently, dragging down scores.",
+    "Body clues requiring deep specific details (like adviser surnames or specific tobacco bids) are missed by players who only read headlines for non-primary topics."
+  ],
+  "expected_outcome": "Lowering hard difficulty clues to medium will increase solve rates across all personas, reducing the mean deviation and overall loss.",
+  "changes": [],
+  "change_source": "rules",
+  "strategy_after": {
+    "topic_mix": {
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 3,
+      "other": 1
+    },
+    "difficulty": {
+      "easy": 3,
+      "medium": 4,
+      "hard": 1
+    },
+    "headline_words": 5,
+    "target_length": 5,
+    "clue_rules": [
+      "Write one clear sentence of at most 15 words.",
+      "Include a concrete detail from the article.",
+      "Avoid puns that hide what is being asked."
+    ]
+  },
+  "next_strategy_tested": true,
+  "best_so_far": {
+    "round": 2,
+    "strategy": {
+      "topic_mix": {
+        "sports": 2,
+        "entertainment": 2,
+        "current_affairs": 3,
+        "other": 1
+      },
+      "difficulty": {
+        "easy": 3,
+        "medium": 4,
+        "hard": 1
+      },
+      "headline_words": 5,
+      "target_length": 5,
+      "clue_rules": [
+        "Write one clear sentence of at most 15 words.",
+        "Include a concrete detail from the article.",
+        "Avoid puns that hide what is being asked."
+      ]
+    },
+    "score": {
+      "solved": {
+        "sports_fan": 3.0,
+        "entertainment_fan": 4.5,
+        "current_affairs_fan": 6.0
+      },
+      "mean_deviation": 1.5,
+      "worst_deviation": 3.0,
+      "in_target": 1,
+      "loss": 3.0
+    }
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-25",
+  "grid": [
+    "##M#RAMS#",
+    "W#A##C###",
+    "H#N##H###",
+    "AINTREE##",
+    "M####S###",
+    "##BABOO##",
+    "##Y##N###",
+    "##R######",
+    "SUDAN####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "MANN",
+      "clue": "What is the surname of the feted author of Death in Venice featured in Fatherland?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Fatherland to Obsession: the seven best films to watch on TV this week",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/the-seven-best-films-to-watch-on-tv-this-week",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "RAMS",
+      "clue": "Which NFL team plays the Seahawks in Seattle late on Christmas Day?",
+      "topic": "sports",
+      "source": {
+        "title": "NFL playoff race: Rams put their season on the line in Seattle on Christmas Day",
+        "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-playoff-race-rams-seahawks-broncos-chiefs-dolphins",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "ACHESON",
+      "clue": "What is the surname of the adviser at Utmost who discussed Italy\u2019s exit tax?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Could an exit tax end Italy\u2019s position as a haven for the super-rich?",
+        "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "WHAM",
+      "clue": "Which musical duo secured this year\u2019s UK Christmas No 1 with Last Christmas?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Wham!\u2019s Last Christmas becomes UK Christmas No 1 for third time",
+        "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "AINTREE",
+      "clue": "At which racecourse is Kingofthefrontier running in the Formby Novices\u2019 Hurdle?",
+      "topic": "sports",
+      "source": {
+        "title": "Lowly trainer aims for fairytale Christmas gift with Kingofthefrontier at Aintree",
+        "url": "https://www.theguardian.com/sport/2026/dec/25/lowly-trainer-john-dawson-fairytale-christmas-gift-kingofthefrontier-aintree-horse-racing",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "BABOO",
+      "clue": "What is the surname of the doctor who suggests shaking wine to concentrate volatile compounds?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "OpenAI\u2019s rogue model must do better, just like me | Brief letters",
+        "url": "https://www.theguardian.com/technology/2026/dec/25/openais-rogue-model-must-do-better-just-like-me",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 3,
+      "answer": "BYRD",
+      "clue": "What is the surname of the researcher at Caddis Technologies who helped develop a floating UV drone?",
+      "topic": "other",
+      "source": {
+        "title": "Floating drones use UV light to clear US lakes of dangerous algae",
+        "url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "SUDAN",
+      "clue": "In which country did the pontiff decry the suffering of civilians in a seemingly endless war?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pope Leo laments \u2018darkness of wars\u2019 and warns of AI risks in Christmas message",
+        "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MANN"
+        },
+        {
+          "word": "2A",
+          "guess": "RAMS"
+        },
+        {
+          "word": "3D",
+          "guess": "AMBROSI"
+        },
+        {
+          "word": "4D",
+          "guess": "WHAM"
+        },
+        {
+          "word": "5A",
+          "guess": "AINTREE"
+        },
+        {
+          "word": "6A",
+          "guess": "BLANK"
+        },
+        {
+          "word": "6D",
+          "guess": "BARR"
+        },
+        {
+          "word": "7A",
+          "guess": "ITALY"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MANN"
+        },
+        {
+          "word": "2A",
+          "guess": "RAMS"
+        },
+        {
+          "word": "3D",
+          "guess": "AMANDLA"
+        },
+        {
+          "word": "4D",
+          "guess": "WHAM"
+        },
+        {
+          "word": "5A",
+          "guess": "AINTREE"
+        },
+        {
+          "word": "6A",
+          "guess": "EMPTY"
+        },
+        {
+          "word": "6D",
+          "guess": "NONE"
+        },
+        {
+          "word": "7A",
+          "guess": "ITALY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MANN"
+        },
+        {
+          "word": "2A",
+          "guess": "RAMS"
+        },
+        {
+          "word": "3D",
+          "guess": "ACHESON"
+        },
+        {
+          "word": "4D",
+          "guess": "WHAM"
+        },
+        {
+          "word": "5A",
+          "guess": "AINTREE"
+        },
+        {
+          "word": "6A",
+          "guess": "BABOO"
+        },
+        {
+          "word": "6D",
+          "guess": "BART"
+        },
+        {
+          "word": "7A",
+          "guess": "SUDAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

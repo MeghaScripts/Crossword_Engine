@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-baseline-2026-12-29-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#P###D###",
+    "ARTETA#R#",
+    "#I#I#V#U#",
+    "#C#S#I#L#",
+    "#E#E#SOL#",
+    "###N###I#",
+    "HOSKINS##",
+    "###O#####",
+    "WALTZ####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "PRICE",
+      "clue": "Which legendary soprano became the first Black singer to perform a leading opera role on US television?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+        "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "DAVIS",
+      "clue": "Which 10-time NBA All-Star player was traded to the Golden State Warriors?",
+      "topic": "sports",
+      "source": {
+        "title": "Warriors reportedly agree to trade Draymond Green to Wizards for Anthony Davis in blockbuster deal",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/warriors-reportedly-agree-to-trade-draymond-green-to-wizards-for-anthony-davis-in-blockbuster-deal",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "ARTETA",
+      "clue": "Which Arsenal manager predicted that talented teenager Max Dowman would flourish if given more opportunities?",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
+        "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "EISENKOT",
+      "clue": "Who took power as Israel\u2019s new prime minister in December?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+        "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "RULLI",
+      "clue": "Which goalkeeper made a decisive contribution for Everton against Manchester City after replacing Gianluigi Donnarumma?",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester City drop Donnarumma then two points at improved Everton",
+        "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "SOL",
+      "clue": "Who was the author's childhood best mate with whom he roamed the streets of New Farm?",
+      "topic": "other",
+      "source": {
+        "title": "The best money I ever spent was on a mulberry sapling. Homegrown fruit tastes like gaming the system",
+        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/30/the-best-money-i-ever-spent-was-on-a-mulberry-sapling-homegrown-fruit-tastes-like-gaming-the-system",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "HOSKINS",
+      "clue": "Which actor lamented the 1993 Super Mario Bros movie disaster by saying he used to play King Lear?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Why 2026 was the best year for gamer cinema yet",
+        "url": "https://www.theguardian.com/film/2026/dec/29/why-2026-was-the-best-year-for-gamer-cinema-yet",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "WALTZ",
+      "clue": "Which US ambassador to the UN held up a poster showing the distance between Florida and Cuba?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "\u2018Very basic and pretty old\u2019: images of alleged Cuban drones leave experts sceptical over threat to US ",
+        "url": "https://www.theguardian.com/world/2026/dec/29/images-alleged-cuban-drones-experts-sceptical-threat-us",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PRICE"
+        },
+        {
+          "word": "2D",
+          "guess": "DAVIS"
+        },
+        {
+          "word": "3A",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "4D",
+          "guess": "ELISHA"
+        },
+        {
+          "word": "5D",
+          "guess": "RULLI"
+        },
+        {
+          "word": "6A",
+          "guess": "SOL"
+        },
+        {
+          "word": "7A",
+          "guess": "HOSKINS"
+        },
+        {
+          "word": "8A",
+          "guess": "HALEY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PRICE"
+        },
+        {
+          "word": "2D",
+          "guess": "DAVIS"
+        },
+        {
+          "word": "3A",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "4D",
+          "guess": "ELALAMEIN"
+        },
+        {
+          "word": "5D",
+          "guess": "PICKFORD"
+        },
+        {
+          "word": "6A",
+          "guess": "SAM"
+        },
+        {
+          "word": "7A",
+          "guess": "HOSKINS"
+        },
+        {
+          "word": "8A",
+          "guess": "BURNH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PRICE"
+        },
+        {
+          "word": "2D",
+          "guess": "DAVIS"
+        },
+        {
+          "word": "3A",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "4D",
+          "guess": "EISENKOT"
+        },
+        {
+          "word": "5D",
+          "guess": "PICKF"
+        },
+        {
+          "word": "6A",
+          "guess": "SAM"
+        },
+        {
+          "word": "7A",
+          "guess": "BOBHOSK"
+        },
+        {
+          "word": "8A",
+          "guess": "WALTZ"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

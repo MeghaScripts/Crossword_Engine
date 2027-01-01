@@ -2,15 +2,15 @@
   "puzzle_id": "round-2",
   "news_date": "2026-12-23",
   "grid": [
-    "##JONES##",
-    "#F####E##",
-    "FITCHET##",
-    "#D####H##",
-    "#E####I#W",
-    "#L##S###A",
-    "#IRAOLA#T",
-    "#T##D###T",
-    "#Y#SANTOS"
+    "##KERR###",
+    "###G###R#",
+    "###G###A#",
+    "FIDELITY#",
+    "###R#####",
+    "###SORATA",
+    "#D####N##",
+    "#OSWALD##",
+    "#S####Y##"
   ],
   "words": [
     {
@@ -18,12 +18,12 @@
       "direction": "across",
       "row": 1,
       "col": 3,
-      "answer": "JONES",
-      "clue": "Jenny is one of the two very keen Green peers in the House of Lords.",
-      "topic": "current_affairs",
+      "answer": "KERR",
+      "clue": "What is the surname of the Chelsea legend who unexpectedly returned to the club?",
+      "topic": "sports",
       "source": {
-        "title": "More than 80 peers attended fewer than 10% of Lords sittings this year and eight none at all",
-        "url": "https://www.theguardian.com/politics/2026/dec/23/house-of-lords-peers-sittings-attendance-burnham-elected-senate",
+        "title": "Chelsea decide the best option to replace Sam Kerr \u2026 is to sign Sam Kerr",
+        "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
         "published_date": "2026-12-23"
       }
     },
@@ -31,13 +31,13 @@
       "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 7,
-      "answer": "SETHI",
-      "clue": "Ali collaborated with Gregory Rogove on the album Room Jhoom.",
+      "col": 4,
+      "answer": "EGGERS",
+      "clue": "What is the surname of the director behind the folk-horror film Werwulf?",
       "topic": "entertainment",
       "source": {
-        "title": "The 10 best global albums of 2026",
-        "url": "https://www.theguardian.com/music/2026/dec/23/the-10-best-global-albums-of-2026",
+        "title": "Werwulf review \u2013 Robert Eggers\u2019 muddy, bloody folk-horror rampages through medieval England",
+        "url": "https://www.theguardian.com/film/2026/dec/23/werwulf-movie-review-robert-eggers-aaron-taylor-johnson-lily-rose-depp-willem-dafoe",
         "published_date": "2026-12-23"
       }
     },
@@ -45,9 +45,23 @@
       "id": "3D",
       "direction": "down",
       "row": 2,
-      "col": 2,
+      "col": 8,
+      "answer": "RAY",
+      "clue": "What is the first name of the artist who released the 1949 version of Jolly Old Saint Nicholas?",
+      "topic": "entertainment",
+      "source": {
+        "title": "\u2018Can\u2019t understand why it is ignored\u2019: readers\u2019 favourite lesser-known Christmas songs",
+        "url": "https://www.theguardian.com/music/2026/dec/23/readers-favourite-lesser-known-christmas-songs-rare-obscure-music",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
       "answer": "FIDELITY",
-      "clue": "Pension provider International experienced a cyber-attack where customer data was stolen.",
+      "clue": "Which major corporate pension provider reported that customer data was stolen in a cyber-attack?",
       "topic": "current_affairs",
       "source": {
         "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
@@ -56,12 +70,26 @@
       }
     },
     {
-      "id": "4A",
+      "id": "5A",
       "direction": "across",
-      "row": 3,
-      "col": 1,
-      "answer": "FITCHET",
-      "clue": "Rev Andy is the vice-chair of Christians on the Left.",
+      "row": 6,
+      "col": 4,
+      "answer": "SORATA",
+      "clue": "What is the name of the Bolivian municipality where miners are trapped after flash floods?",
+      "topic": "other",
+      "source": {
+        "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Ni\u00f1o bites",
+        "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 7,
+      "answer": "ANDY",
+      "clue": "What is the first name of the Methodist church minister and vice-chair of Christians on the Left who wrote about the Christmas story?",
       "topic": "current_affairs",
       "source": {
         "title": "The Christmas story is a rebuttal to the hard right | Letter",
@@ -70,58 +98,30 @@
       }
     },
     {
-      "id": "5D",
+      "id": "7D",
       "direction": "down",
-      "row": 5,
-      "col": 9,
-      "answer": "WATTS",
-      "clue": "Jenny wrote a letter from Handcross about childhood grief during Christmas.",
-      "topic": "other",
-      "source": {
-        "title": "Grief experienced as a child bereaved at this time of year can cast a long shadow | Letter",
-        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/23/grief-experienced-as-a-child-bereaved-at-this-time-of-year-can-cast-a-long-shadow",
-        "published_date": "2026-12-23"
-      }
-    },
-    {
-      "id": "6D",
-      "direction": "down",
-      "row": 6,
-      "col": 5,
-      "answer": "SODA",
-      "clue": "Boy won an Aria award for his R&B-meets-neo soul tunes.",
-      "topic": "entertainment",
-      "source": {
-        "title": "\u2018I feel like a walking miracle\u2019: from Terrigal to Tokyo, Boy Soda closes out the year on a high",
-        "url": "https://www.theguardian.com/music/2026/dec/24/i-feel-like-a-walking-miracle-from-terrigal-to-tokyo-boy-soda-closes-out-the-year-on-a-high",
-        "published_date": "2026-12-23"
-      }
-    },
-    {
-      "id": "7A",
-      "direction": "across",
       "row": 7,
       "col": 2,
-      "answer": "IRAOLA",
-      "clue": "Andoni dismissed concerns that Rio Ngumoha is unsettled at Liverpool.",
+      "answer": "DOS",
+      "clue": "What is the first word of the 400m hurdles world record-holder's surname?",
       "topic": "sports",
       "source": {
-        "title": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
-        "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+        "title": "Alison dos Santos: \u2018I\u2019m glad I have the scar \u2013 it shows I\u2019ve been fighting since I was a baby\u2019",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/alison-dos-santos-400m-hurdles-athletics-world-record-holder-karsten-warholm-rai-benjamin",
         "published_date": "2026-12-23"
       }
     },
     {
       "id": "8A",
       "direction": "across",
-      "row": 9,
-      "col": 4,
-      "answer": "SANTOS",
-      "clue": "Alison broke Karsten Warholm\u2019s world record in the 400m hurdles.",
-      "topic": "sports",
+      "row": 8,
+      "col": 2,
+      "answer": "OSWALD",
+      "clue": "What is the surname of the passenger left stranded on a jet bridge due to a mobility scooter staff error?",
+      "topic": "current_affairs",
       "source": {
-        "title": "Alison dos Santos: \u2018I\u2019m glad I have the scar \u2013 it shows I\u2019ve been fighting since I was a baby\u2019",
-        "url": "https://www.theguardian.com/sport/2026/dec/23/alison-dos-santos-400m-hurdles-athletics-world-record-holder-karsten-warholm-rai-benjamin",
+        "title": "Adam told Jetstar days in advance that he was travelling with a mobility scooter. A staff error left him stranded on a jet bridge",
+        "url": "https://www.theguardian.com/business/2026/dec/24/jetstar-passenger-mobility-scooter-travelling-with-disabilities-australia",
         "published_date": "2026-12-23"
       }
     }
@@ -132,35 +132,35 @@
       "attempts": [
         {
           "word": "1A",
-          "guess": "JONES"
+          "guess": "KERR"
         },
         {
           "word": "2D",
-          "guess": "SODA"
+          "guess": "EGGERS"
         },
         {
           "word": "3D",
-          "guess": "FIDELITY"
+          "guess": "NAT"
         },
         {
           "word": "4A",
-          "guess": "DIXON"
+          "guess": "FIDELITY"
         },
         {
-          "word": "5D",
-          "guess": "ALICE"
+          "word": "5A",
+          "guess": "SORATA"
         },
         {
           "word": "6D",
-          "guess": "SODA"
+          "guess": "ADAM"
         },
         {
-          "word": "7A",
-          "guess": "IRAOLA"
+          "word": "7D",
+          "guess": "DOS"
         },
         {
           "word": "8A",
-          "guess": "SANTOS"
+          "guess": "ADAM"
         }
       ],
       "gave_up": false,
@@ -171,78 +171,78 @@
       "attempts": [
         {
           "word": "1A",
-          "guess": "GREEN"
+          "guess": "KERR"
         },
         {
           "word": "2D",
-          "guess": "SETHI"
+          "guess": "EGGERS"
         },
         {
           "word": "3D",
-          "guess": "FIDELITY"
+          "guess": "RAY"
         },
         {
           "word": "4A",
-          "guess": "VICKERS"
+          "guess": "FIDELITY"
         },
         {
-          "word": "5D",
-          "guess": "SMITH"
+          "word": "5A",
+          "guess": "SORATA"
         },
         {
           "word": "6D",
-          "guess": "SODA"
+          "guess": "ADAM"
         },
         {
-          "word": "7A",
-          "guess": "IRAOLA"
+          "word": "7D",
+          "guess": "DOS"
         },
         {
           "word": "8A",
-          "guess": "SANTOS"
+          "guess": "ADAM"
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 6
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
           "word": "1A",
-          "guess": "JONES"
+          "guess": "KERR"
         },
         {
           "word": "2D",
-          "guess": "SODA"
+          "guess": "EGGERS"
         },
         {
           "word": "3D",
-          "guess": "FIDELITY"
+          "guess": "NAT"
         },
         {
           "word": "4A",
-          "guess": "FITCHET"
+          "guess": "FIDELITY"
         },
         {
-          "word": "5D",
-          "guess": "GRIEF"
+          "word": "5A",
+          "guess": "SORATA"
         },
         {
           "word": "6D",
-          "guess": "SODA"
+          "guess": "ANDY"
         },
         {
-          "word": "7A",
-          "guess": "IRAOLA"
+          "word": "7D",
+          "guess": "DOS"
         },
         {
           "word": "8A",
-          "guess": "SANTOS"
+          "guess": "OSWALD"
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 7
     }
   ]
 }

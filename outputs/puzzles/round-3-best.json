@@ -1,0 +1,228 @@
+{
+  "puzzle_id": "round-3-best",
+  "news_date": "2026-12-24",
+  "grid": [
+    "###JUDAH#",
+    "#######U#",
+    "##WROBEL#",
+    "#H#####K#",
+    "#A#MOYES#",
+    "#R#A#####",
+    "#TRIBE###",
+    "###L#####",
+    "##HEALEY#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "JUDAH",
+      "clue": "What is the surname of David Lammy's adviser who discussed reducing the frequency of Chogm?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "If the Commonwealth must change to survive, what could it become?",
+        "url": "https://www.theguardian.com/world/2026/dec/24/if-the-commonwealth-must-change-to-survive-what-could-it-become",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "HULKS",
+      "clue": "Which cinematic characters were featured riding dinosaurs in a restricted post-credits scene?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Avengers: Doomsday post-credits farrago shows that Marvel is taking its fans for granted. Bad idea",
+        "url": "https://www.theguardian.com/film/2026/dec/24/avengers-doomsday-post-credits-marvel-taking-fans-granted",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "WROBEL",
+      "clue": "What is the surname of the tech lead at the Oxford University Research Archive discussing bad AI bots?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "How AI \u2018bad bots\u2019 are threatening public access to UK cultural archives",
+        "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "HART",
+      "clue": "What is the surname of the host presenting the Victorian parlour games special?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Celebrity Parlour Games review \u2013 Miranda Hart is back \u2026 with half an hour of absolute nonsense",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/celebrity-parlour-games-review-miranda-hart-bbc",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "MOYES",
+      "clue": "What is the surname of Everton's manager who expressed frustration following a draw with Fulham?",
+      "topic": "sports",
+      "source": {
+        "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
+        "url": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "MAILE",
+      "clue": "What is the surname of Peel Hunt's analyst who described Imperial Brands' takeover price as thin gruel?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Look through the boardroom fug: Imperial Brands has capitulated too cheaply | Nils Pratley",
+        "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/24/imperial-brands-capitulated-too-cheaply-altria-japan-tobacco",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "TRIBE",
+      "clue": "Which debutant batter was placed in isolation after missing training due to illness?",
+      "topic": "sports",
+      "source": {
+        "title": "Fearless Tribe\u2019s debut reminded me of Alastair Cook and he must keep England place if fit | Mark Ramprakash",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/asa-tribe-england-south-africa-cricket-second-test-alastair-cook",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "HEALEY",
+      "clue": "What is the surname of the chancellor who announced exemptions for brownfield housing sites?",
+      "topic": "other",
+      "source": {
+        "title": "Labour faces legal challenge after exempting most brownfield sites from biodiversity rules",
+        "url": "https://www.theguardian.com/environment/2026/dec/24/labour-faces-legal-challenge-after-removing-most-brownfield-sites-from-biodiversity-rules",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SMITH"
+        },
+        {
+          "word": "2D",
+          "guess": "MUPPETS"
+        },
+        {
+          "word": "3A",
+          "guess": "HARRIS"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 0
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "HULKS"
+        },
+        {
+          "word": "3A",
+          "guess": "POWELL"
+        },
+        {
+          "word": "5A",
+          "guess": "MOYES"
+        },
+        {
+          "word": "4D",
+          "guess": "HART"
+        },
+        {
+          "word": "5D",
+          "guess": "MULLY"
+        },
+        {
+          "word": "6A",
+          "guess": "TRIBE"
+        },
+        {
+          "word": "7A",
+          "guess": "REEVES"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "JUDAH"
+        },
+        {
+          "word": "2D",
+          "guess": "MUPPETS"
+        },
+        {
+          "word": "3A",
+          "guess": "WROBEL"
+        },
+        {
+          "word": "4D",
+          "guess": "HART"
+        },
+        {
+          "word": "5A",
+          "guess": "MOYES"
+        },
+        {
+          "word": "5D",
+          "guess": "MAILE"
+        },
+        {
+          "word": "6A",
+          "guess": "TRIBE"
+        },
+        {
+          "word": "7A",
+          "guess": "REEVES"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5-2",
+  "news_date": "2026-12-26",
+  "grid": [
+    "##BIRD###",
+    "E#R######",
+    "TAIZ###C#",
+    "H#S##ROOT",
+    "A#T####L#",
+    "N#O####O#",
+    "##LUDWIG#",
+    "#######N#",
+    "####LAKE#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "BIRD",
+      "clue": "What animal does 21-year-old Christian in The Trust want to be?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Trust review \u2013 longtime friends Idris Elba and King Charles have brilliant chemistry",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-trust-review-netflix-idris-elba-king-charles-brilliant-chemistry",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "BRISTOL",
+      "clue": "Which city was named as the ketamine capital of Europe according to wastewater analysis?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Drugs are a drain on Britain\u2019s economy. Politicians must tackle the issue head on ",
+        "url": "https://www.theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "ETHAN",
+      "clue": "What is the first name of the actor who anchors the new show The Lowdown?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Lowdown review \u2013 can someone please shower Ethan Hawke with all the awards?",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-awards",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "TAIZ",
+      "clue": "In which Yemeni city did a Houthi drone strike kill seven civilians and wound 60 others at a school?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+        "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "COLOGNE",
+      "clue": "Which German city will see the end of a century of Ford vehicle production?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "\u2018Into the unknown\u2019: Cologne closure to end 100 years of Ford making cars in Germany",
+        "url": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 6,
+      "answer": "ROOT",
+      "clue": "Which England cricket captain was taken to hospital after falling on a boundary stake?",
+      "topic": "sports",
+      "source": {
+        "title": "Ground staff remove boundary stakes after injury to England captain Joe Root",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/ground-staff-remove-boundary-stakes-injury-england-captain-joe-root-south-africa-cricket-second-test",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "LUDWIG",
+      "clue": "Which BBC cosy-crime comedy drama features a puzzle-book author solving crimes alongside his sister-in-law?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ludwig Christmas special review \u2013 not even David Suchet can save this weak, will-this-do festive aside",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/ludwig-christmas-special-review-not-even-david-suchet-can-save-it",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "LAKE",
+      "clue": "What body of water reappeared in Death Valley due to heavy downpours?",
+      "topic": "other",
+      "source": {
+        "title": "Effects of \u2018Godzilla\u2019 El Ni\u00f1o could revive US interest in climate crisis, experts say",
+        "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "WOLF"
+        },
+        {
+          "word": "1D",
+          "guess": "BRUSSELS"
+        },
+        {
+          "word": "2D",
+          "guess": "ETHAN"
+        },
+        {
+          "word": "3A",
+          "guess": "TAIZ"
+        },
+        {
+          "word": "4D",
+          "guess": "COLOGNE"
+        },
+        {
+          "word": "5A",
+          "guess": "ROOT"
+        },
+        {
+          "word": "6A",
+          "guess": "LUDWIG"
+        },
+        {
+          "word": "7A",
+          "guess": "LAKE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BIRD"
+        },
+        {
+          "word": "2D",
+          "guess": "ETHAN"
+        },
+        {
+          "word": "3A",
+          "guess": "TAIZ"
+        },
+        {
+          "word": "4D",
+          "guess": "COLOGNE"
+        },
+        {
+          "word": "5A",
+          "guess": "ROOT"
+        },
+        {
+          "word": "6A",
+          "guess": "LUDWIG"
+        },
+        {
+          "word": "1D",
+          "guess": "BRISTOL"
+        },
+        {
+          "word": "7A",
+          "guess": "LAKE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "LION"
+        },
+        {
+          "word": "1D",
+          "guess": "BRISTOL"
+        },
+        {
+          "word": "2D",
+          "guess": "ETHAN"
+        },
+        {
+          "word": "3A",
+          "guess": "TAIZ"
+        },
+        {
+          "word": "4D",
+          "guess": "COLOGNE"
+        },
+        {
+          "word": "5A",
+          "guess": "ROOT"
+        },
+        {
+          "word": "6A",
+          "guess": "LUDWIG"
+        },
+        {
+          "word": "7A",
+          "guess": "LAKE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

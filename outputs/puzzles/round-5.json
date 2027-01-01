@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-26",
+  "grid": [
+    "#########",
+    "###C#P###",
+    "SHEARING#",
+    "#A#R#C###",
+    "#R#L#K##H",
+    "#J#E#L##U",
+    "ROOT#ELBA",
+    "###O####N",
+    "EGAN####G"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "CARLETON",
+      "clue": "What is the surname of the environmental economist at UC Berkeley discussing the unprecedented El Ni\u00f1o?",
+      "topic": "other",
+      "source": {
+        "title": "Effects of \u2018Godzilla\u2019 El Ni\u00f1o could revive US interest in climate crisis, experts say",
+        "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "PICKLE",
+      "clue": "What flavour of juice drinks and other foods is seeing a festive surge in sales?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
+        "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "SHEARING",
+      "clue": "What is the surname of Capital Economics' chief economist discussing stock market valuations?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "From AI crash to El Ni\u00f1o: five threats to the global economy in 2027",
+        "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "HARJO",
+      "clue": "What is the surname of the showrunner behind Reservation Dogs and The Lowdown?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Lowdown review \u2013 can someone please shower Ethan Hawke with all the awards?",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-awards",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "HUANG",
+      "clue": "What is the surname of Nvidia\u2019s CEO who described datacenters as a massive infrastructure buildout?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The year the big tech backlash got real",
+        "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "ROOT",
+      "clue": "What is the surname of the England cricket captain who fell on a boundary stake?",
+      "topic": "sports",
+      "source": {
+        "title": "Ground staff remove boundary stakes after injury to England captain Joe Root",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/ground-staff-remove-boundary-stakes-injury-england-captain-joe-root-south-africa-cricket-second-test",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 6,
+      "answer": "ELBA",
+      "clue": "What is the surname of the presenter who shows brilliant chemistry with King Charles in The Trust?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Trust review \u2013 longtime friends Idris Elba and King Charles have brilliant chemistry",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-trust-review-netflix-idris-elba-king-charles-brilliant-chemistry",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "EGAN",
+      "clue": "Who earned Hull a point against Liverpool with a controversial goal?",
+      "topic": "sports",
+      "source": {
+        "title": "Liverpool\u2019s Iraola left fuming as Egan earns Hull point with controversial goal",
+        "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PORTER"
+        },
+        {
+          "word": "2D",
+          "guess": "PICKLE"
+        },
+        {
+          "word": "3A",
+          "guess": "SHEPPARD"
+        },
+        {
+          "word": "4D",
+          "guess": "HARJO"
+        },
+        {
+          "word": "5D",
+          "guess": "HUANG"
+        },
+        {
+          "word": "6A",
+          "guess": "ROOT"
+        },
+        {
+          "word": "7A",
+          "guess": "ELBA"
+        },
+        {
+          "word": "8A",
+          "guess": "EGAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PORTER"
+        },
+        {
+          "word": "2D",
+          "guess": "PICKLE"
+        },
+        {
+          "word": "3A",
+          "guess": "SHERWOOD"
+        },
+        {
+          "word": "4D",
+          "guess": "HARJO"
+        },
+        {
+          "word": "5D",
+          "guess": "HUANG"
+        },
+        {
+          "word": "6A",
+          "guess": "ROOT"
+        },
+        {
+          "word": "7A",
+          "guess": "ELBA"
+        },
+        {
+          "word": "8A",
+          "guess": "EGAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PORTER"
+        },
+        {
+          "word": "2D",
+          "guess": "PICKLE"
+        },
+        {
+          "word": "3A",
+          "guess": "SHEARING"
+        },
+        {
+          "word": "4D",
+          "guess": "HAWKE"
+        },
+        {
+          "word": "5D",
+          "guess": "HUANG"
+        },
+        {
+          "word": "6A",
+          "guess": "ROOT"
+        },
+        {
+          "word": "7A",
+          "guess": "ELBA"
+        },
+        {
+          "word": "8A",
+          "guess": "EGAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}
