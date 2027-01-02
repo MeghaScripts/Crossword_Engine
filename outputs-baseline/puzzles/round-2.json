@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-23",
+  "grid": [
+    "##KERR###",
+    "###G###R#",
+    "###G###A#",
+    "FIDELITY#",
+    "###R#####",
+    "###SORATA",
+    "#D####N##",
+    "#OSWALD##",
+    "#S####Y##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "KERR",
+      "clue": "What is the surname of the Chelsea legend who unexpectedly returned to the club?",
+      "topic": "sports",
+      "source": {
+        "title": "Chelsea decide the best option to replace Sam Kerr \u2026 is to sign Sam Kerr",
+        "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "EGGERS",
+      "clue": "What is the surname of the director behind the folk-horror film Werwulf?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Werwulf review \u2013 Robert Eggers\u2019 muddy, bloody folk-horror rampages through medieval England",
+        "url": "https://www.theguardian.com/film/2026/dec/23/werwulf-movie-review-robert-eggers-aaron-taylor-johnson-lily-rose-depp-willem-dafoe",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "RAY",
+      "clue": "What is the first name of the artist who released the 1949 version of Jolly Old Saint Nicholas?",
+      "topic": "entertainment",
+      "source": {
+        "title": "\u2018Can\u2019t understand why it is ignored\u2019: readers\u2019 favourite lesser-known Christmas songs",
+        "url": "https://www.theguardian.com/music/2026/dec/23/readers-favourite-lesser-known-christmas-songs-rare-obscure-music",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "FIDELITY",
+      "clue": "Which major corporate pension provider reported that customer data was stolen in a cyber-attack?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
+        "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "SORATA",
+      "clue": "What is the name of the Bolivian municipality where miners are trapped after flash floods?",
+      "topic": "other",
+      "source": {
+        "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Ni\u00f1o bites",
+        "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 7,
+      "answer": "ANDY",
+      "clue": "What is the first name of the Methodist church minister and vice-chair of Christians on the Left who wrote about the Christmas story?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The Christmas story is a rebuttal to the hard right | Letter",
+        "url": "https://www.theguardian.com/world/2026/dec/23/the-christmas-story-is-a-rebuttal-to-the-hard-right",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 7,
+      "col": 2,
+      "answer": "DOS",
+      "clue": "What is the first word of the 400m hurdles world record-holder's surname?",
+      "topic": "sports",
+      "source": {
+        "title": "Alison dos Santos: \u2018I\u2019m glad I have the scar \u2013 it shows I\u2019ve been fighting since I was a baby\u2019",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/alison-dos-santos-400m-hurdles-athletics-world-record-holder-karsten-warholm-rai-benjamin",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "OSWALD",
+      "clue": "What is the surname of the passenger left stranded on a jet bridge due to a mobility scooter staff error?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Adam told Jetstar days in advance that he was travelling with a mobility scooter. A staff error left him stranded on a jet bridge",
+        "url": "https://www.theguardian.com/business/2026/dec/24/jetstar-passenger-mobility-scooter-travelling-with-disabilities-australia",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KERR"
+        },
+        {
+          "word": "2D",
+          "guess": "EGGERS"
+        },
+        {
+          "word": "3D",
+          "guess": "NAT"
+        },
+        {
+          "word": "4A",
+          "guess": "FIDELITY"
+        },
+        {
+          "word": "5A",
+          "guess": "SORATA"
+        },
+        {
+          "word": "6D",
+          "guess": "ADAM"
+        },
+        {
+          "word": "7D",
+          "guess": "DOS"
+        },
+        {
+          "word": "8A",
+          "guess": "ADAM"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KERR"
+        },
+        {
+          "word": "2D",
+          "guess": "EGGERS"
+        },
+        {
+          "word": "3D",
+          "guess": "RAY"
+        },
+        {
+          "word": "4A",
+          "guess": "FIDELITY"
+        },
+        {
+          "word": "5A",
+          "guess": "SORATA"
+        },
+        {
+          "word": "6D",
+          "guess": "ADAM"
+        },
+        {
+          "word": "7D",
+          "guess": "DOS"
+        },
+        {
+          "word": "8A",
+          "guess": "ADAM"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KERR"
+        },
+        {
+          "word": "2D",
+          "guess": "EGGERS"
+        },
+        {
+          "word": "3D",
+          "guess": "NAT"
+        },
+        {
+          "word": "4A",
+          "guess": "FIDELITY"
+        },
+        {
+          "word": "5A",
+          "guess": "SORATA"
+        },
+        {
+          "word": "6D",
+          "guess": "ANDY"
+        },
+        {
+          "word": "7D",
+          "guess": "DOS"
+        },
+        {
+          "word": "8A",
+          "guess": "OSWALD"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

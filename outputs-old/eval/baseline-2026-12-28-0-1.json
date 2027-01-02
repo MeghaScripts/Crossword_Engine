@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-baseline-2026-12-28-0",
+  "news_date": "2026-12-28",
+  "grid": [
+    "###OCEAN#",
+    "####O####",
+    "##BURNHAM",
+    "P###A####",
+    "ARBELOA##",
+    "T#A######",
+    "E#KIKI###",
+    "R#E######",
+    "#CROSBY##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "OCEAN",
+      "clue": "Frank released his first song in six years to evoke Christmas heartache.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Frank Ocean\u2019s first song in six years stunningly evokes Christmas heartache \u2013 and new year\u2019s resolve",
+        "url": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "CORAL",
+      "clue": "Stanford researchers discovered a way to reverse bleaching in this marine organism in just seven weeks.",
+      "topic": "other",
+      "source": {
+        "title": "Seven pieces of good US environment news that defied Trump\u2019s rollbacks",
+        "url": "https://www.theguardian.com/environment/2026/dec/28/good-environment-news-trump-rollbacks",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "BURNHAM",
+      "clue": "Which politician was urged by MPs to give unequivocal condemnation of a US strike on Cuba?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK expresses \u2018concern\u2019 over US strike on Cuba without condemning Trump\u2019s actions",
+        "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "PATER",
+      "clue": "James scored a hat-trick and this teenager starred for Northampton.",
+      "topic": "sports",
+      "source": {
+        "title": "Teenager Pater steers Northampton past Harlequins in Twickenham thriller",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/harlequins-northampton-prem-rugby-union-match-report",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "ARBELOA",
+      "clue": "Which embattled Fulham manager faced intense scrutiny after sliding into relegation trouble?",
+      "topic": "sports",
+      "source": {
+        "title": "Fulham eye V\u00edtor Pereira as replacement for under-fire Arbeloa",
+        "url": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "BAKER",
+      "clue": "Which surname belongs to the player with an injured toe during the South Africa match?",
+      "topic": "sports",
+      "source": {
+        "title": " Bedingham\u2019s brilliant 182 leaves England facing record run chase to beat South Africa ",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/south-africa-england-second-test-day-three-match-report-cricket",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "KIKI",
+      "clue": "Which young witch in a Studio Ghibli film starts a delivery business on a broomstick?",
+      "topic": "entertainment",
+      "source": {
+        "title": "\u2018Whenever I feel like I\u2019ve lost my direction\u2019: why Kiki\u2019s Delivery Service is my feelgood movie",
+        "url": "https://www.theguardian.com/film/2026/dec/28/kikis-delivery-service-hayao-miyazaki-feelgood-movie",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "CROSBY",
+      "clue": "Which legendary crooner secured a US No 1 album nearly 69 years after his previous one?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record",
+        "url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "OCEAN"
+        },
+        {
+          "word": "4D",
+          "guess": "PATER"
+        },
+        {
+          "word": "5A",
+          "guess": "ARBELOA"
+        },
+        {
+          "word": "6D",
+          "guess": "BAKER"
+        },
+        {
+          "word": "7A",
+          "guess": "KIKI"
+        },
+        {
+          "word": "8A",
+          "guess": "CROSBY"
+        },
+        {
+          "word": "3A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "2D",
+          "guess": "CORAL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "OCEAN"
+        },
+        {
+          "word": "2D",
+          "guess": "CORAL"
+        },
+        {
+          "word": "3A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "4D",
+          "guess": "PATER"
+        },
+        {
+          "word": "5A",
+          "guess": "ARBELOA"
+        },
+        {
+          "word": "6D",
+          "guess": "BEDINGHAM"
+        },
+        {
+          "word": "7A",
+          "guess": "KIKI"
+        },
+        {
+          "word": "8A",
+          "guess": "CROSBY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "OCEAN"
+        },
+        {
+          "word": "2D",
+          "guess": "CORAL"
+        },
+        {
+          "word": "3A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "4D",
+          "guess": "PATER"
+        },
+        {
+          "word": "5A",
+          "guess": "ARBELOA"
+        },
+        {
+          "word": "6D",
+          "guess": "PATER"
+        },
+        {
+          "word": "7A",
+          "guess": "KIKI"
+        },
+        {
+          "word": "8A",
+          "guess": "CROSBY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

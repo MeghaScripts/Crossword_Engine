@@ -1,0 +1,228 @@
+{
+  "puzzle_id": "round-3-2",
+  "news_date": "2026-12-24",
+  "grid": [
+    "##VIJAY##",
+    "####A####",
+    "##SORATA#",
+    "##H#R###I",
+    "##E#O###N",
+    "##L#L###D",
+    "##T#DUBAI",
+    "##E#S#O#A",
+    "HART##B##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "VIJAY",
+      "clue": "What is the first name of Shah Rukh Khan's globetrotting assassin character in King?",
+      "topic": "entertainment",
+      "source": {
+        "title": "King review \u2013 Shah Rukh Khan as funny-charming as ever in glorious festive-season dadsploitation",
+        "url": "https://www.theguardian.com/film/2026/dec/24/king-review-shah-rukh-khan-glorious-dadsploitation-suhana-khan",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "JARROLDS",
+      "clue": "Which Norwich department store is bucking high street trends?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "\u2018Collective independence\u2019: how one UK department store has bucked the trend to thrive",
+        "url": "https://www.theguardian.com/business/2026/dec/24/jarrolds-norwich-department-store-thriving",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "SORATA",
+      "clue": "Near which Bolivian town were miners trapped by El Ni\u00f1o floods?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "26 Bolivian miners trapped by El Ni\u00f1o floods rescued after two days underground",
+        "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "SHELTER",
+      "clue": "Which housing charity was placed on Reform UK's anti-party blocklist?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Reform includes children\u2019s commissioner and Shelter on \u2018anti-party\u2019 blocklist",
+        "url": "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "INDIA",
+      "clue": "Name the country hosting Brazil in an international football friendly in Kolkata.",
+      "topic": "sports",
+      "source": {
+        "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
+        "url": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "DUBAI",
+      "clue": "Name the city hosting the cruiserweight boxing bout at Coca-Cola Arena.",
+      "topic": "sports",
+      "source": {
+        "title": "Jake Paul\u2019s boxing career at a crossroads after brutal knockout by C\u00e9dric Doumb\u00e9",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 7,
+      "col": 7,
+      "answer": "BOB",
+      "clue": "First name of the television angler fishing in north Norfolk waters.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Christmas Eve TV: Miranda Hart\u2019s games night is such fun",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/tv-tonight-celebrity-parlour-games-miranda-hart",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "HART",
+      "clue": "What is the surname of the host of Celebrity Parlour Games?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Celebrity Parlour Games review \u2013 Miranda Hart is back \u2026 with half an hour of absolute nonsense",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/celebrity-parlour-games-review-miranda-hart-bbc",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KING"
+        },
+        {
+          "word": "2D",
+          "guess": "JARROLD"
+        },
+        {
+          "word": "3A",
+          "guess": "ORURO"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 0
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "VIJAY"
+        },
+        {
+          "word": "7A",
+          "guess": "HART"
+        },
+        {
+          "word": "6D",
+          "guess": "BOB"
+        },
+        {
+          "word": "2D",
+          "guess": "JARROLDS"
+        },
+        {
+          "word": "3A",
+          "guess": "ORURO"
+        },
+        {
+          "word": "3D",
+          "guess": "SHELTER"
+        },
+        {
+          "word": "4D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "5A",
+          "guess": "DUBAI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KING"
+        },
+        {
+          "word": "2D",
+          "guess": "JARROLDS"
+        },
+        {
+          "word": "3A",
+          "guess": "SORATA"
+        },
+        {
+          "word": "3D",
+          "guess": "SHELTER"
+        },
+        {
+          "word": "4D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "5A",
+          "guess": "DUBAI"
+        },
+        {
+          "word": "6D",
+          "guess": "BOB"
+        },
+        {
+          "word": "7A",
+          "guess": "HART"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1-2",
+  "news_date": "2026-12-22",
+  "grid": [
+    "###M#####",
+    "#ROAN##S#",
+    "###T#ISAK",
+    "###H###V#",
+    "#B#I###E#",
+    "#Y#A#M#L#",
+    "ARISTOTLE",
+    "#N###L###",
+    "#E##KERR#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "MATHIAS",
+      "clue": "What was the first name of the 15-year-old whose tragic death led his parents to sue OpenAI?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "\u2018We were careful about his safety, but ChatGPT came from nowhere\u2019: why I am determined to talk about my son\u2019s death",
+        "url": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "ROAN",
+      "clue": "Which musical artist shares a surname that Gerard Morgan thinks sounds like a village in the Peak District?",
+      "topic": "other",
+      "source": {
+        "title": "Making the whine flow at Christmas | Brief letters",
+        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/22/making-the-whine-flow-at-christmas",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "SAVELL",
+      "clue": "What is the surname of the young actor praised for his performance as Adrian Mole?",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Oliver Savell is fantastic as teenage diarist Adrian Mole ",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/tv-tonight-oliver-savell-is-fantastic-as-teenage-diarist-adrian-mole",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 6,
+      "answer": "ISAK",
+      "clue": "Whose shirt was pulled by Jurri\u00ebn Timber during a 1-0 defeat by Arsenal at Anfield?",
+      "topic": "sports",
+      "source": {
+        "title": "\u2018I prefer to lose than be dishonest\u2019: De Zerbi claims Spurs will not play-act for penalties",
+        "url": "https://www.theguardian.com/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "BYRNE",
+      "clue": "Which chair of the business select committee called Royal Mail bosses in for questioning over late deliveries?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MPs call in Royal Mail bosses to address \u2018national scandal\u2019 of very late deliveries",
+        "url": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "MOLE",
+      "clue": "Which fictional diarist from Sue Townsend's bestselling book is adapted for television by David Nicholls?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Secret Diary of Adrian Mole Aged 13 \u00be review \u2013 maybe this TV version should never have happened ",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/the-secret-diary-of-adrian-mole-aged-13-review-bbc",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "ARISTOTLE",
+      "clue": "Which ancient philosopher taught Alexander the Great at the gymnasium where a mosaic was found?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Huge mosaic found at \u2018world\u2019s first university\u2019 where Aristotle taught Alexander the Great",
+        "url": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "KERR",
+      "clue": "Which star striker has re-signed for Chelsea from Gotham FC in a shock transfer deal?",
+      "topic": "sports",
+      "source": {
+        "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
+        "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "UNKNOWN"
+        },
+        {
+          "word": "2A",
+          "guess": "UNKNOWN"
+        },
+        {
+          "word": "3D",
+          "guess": "SAVELL"
+        },
+        {
+          "word": "4A",
+          "guess": "ISAK"
+        },
+        {
+          "word": "5D",
+          "guess": "JONES"
+        },
+        {
+          "word": "6D",
+          "guess": "MOLE"
+        },
+        {
+          "word": "7A",
+          "guess": "ARISTOTLE"
+        },
+        {
+          "word": "8A",
+          "guess": "KERR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PATRICK"
+        },
+        {
+          "word": "2A",
+          "guess": "NONE"
+        },
+        {
+          "word": "3D",
+          "guess": "SAVELL"
+        },
+        {
+          "word": "4A",
+          "guess": "SALA"
+        },
+        {
+          "word": "5D",
+          "guess": "DARBY"
+        },
+        {
+          "word": "6D",
+          "guess": "MOLE"
+        },
+        {
+          "word": "7A",
+          "guess": "ARISTOTLE"
+        },
+        {
+          "word": "8A",
+          "guess": "KERR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MATHIAS"
+        },
+        {
+          "word": "2A",
+          "guess": "JANS"
+        },
+        {
+          "word": "3D",
+          "guess": "SAVELL"
+        },
+        {
+          "word": "4A",
+          "guess": "SALA"
+        },
+        {
+          "word": "5D",
+          "guess": "BYRNE"
+        },
+        {
+          "word": "6D",
+          "guess": "MOLE"
+        },
+        {
+          "word": "7A",
+          "guess": "ARISTOTLE"
+        },
+        {
+          "word": "8A",
+          "guess": "KERR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

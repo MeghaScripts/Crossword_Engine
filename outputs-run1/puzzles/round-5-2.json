@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5-2",
+  "news_date": "2026-12-26",
+  "grid": [
+    "######O##",
+    "###FORD#C",
+    "######U#A",
+    "###T##D#R",
+    "###A#HULL",
+    "##LIPA##E",
+    "###Z#W##T",
+    "#####K##O",
+    "#HUGHES#N"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "ODUDU",
+      "clue": "What is the surname of the TV presenter who discussed her bug bites after leaving the jungle?",
+      "topic": "entertainment",
+      "source": {
+        "title": "\u2018It was psychological warfare\u2019: AJ Odudu on her I\u2019m a Celebrity jungle nightmare",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/aj-odudu-on-her-im-a-celebrity-jungle-nightmare-mariella-frostrup",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "FORD",
+      "clue": "Which car manufacturer announced it would halt all vehicle production at its Cologne-Niehl plant by June 2028?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "\u2018Into the unknown\u2019: Cologne closure to end 100 years of Ford making cars in Germany",
+        "url": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "CARLETON",
+      "clue": "What is the surname of the environmental economist at the University of California, Berkeley, who noted that the unprecedented El Ni\u00f1o is the talk of the town?",
+      "topic": "other",
+      "source": {
+        "title": "Effects of \u2018Godzilla\u2019 El Ni\u00f1o could revive US interest in climate crisis, experts say",
+        "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "TAIZ",
+      "clue": "In which Yemeni city did a drone strike on a school kill seven civilians?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+        "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "HULL",
+      "clue": "Which team earned a point against Liverpool through a controversial goal by John Egan?",
+      "topic": "sports",
+      "source": {
+        "title": "Liverpool\u2019s Iraola left fuming as Egan earns Hull point with controversial goal",
+        "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "HAWKE",
+      "clue": "What is the surname of the actor who stars as the primary vehicle in Sterlin Harjo's show The Lowdown?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Lowdown review \u2013 can someone please shower Ethan Hawke with all the awards?",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-awards",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "LIPA",
+      "clue": "What is the surname of the singer whose viral TikTok of loading her Diet Coke with pickles and jalape\u00f1os boosted pickle popularity?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
+        "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "HUGHES",
+      "clue": "What is the surname of Lucy's son who joins the family trip to Yorkshire in the Ludwig Christmas special?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ludwig Christmas special review \u2013 not even David Suchet can save this weak, will-this-do festive aside",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/ludwig-christmas-special-review-not-even-david-suchet-can-save-it",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "ODUDU"
+        },
+        {
+          "word": "2A",
+          "guess": "FORD"
+        },
+        {
+          "word": "3D",
+          "guess": "PORTER"
+        },
+        {
+          "word": "4D",
+          "guess": "TAIZ"
+        },
+        {
+          "word": "5A",
+          "guess": "HULL"
+        },
+        {
+          "word": "5D",
+          "guess": "HAWKE"
+        },
+        {
+          "word": "6A",
+          "guess": "LIZZO"
+        },
+        {
+          "word": "7A",
+          "guess": "LUDWIG"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "ODUDU"
+        },
+        {
+          "word": "2A",
+          "guess": "FORD"
+        },
+        {
+          "word": "3D",
+          "guess": "PORTER"
+        },
+        {
+          "word": "4D",
+          "guess": "TAIZ"
+        },
+        {
+          "word": "5A",
+          "guess": "HULL"
+        },
+        {
+          "word": "5D",
+          "guess": "HAWKE"
+        },
+        {
+          "word": "6A",
+          "guess": "LIZZO"
+        },
+        {
+          "word": "7A",
+          "guess": "HUGHES"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "FORD"
+        },
+        {
+          "word": "4D",
+          "guess": "TAIZ"
+        },
+        {
+          "word": "5A",
+          "guess": "HULL"
+        },
+        {
+          "word": "6A",
+          "guess": "LIPA"
+        },
+        {
+          "word": "1D",
+          "guess": "ODUDU"
+        },
+        {
+          "word": "3D",
+          "guess": "HANAWALT"
+        },
+        {
+          "word": "5D",
+          "guess": "HAWKE"
+        },
+        {
+          "word": "7A",
+          "guess": "GEORGE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

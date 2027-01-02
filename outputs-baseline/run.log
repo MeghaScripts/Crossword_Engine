@@ -1,0 +1,207 @@
+2027-01-01 13:32:51,737 candidates: 2026-12-22 batch 1: 6 valid, 2 rejected
+2027-01-01 13:32:51,742 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 2)]
+2027-01-01 13:33:00,131 candidates: 2026-12-22 batch 2: 20 valid, 16 rejected
+2027-01-01 13:33:00,132 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 5), ('duplicate answer', 4), ('answer must be 3-9 letters A-Z', 3)]
+2027-01-01 13:33:12,327 pipeline: round-1 solved: {'sports_fan': 6, 'entertainment_fan': 6, 'current_affairs_fan': 7}
+2027-01-01 13:33:19,799 candidates: 2026-12-22 batch 1: 7 valid, 5 rejected
+2027-01-01 13:33:19,799 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 2), ('clue gives away the answer', 1), ('answer must be 3-9 letters A-Z', 1)]
+2027-01-01 13:33:24,864 candidates: 2026-12-22 batch 2: 3 valid, 5 rejected
+2027-01-01 13:33:24,864 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 2), ('duplicate answer', 1), ('clue gives the other part of the name', 1)]
+2027-01-01 13:33:42,741 candidates: 2026-12-22 batch 3: 18 valid, 22 rejected
+2027-01-01 13:33:42,742 candidates: top rejection reasons: [('duplicate answer', 9), ('answer is not a whole word in the evidence', 8), ('answer must be 3-9 letters A-Z', 3)]
+2027-01-01 13:33:55,946 pipeline: round-1-2 solved: {'sports_fan': 5, 'entertainment_fan': 4, 'current_affairs_fan': 6}
+2027-01-01 13:33:59,730 learner: reflection: 1 change(s) from model
+2027-01-01 13:34:07,409 llm: gemini:gemini-3.5-flash-lite returned invalid JSON (attempt 1)
+2027-01-01 13:34:09,461 candidates: 2026-12-23 batch 1: 25 valid, 11 rejected
+2027-01-01 13:34:09,462 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 5), ('evidence not found in article', 3), ('answer must be 3-9 letters A-Z', 2)]
+2027-01-01 13:34:30,602 pipeline: round-2 solved: {'sports_fan': 5, 'entertainment_fan': 6, 'current_affairs_fan': 7}
+2027-01-01 13:34:39,365 candidates: 2026-12-23 batch 1: 30 valid, 10 rejected
+2027-01-01 13:34:39,366 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 4), ('clue gives the other part of the name', 2), ('answer must be 3-9 letters A-Z', 2)]
+2027-01-01 13:34:48,165 llm: HTTP 429, retrying in 15s
+2027-01-01 13:35:08,328 pipeline: round-2-2 solved: {'sports_fan': 7, 'entertainment_fan': 7, 'current_affairs_fan': 7}
+2027-01-01 13:35:16,761 candidates: 2026-12-23 batch 1: 26 valid, 10 rejected
+2027-01-01 13:35:16,762 candidates: top rejection reasons: [('clue gives the other part of the name', 4), ('answer is not a whole word in the evidence', 3), ('answer must be 3-9 letters A-Z', 1)]
+2027-01-01 13:35:31,072 pipeline: round-2-best solved: {'sports_fan': 5, 'entertainment_fan': 4, 'current_affairs_fan': 8}
+2027-01-01 13:35:41,009 candidates: 2026-12-23 batch 1: 26 valid, 11 rejected
+2027-01-01 13:35:41,009 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 7), ('clue gives the other part of the name', 2), ('answer must be 3-9 letters A-Z', 2)]
+2027-01-01 13:35:47,862 candidates: 2026-12-23 batch 2: 10 valid, 8 rejected
+2027-01-01 13:35:47,863 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 6), ('evidence not found in article', 1), ('clue gives away the answer', 1)]
+2027-01-01 13:35:57,544 llm: HTTP 429, retrying in 15s
+2027-01-01 13:36:19,406 pipeline: round-2-best-2 solved: {'sports_fan': 6, 'entertainment_fan': 7, 'current_affairs_fan': 8}
+2027-01-01 13:36:21,374 learner: reflection: 1 change(s) from model
+2027-01-01 13:36:28,850 candidates: 2026-12-24 batch 1: 28 valid, 9 rejected
+2027-01-01 13:36:28,850 candidates: top rejection reasons: [('answer must be 3-9 letters A-Z', 4), ('answer is not a whole word in the evidence', 4), ('clue gives away the answer', 1)]
+2027-01-01 13:36:37,904 llm: gemini:gemini-3.5-flash-lite returned invalid JSON (attempt 1)
+2027-01-01 13:36:45,443 candidates: 2026-12-24 batch 2: 22 valid, 14 rejected
+2027-01-01 13:36:45,444 candidates: top rejection reasons: [('duplicate answer', 6), ('answer is not a whole word in the evidence', 5), ('answer must be 3-9 letters A-Z', 2)]
+2027-01-01 13:37:00,670 pipeline: round-3 solved: {'sports_fan': 4, 'entertainment_fan': 2, 'current_affairs_fan': 5}
+2027-01-01 13:37:09,682 candidates: 2026-12-24 batch 1: 26 valid, 10 rejected
+2027-01-01 13:37:09,682 candidates: top rejection reasons: [('answer must be 3-9 letters A-Z', 4), ('answer is not a whole word in the evidence', 4), ('evidence not found in article', 2)]
+2027-01-01 13:37:19,015 candidates: 2026-12-24 batch 2: 0 valid, 36 rejected
+2027-01-01 13:37:19,015 candidates: top rejection reasons: [('missing or malformed field', 36)]
+2027-01-01 13:37:28,011 candidates: 2026-12-24 batch 3: 2 valid, 34 rejected
+2027-01-01 13:37:28,012 candidates: top rejection reasons: [('duplicate answer', 32), ('answer is not a whole word in the evidence', 2)]
+2027-01-01 13:37:41,836 pipeline: round-3-2 solved: {'sports_fan': 1, 'entertainment_fan': 4, 'current_affairs_fan': 5}
+2027-01-01 13:37:50,235 candidates: 2026-12-24 batch 1: 28 valid, 7 rejected
+2027-01-01 13:37:50,235 candidates: top rejection reasons: [('answer must be 3-9 letters A-Z', 3), ('answer is not a whole word in the evidence', 3), ('evidence not found in article', 1)]
+2027-01-01 13:38:00,989 candidates: 2026-12-24 batch 2: 20 valid, 16 rejected
+2027-01-01 13:38:00,990 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 7), ('duplicate answer', 7), ('answer must be 3-9 letters A-Z', 2)]
+2027-01-01 13:38:13,682 candidates: 2026-12-24 batch 3: 8 valid, 31 rejected
+2027-01-01 13:38:13,682 candidates: top rejection reasons: [('duplicate answer', 11), ('answer is not a whole word in the evidence', 6), ('answer must be 3-9 letters A-Z', 6)]
+2027-01-01 13:38:31,844 pipeline: round-3-best solved: {'sports_fan': 0, 'entertainment_fan': 4, 'current_affairs_fan': 6}
+2027-01-01 13:38:37,950 llm: gemini:gemini-3.5-flash-lite returned invalid JSON (attempt 1)
+2027-01-01 13:38:44,392 llm: gemini:gemini-3.5-flash-lite returned invalid JSON (attempt 2)
+2027-01-01 13:38:52,492 candidates: 2026-12-24 batch 1: 25 valid, 11 rejected
+2027-01-01 13:38:52,493 candidates: top rejection reasons: [('answer must be 3-9 letters A-Z', 4), ('clue gives the other part of the name', 2), ('evidence not found in article', 2)]
+2027-01-01 13:38:58,635 candidates: 2026-12-24 batch 2: 2 valid, 6 rejected
+2027-01-01 13:38:58,635 candidates: top rejection reasons: [('duplicate answer', 3), ('answer is not a whole word in the evidence', 3)]
+2027-01-01 13:39:11,587 candidates: 2026-12-24 batch 3: 14 valid, 23 rejected
+2027-01-01 13:39:11,587 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 8), ('duplicate answer', 7), ('clue gives the other part of the name', 4)]
+2027-01-01 13:39:22,106 pipeline: round-3-best-2 solved: {'sports_fan': 6, 'entertainment_fan': 5, 'current_affairs_fan': 6}
+2027-01-01 13:39:25,463 learner: reflection: 0 change(s) from rules
+2027-01-01 13:39:29,567 candidates: 2026-12-25 batch 1: 5 valid, 3 rejected
+2027-01-01 13:39:29,567 candidates: top rejection reasons: [('clue gives the other part of the name', 1), ('answer is not a whole word in the evidence', 1), ('duplicate answer', 1)]
+2027-01-01 13:39:33,866 candidates: 2026-12-25 batch 2: 2 valid, 6 rejected
+2027-01-01 13:39:33,866 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 6)]
+2027-01-01 13:39:42,257 candidates: 2026-12-25 batch 3: 28 valid, 9 rejected
+2027-01-01 13:39:42,258 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 5), ('clue gives away the answer', 1), ('answer must be 3-9 letters A-Z', 1)]
+2027-01-01 13:39:55,367 pipeline: round-4 solved: {'sports_fan': 4, 'entertainment_fan': 4, 'current_affairs_fan': 7}
+2027-01-01 13:39:59,813 candidates: 2026-12-25 batch 1: 11 valid, 3 rejected
+2027-01-01 13:39:59,813 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 2), ('clue gives away the answer', 1)]
+2027-01-01 13:40:09,496 candidates: 2026-12-25 batch 2: 10 valid, 26 rejected
+2027-01-01 13:40:09,496 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 22), ('evidence not found in article', 2), ('clue gives the other part of the name', 1)]
+2027-01-01 13:40:29,568 pipeline: round-4-2 solved: {'sports_fan': 6, 'entertainment_fan': 6, 'current_affairs_fan': 5}
+2027-01-01 13:40:31,678 learner: reflection: 0 change(s) from rules
+2027-01-01 13:40:39,398 candidates: 2026-12-26 batch 1: 29 valid, 7 rejected
+2027-01-01 13:40:39,399 candidates: top rejection reasons: [('answer must be 3-9 letters A-Z', 5), ('answer is not a whole word in the evidence', 1), ('clue gives the other part of the name', 1)]
+2027-01-01 13:40:48,242 pipeline: round-5 solved: {'sports_fan': 6, 'entertainment_fan': 6, 'current_affairs_fan': 6}
+2027-01-01 13:40:56,705 candidates: 2026-12-26 batch 1: 0 valid, 36 rejected
+2027-01-01 13:40:56,706 candidates: top rejection reasons: [('missing or malformed field', 36)]
+2027-01-01 13:41:00,496 candidates: 2026-12-26 batch 2: 3 valid, 5 rejected
+2027-01-01 13:41:00,497 candidates: top rejection reasons: [('answer must be 3-9 letters A-Z', 2), ('answer is not a whole word in the evidence', 1), ('clue gives the other part of the name', 1)]
+2027-01-01 13:41:04,972 candidates: 2026-12-26 batch 3: 2 valid, 4 rejected
+2027-01-01 13:41:04,973 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 4)]
+2027-01-01 13:41:08,971 candidates: 2026-12-26 batch 4: 4 valid, 4 rejected
+2027-01-01 13:41:08,972 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 3), ('answer must be 3-9 letters A-Z', 1)]
+2027-01-01 13:41:15,239 pipeline: round-5-2 solved: {'sports_fan': 6, 'entertainment_fan': 8, 'current_affairs_fan': 7}
+2027-01-01 13:41:17,650 learner: reflection: 1 change(s) from rules
+2027-01-01 13:41:27,525 candidates: 2026-12-29 batch 1: 29 valid, 7 rejected
+2027-01-01 13:41:27,528 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 2), ('answer must be 3-9 letters A-Z', 2), ('clue gives the other part of the name', 2)]
+2027-01-01 13:41:47,241 candidates: 2026-12-29 batch 2: 0 valid, 100 rejected
+2027-01-01 13:41:47,241 candidates: top rejection reasons: [('missing or malformed field', 100)]
+2027-01-01 13:41:57,529 candidates: 2026-12-29 batch 3: 4 valid, 32 rejected
+2027-01-01 13:41:57,529 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 22), ('answer must be 3-9 letters A-Z', 3), ('duplicate answer', 2)]
+2027-01-01 13:42:08,690 pipeline: eval-baseline-2026-12-29-0 solved: {'sports_fan': 0, 'entertainment_fan': 4, 'current_affairs_fan': 7}
+2027-01-01 13:42:18,523 pipeline: eval-baseline-2026-12-29-0 solved: {'sports_fan': 5, 'entertainment_fan': 4, 'current_affairs_fan': 7}
+2027-01-01 13:42:23,332 llm: HTTP 429, retrying in 15s
+2027-01-01 13:42:39,510 llm: HTTP 429, retrying in 30s
+2027-01-01 13:43:17,224 pipeline: eval-baseline-2026-12-29-0 solved: {'sports_fan': 5, 'entertainment_fan': 4, 'current_affairs_fan': 7}
+2027-01-01 13:43:34,659 candidates: 2026-12-29 batch 1: 18 valid, 18 rejected
+2027-01-01 13:43:34,660 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 4), ('clue gives the other part of the name', 2), ('answer must be 3-9 letters A-Z', 1)]
+2027-01-01 13:43:40,338 candidates: 2026-12-29 batch 2: 1 valid, 4 rejected
+2027-01-01 13:43:40,338 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 4)]
+2027-01-01 13:43:50,302 candidates: 2026-12-29 batch 3: 0 valid, 36 rejected
+2027-01-01 13:43:50,303 candidates: top rejection reasons: [('missing or malformed field', 36)]
+2027-01-01 13:44:04,158 pipeline: eval-baseline-2026-12-29-1 solved: {'sports_fan': 5, 'entertainment_fan': 4, 'current_affairs_fan': 5}
+2027-01-01 13:44:18,971 pipeline: eval-baseline-2026-12-29-1 solved: {'sports_fan': 6, 'entertainment_fan': 4, 'current_affairs_fan': 5}
+2027-01-01 13:44:23,612 llm: HTTP 429, retrying in 15s
+2027-01-01 13:44:42,702 llm: HTTP 429, retrying in 15s
+2027-01-01 13:44:58,469 llm: HTTP 429, retrying in 30s
+2027-01-01 13:45:33,599 pipeline: eval-baseline-2026-12-29-1 solved: {'sports_fan': 6, 'entertainment_fan': 4, 'current_affairs_fan': 5}
+2027-01-01 13:45:45,399 llm: HTTP 429, retrying in 15s
+2027-01-01 13:46:06,873 candidates: 2026-12-30 batch 1: 4 valid, 4 rejected
+2027-01-01 13:46:06,874 candidates: top rejection reasons: [('answer must be 3-9 letters A-Z', 2), ("reviewer: Alexandr Wang's first name is Alexandr and surname is Wang, but Meta's", 1), ('reviewer: Pedro Alliana is the vice president of Paraguay, not the president (Sa', 1)]
+2027-01-01 13:46:10,881 candidates: 2026-12-30 batch 2: 3 valid, 5 rejected
+2027-01-01 13:46:10,882 candidates: top rejection reasons: [('answer must be 3-9 letters A-Z', 2), ('clue gives away the answer', 1), ('answer is not a whole word in the evidence', 1)]
+2027-01-01 13:46:15,654 candidates: 2026-12-30 batch 3: 6 valid, 4 rejected
+2027-01-01 13:46:15,655 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 2), ('duplicate answer', 1), ('answer must be 3-9 letters A-Z', 1)]
+2027-01-01 13:46:23,665 pipeline: eval-baseline-2026-12-30-0 solved: {'sports_fan': 7, 'entertainment_fan': 6, 'current_affairs_fan': 7}
+2027-01-01 13:46:30,221 pipeline: eval-baseline-2026-12-30-0 solved: {'sports_fan': 7, 'entertainment_fan': 6, 'current_affairs_fan': 7}
+2027-01-01 13:46:37,031 pipeline: eval-baseline-2026-12-30-0 solved: {'sports_fan': 7, 'entertainment_fan': 6, 'current_affairs_fan': 7}
+2027-01-01 13:46:37,526 llm: HTTP 429, retrying in 15s
+2027-01-01 13:46:54,187 llm: HTTP 429, retrying in 15s
+2027-01-01 13:47:21,419 candidates: 2026-12-30 batch 1: 5 valid, 3 rejected
+2027-01-01 13:47:21,419 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 2), ('answer must be 3-9 letters A-Z', 1)]
+2027-01-01 13:47:25,534 candidates: 2026-12-30 batch 2: 4 valid, 3 rejected
+2027-01-01 13:47:25,535 candidates: top rejection reasons: [('answer must be 3-9 letters A-Z', 2), ('answer is not a whole word in the evidence', 1)]
+2027-01-01 13:47:38,624 candidates: 2026-12-30 batch 3: 17 valid, 19 rejected
+2027-01-01 13:47:38,624 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 12), ('answer must be 3-9 letters A-Z', 3), ('duplicate answer', 2)]
+2027-01-01 13:47:53,166 pipeline: eval-baseline-2026-12-30-1 solved: {'sports_fan': 6, 'entertainment_fan': 5, 'current_affairs_fan': 5}
+2027-01-01 13:47:53,879 llm: HTTP 429, retrying in 15s
+2027-01-01 13:48:15,883 llm: gemini:gemini-3.1-flash-lite returned invalid JSON (attempt 1)
+2027-01-01 13:48:23,680 pipeline: eval-baseline-2026-12-30-1 solved: {'sports_fan': 5, 'entertainment_fan': 5, 'current_affairs_fan': 6}
+2027-01-01 13:48:33,098 llm: HTTP 429, retrying in 15s
+2027-01-01 13:48:49,778 llm: HTTP 429, retrying in 15s
+2027-01-01 13:49:07,917 pipeline: eval-baseline-2026-12-30-1 solved: {'sports_fan': 5, 'entertainment_fan': 5, 'current_affairs_fan': 5}
+2027-01-01 13:49:31,572 candidates: 2026-12-29 batch 1: 27 valid, 10 rejected
+2027-01-01 13:49:31,573 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 4), ('clue gives the other part of the name', 4), ('answer must be 3-9 letters A-Z', 2)]
+2027-01-01 13:49:38,738 candidates: 2026-12-29 batch 2: 3 valid, 5 rejected
+2027-01-01 13:49:38,738 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 3), ('duplicate answer', 2)]
+2027-01-01 13:49:44,983 llm: HTTP 429, retrying in 15s
+2027-01-01 13:50:08,766 pipeline: eval-learned-2026-12-29-0 solved: {'sports_fan': 6, 'entertainment_fan': 5, 'current_affairs_fan': 6}
+2027-01-01 13:50:21,648 pipeline: eval-learned-2026-12-29-0 solved: {'sports_fan': 6, 'entertainment_fan': 5, 'current_affairs_fan': 6}
+2027-01-01 13:50:25,128 llm: HTTP 429, retrying in 15s
+2027-01-01 13:50:41,099 llm: HTTP 429, retrying in 30s
+2027-01-01 13:51:19,479 pipeline: eval-learned-2026-12-29-0 solved: {'sports_fan': 6, 'entertainment_fan': 5, 'current_affairs_fan': 6}
+2027-01-01 13:51:38,655 candidates: 2026-12-29 batch 1: 31 valid, 5 rejected
+2027-01-01 13:51:38,657 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 3), ('clue gives the other part of the name', 1), ('evidence not found in article', 1)]
+2027-01-01 13:51:46,963 llm: HTTP 429, retrying in 15s
+2027-01-01 13:52:06,970 pipeline: eval-learned-2026-12-29-1 solved: {'sports_fan': 5, 'entertainment_fan': 5, 'current_affairs_fan': 7}
+2027-01-01 13:52:18,793 pipeline: eval-learned-2026-12-29-1 solved: {'sports_fan': 5, 'entertainment_fan': 5, 'current_affairs_fan': 7}
+2027-01-01 13:52:31,077 llm: HTTP 429, retrying in 15s
+2027-01-01 13:52:46,847 llm: HTTP 429, retrying in 30s
+2027-01-01 13:53:18,192 pipeline: eval-learned-2026-12-29-1 solved: {'sports_fan': 5, 'entertainment_fan': 5, 'current_affairs_fan': 7}
+2027-01-01 13:53:39,686 candidates: 2026-12-30 batch 1: 27 valid, 10 rejected
+2027-01-01 13:53:39,686 candidates: top rejection reasons: [('answer must be 3-9 letters A-Z', 4), ('answer is not a whole word in the evidence', 3), ('evidence not found in article', 2)]
+2027-01-01 13:53:49,479 candidates: 2026-12-30 batch 2: 9 valid, 27 rejected
+2027-01-01 13:53:49,480 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 23), ('duplicate answer', 2), ('answer must be 3-9 letters A-Z', 1)]
+2027-01-01 13:53:57,811 pipeline: eval-learned-2026-12-30-0 solved: {'sports_fan': 7, 'entertainment_fan': 6, 'current_affairs_fan': 7}
+2027-01-01 13:54:05,901 pipeline: eval-learned-2026-12-30-0 solved: {'sports_fan': 7, 'entertainment_fan': 6, 'current_affairs_fan': 7}
+2027-01-01 13:54:12,760 pipeline: eval-learned-2026-12-30-0 solved: {'sports_fan': 7, 'entertainment_fan': 6, 'current_affairs_fan': 7}
+2027-01-01 13:54:19,944 llm: HTTP 429, retrying in 15s
+2027-01-01 13:54:47,288 candidates: 2026-12-30 batch 1: 28 valid, 11 rejected
+2027-01-01 13:54:47,290 candidates: top rejection reasons: [('answer must be 3-9 letters A-Z', 5), ('answer is not a whole word in the evidence', 3), ('clue gives away the answer', 1)]
+2027-01-01 13:54:57,714 candidates: 2026-12-30 batch 2: 15 valid, 21 rejected
+2027-01-01 13:54:57,715 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 7), ('duplicate answer', 6), ('answer must be 3-9 letters A-Z', 3)]
+2027-01-01 13:55:13,898 pipeline: eval-learned-2026-12-30-1 solved: {'sports_fan': 6, 'entertainment_fan': 7, 'current_affairs_fan': 6}
+2027-01-01 13:55:25,504 llm: HTTP 429, retrying in 15s
+2027-01-01 13:55:41,440 llm: HTTP 429, retrying in 30s
+2027-01-01 13:56:14,290 pipeline: eval-learned-2026-12-30-1 solved: {'sports_fan': 6, 'entertainment_fan': 7, 'current_affairs_fan': 6}
+2027-01-01 13:56:29,270 pipeline: eval-learned-2026-12-30-1 solved: {'sports_fan': 6, 'entertainment_fan': 7, 'current_affairs_fan': 6}
+2027-01-01 13:56:36,979 llm: HTTP 429, retrying in 15s
+2027-01-01 13:56:52,505 llm: HTTP 429, retrying in 30s
+2027-01-01 14:30:00,442 llm: gemini:gemini-3.5-flash-lite returned invalid JSON (attempt 1)
+2027-01-01 14:30:15,963 candidates: 2026-12-27 batch 1: 27 valid, 7 rejected
+2027-01-01 14:30:15,969 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 3), ('answer must be 3-9 letters A-Z', 3), ('clue gives the other part of the name', 1)]
+2027-01-01 14:30:28,449 llm: gemini:gemini-3.5-flash-lite returned invalid JSON (attempt 1)
+2027-01-01 14:30:41,002 candidates: 2026-12-27 batch 2: 0 valid, 36 rejected
+2027-01-01 14:30:41,004 candidates: top rejection reasons: [('missing or malformed field', 36)]
+2027-01-01 14:31:00,447 candidates: 2026-12-27 batch 3: 7 valid, 30 rejected
+2027-01-01 14:31:00,447 candidates: top rejection reasons: [('duplicate answer', 20), ('answer is not a whole word in the evidence', 6), ('clue gives the other part of the name', 2)]
+2027-01-01 14:31:18,695 pipeline: final-1 solved: {'sports_fan': 5, 'entertainment_fan': 7, 'current_affairs_fan': 5}
+2027-01-01 14:31:23,164 llm: HTTP 503, retrying in 15s
+2027-01-01 14:31:42,923 llm: HTTP 503, retrying in 30s
+2027-01-01 14:32:19,475 llm: HTTP 503, retrying in 15s
+2027-01-01 14:32:39,090 candidates: 2026-12-28 batch 1: 7 valid, 2 rejected
+2027-01-01 14:32:39,090 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 1), ('answer must be 3-9 letters A-Z', 1)]
+2027-01-01 14:32:51,705 candidates: 2026-12-28 batch 2: 0 valid, 36 rejected
+2027-01-01 14:32:51,706 candidates: top rejection reasons: [('missing or malformed field', 36)]
+2027-01-01 14:33:01,078 candidates: 2026-12-28 batch 3: 1 valid, 7 rejected
+2027-01-01 14:33:01,079 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 7)]
+2027-01-01 14:33:05,399 llm: HTTP 503, retrying in 15s
+2027-01-01 14:33:35,856 candidates: 2026-12-28 batch 4: 31 valid, 5 rejected
+2027-01-01 14:33:35,857 candidates: top rejection reasons: [('evidence not found in article', 3), ('answer is not a whole word in the evidence', 2)]
+2027-01-01 14:33:47,100 pipeline: final-2 solved: {'sports_fan': 4, 'entertainment_fan': 6, 'current_affairs_fan': 6}
+2027-01-01 14:34:16,336 news: 2026-12-31: saved 36 articles
+2027-01-01 14:34:22,346 candidates: 2026-12-31 batch 1: 4 valid, 4 rejected
+2027-01-01 14:34:22,348 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 2), ('answer must be 3-9 letters A-Z', 2)]
+2027-01-01 14:34:23,711 llm: HTTP 503, retrying in 15s
+2027-01-01 14:34:43,700 llm: gemini:gemini-3.5-flash-lite returned invalid JSON (attempt 1)
+2027-01-01 14:34:45,244 llm: HTTP 503, retrying in 15s
+2027-01-01 14:35:07,186 candidates: 2026-12-31 batch 2: 0 valid, 36 rejected
+2027-01-01 14:35:07,187 candidates: top rejection reasons: [('missing or malformed field', 36)]
+2027-01-01 14:35:08,602 llm: HTTP 503, retrying in 15s
+2027-01-01 14:35:24,933 llm: HTTP 503, retrying in 30s
+2027-01-01 14:36:03,964 candidates: 2026-12-31 batch 3: 25 valid, 11 rejected
+2027-01-01 14:36:03,967 candidates: top rejection reasons: [('evidence not found in article', 5), ('answer is not a whole word in the evidence', 3), ('answer must be 3-9 letters A-Z', 2)]
+2027-01-01 14:36:12,405 pipeline: final-3 solved: {'sports_fan': 6, 'entertainment_fan': 5, 'current_affairs_fan': 7}

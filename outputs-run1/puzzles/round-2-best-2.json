@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2-best-2",
+  "news_date": "2026-12-23",
+  "grid": [
+    "EISENKOT#",
+    "#######O#",
+    "#TRAFFORD",
+    "#######B#",
+    "KALAHARI#",
+    "E#E#U##T#",
+    "R#O#A##T#",
+    "R#N#N####",
+    "##EGGERS#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "EISENKOT",
+      "clue": "What is the surname of the new Israeli prime minister who visited Donald Trump at Mar-a-Lago?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+        "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "TORBITT",
+      "clue": "What is the surname of the former Labour aide sentenced for fraud over parliamentary travel expenses?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Former Labour aide sentenced for \u00a36,000 fraud on train tickets and hotels",
+        "url": "https://www.theguardian.com/politics/2026/dec/23/former-labour-aide-sentenced-for-expenses",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "TRAFFORD",
+      "clue": "What is the surname of the goalkeeper sold by Manchester City to Leeds in August?",
+      "topic": "sports",
+      "source": {
+        "title": "Maresca has no regrets over Trafford sale despite Donnarumma\u2019s \u2018mistakes\u2019",
+        "url": "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "KALAHARI",
+      "clue": "What is the first word of the craton in eastern Botswana where a magnitude 6.5 earthquake struck in April 2017?",
+      "topic": "other",
+      "source": {
+        "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+        "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "KERR",
+      "clue": "What is the surname of the Chelsea legend who made a shock return to the club after a brief spell at Gotham FC?",
+      "topic": "sports",
+      "source": {
+        "title": "Chelsea decide the best option to replace Sam Kerr \u2026 is to sign Sam Kerr",
+        "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "LEONE",
+      "clue": "What is the surname of the director who teamed up with Clint Eastwood to reboot the classic American western?",
+      "topic": "entertainment",
+      "source": {
+        "title": "A new kind of hero: Clint Eastwood\u2019s reinvention of the western was his finest achievement",
+        "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-westerns-modern-age-christopher-frayling",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "HUANG",
+      "clue": "What is the surname of the CEO of Nvidia whose admission of an affair led to new export controls?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+        "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "EGGERS",
+      "clue": "What is the surname of the director who created the folk horror film Werwulf?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Werwulf review \u2013 Robert Eggers\u2019 muddy, bloody folk-horror rampages through medieval England",
+        "url": "https://www.theguardian.com/film/2026/dec/23/werwulf-movie-review-robert-eggers-aaron-taylor-johnson-lily-rose-depp-willem-dafoe",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "NETANYAHU"
+        },
+        {
+          "word": "2D",
+          "guess": "HARRISON"
+        },
+        {
+          "word": "3A",
+          "guess": "TRAFFORD"
+        },
+        {
+          "word": "4A",
+          "guess": "KALAHARI"
+        },
+        {
+          "word": "4D",
+          "guess": "KERR"
+        },
+        {
+          "word": "5D",
+          "guess": "LEONE"
+        },
+        {
+          "word": "6D",
+          "guess": "HUANG"
+        },
+        {
+          "word": "7A",
+          "guess": "EGGERS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": "TRAFFORD"
+        },
+        {
+          "word": "4A",
+          "guess": "KALAHARI"
+        },
+        {
+          "word": "4D",
+          "guess": "KERR"
+        },
+        {
+          "word": "5D",
+          "guess": "LEONE"
+        },
+        {
+          "word": "6D",
+          "guess": "HUANG"
+        },
+        {
+          "word": "7A",
+          "guess": "EGGERS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "EISENKOT"
+        },
+        {
+          "word": "2D",
+          "guess": "TORBITT"
+        },
+        {
+          "word": "3A",
+          "guess": "TRAFFORD"
+        },
+        {
+          "word": "4A",
+          "guess": "KALAHARI"
+        },
+        {
+          "word": "4D",
+          "guess": "KERR"
+        },
+        {
+          "word": "5D",
+          "guess": "LEONE"
+        },
+        {
+          "word": "6D",
+          "guess": "HUANG"
+        },
+        {
+          "word": "7A",
+          "guess": "EGGERS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

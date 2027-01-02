@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-22",
+  "grid": [
+    "####K##A#",
+    "DIEGO##R#",
+    "####LAPID",
+    "####K##S#",
+    "##K#A##T#",
+    "P#E#T##O#",
+    "ADRIAN#T#",
+    "U#R####L#",
+    "L##BYRNE#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "KOLKATA",
+      "clue": "Which Indian Premier League franchise announced Ben Stokes as their new captain for the spring?",
+      "topic": "sports",
+      "source": {
+        "title": "England feel different with Stokes in Australian crowds rather than on South African pitches",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/england-feel-different-ben-stokes-joe-root-cricket-south-africa",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "ARISTOTLE",
+      "clue": "Which ancient philosopher taught Alexander the Great at a newly discovered gymnasium site in Greece?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Huge mosaic found at \u2018world\u2019s first university\u2019 where Aristotle taught Alexander the Great",
+        "url": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "DIEGO",
+      "clue": "What is the first name of the legendary Argentine footballer whose medical team faced convictions over his death?",
+      "topic": "sports",
+      "source": {
+        "title": "Six members of Diego Maradona\u2019s medical team convicted over footballer\u2019s death ",
+        "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "LAPID",
+      "clue": "Who is the foreign minister of the new Israeli government described as facing pressure over Gaza aid?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
+        "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "KERR",
+      "clue": "Which star striker shocked the NWSL by rejoining Chelsea on a long-term contract?",
+      "topic": "sports",
+      "source": {
+        "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
+        "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 1,
+      "answer": "PAUL",
+      "clue": "What is the first name of Timoth\u00e9e Chalamet\u2019s character in the science fiction epic Dune: Part Three?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dune: Part Three: death, shapeshifting and a sandworm heist \u2013 discuss with spoilers",
+        "url": "https://www.theguardian.com/film/2026/dec/22/dune-part-three-death-discuss-with-spoilers",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "ADRIAN",
+      "clue": "What is the first name of Sue Townsend's famous fictional diarist from Leicester?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Secret Diary of Adrian Mole Aged 13 \u00be review \u2013 maybe this TV version should never have happened ",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/the-secret-diary-of-adrian-mole-aged-13-review-bbc",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "BYRNE",
+      "clue": "Which MP and chair of the business select committee called Royal Mail bosses in over delivery failures?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MPs call in Royal Mail bosses to address \u2018national scandal\u2019 of very late deliveries",
+        "url": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KOLKATA"
+        },
+        {
+          "word": "2D",
+          "guess": "ARISTOTLE"
+        },
+        {
+          "word": "3A",
+          "guess": "DIEGO"
+        },
+        {
+          "word": "4A",
+          "guess": "EISEN"
+        },
+        {
+          "word": "5D",
+          "guess": "KERR"
+        },
+        {
+          "word": "6D",
+          "guess": "PAUL"
+        },
+        {
+          "word": "7A",
+          "guess": "ADRIAN"
+        },
+        {
+          "word": "8A",
+          "guess": "CLARE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "LUCKNOW"
+        },
+        {
+          "word": "2D",
+          "guess": "ARISTOTLE"
+        },
+        {
+          "word": "3A",
+          "guess": "DIEGO"
+        },
+        {
+          "word": "4A",
+          "guess": "KATZ"
+        },
+        {
+          "word": "5D",
+          "guess": "KERR"
+        },
+        {
+          "word": "6D",
+          "guess": "PAUL"
+        },
+        {
+          "word": "7A",
+          "guess": "ADRIAN"
+        },
+        {
+          "word": "8A",
+          "guess": "CLARE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "RAJASTH"
+        },
+        {
+          "word": "2D",
+          "guess": "ARISTOTLE"
+        },
+        {
+          "word": "3A",
+          "guess": "DIEGO"
+        },
+        {
+          "word": "4A",
+          "guess": "LAPID"
+        },
+        {
+          "word": "5D",
+          "guess": "KERR"
+        },
+        {
+          "word": "6D",
+          "guess": "PAUL"
+        },
+        {
+          "word": "7A",
+          "guess": "ADRIAN"
+        },
+        {
+          "word": "8A",
+          "guess": "BYRNE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

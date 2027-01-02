@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4-2",
+  "news_date": "2026-12-25",
+  "grid": [
+    "##W##L##P",
+    "##H#RUTTE",
+    "T#A##C##S",
+    "RAMSEY##K",
+    "I##T####O",
+    "B##U####V",
+    "E##BYRD##",
+    "###B#####",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "WHAM",
+      "clue": "Which pop duo secured the UK Christmas No 1 with their festive classic?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Wham!\u2019s Last Christmas becomes UK Christmas No 1 for third time",
+        "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "LUCY",
+      "clue": "What is the first name of the actress playing Amanda in the comedy Amandaland?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Amandaland: The Ghost of Christmas Past review \u2013 a perfectly curled ribbon of festive ridiculousness",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/amandaland-the-ghost-of-christmas-past-review-a-perfectly-curled-ribbon-of-festive-ridiculousness",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "PESKOV",
+      "clue": "What is the surname of the Kremlin spokesperson who said the Ukraine truce was still working?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes ",
+        "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "RUTTE",
+      "clue": "What is the surname of Nato\u2019s secretary general commenting on Finland's intercepted threat?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+        "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "TRIBE",
+      "clue": "What is the surname of the England cricketer who fell ill before the Test series?",
+      "topic": "sports",
+      "source": {
+        "title": "Joe Root asks for England to be \u2018fluid\u2019 as South Africa eye Centurion fightback",
+        "url": "https://www.theguardian.com/sport/2026/dec/25/joe-root-asks-for-england-to-be-fluid-as-south-africa-eye-centurion-fightback",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "RAMSEY",
+      "clue": "What is the surname of the former Arsenal midfielder linked with the Bristol City job?",
+      "topic": "sports",
+      "source": {
+        "title": "Aaron Ramsey is Bristol City\u2019s top target after impressive start to managerial career",
+        "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "STUBB",
+      "clue": "What is the surname of the president of Finland discussing the suspected Russian missile?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+        "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "BYRD",
+      "clue": "What is the surname of the researcher working on autonomous algae-cleaning drones at Caddis Technologies?",
+      "topic": "other",
+      "source": {
+        "title": "Floating drones use UV light to clear US lakes of dangerous algae",
+        "url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "WHAM"
+        },
+        {
+          "word": "6A",
+          "guess": "RAMSEY"
+        },
+        {
+          "word": "5D",
+          "guess": "TRIBE"
+        },
+        {
+          "word": "2D",
+          "guess": "AMY"
+        },
+        {
+          "word": "3D",
+          "guess": "PESKOV"
+        },
+        {
+          "word": "4A",
+          "guess": "RUTTE"
+        },
+        {
+          "word": "7D",
+          "guess": "STUBB"
+        },
+        {
+          "word": "8A",
+          "guess": "BASS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "WHAM"
+        },
+        {
+          "word": "2D",
+          "guess": "LUCY"
+        },
+        {
+          "word": "3D",
+          "guess": "PESKOV"
+        },
+        {
+          "word": "4A",
+          "guess": "RUTTE"
+        },
+        {
+          "word": "5D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "6A",
+          "guess": "RAMSEY"
+        },
+        {
+          "word": "7D",
+          "guess": "STUBB"
+        },
+        {
+          "word": "8A",
+          "guess": "BART"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "WHAM"
+        },
+        {
+          "word": "2D",
+          "guess": "AMANDA"
+        },
+        {
+          "word": "3D",
+          "guess": "PESKOV"
+        },
+        {
+          "word": "4A",
+          "guess": "RUTTE"
+        },
+        {
+          "word": "5D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "6A",
+          "guess": "RAMSEY"
+        },
+        {
+          "word": "7D",
+          "guess": "STUBB"
+        },
+        {
+          "word": "8A",
+          "guess": "BELL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

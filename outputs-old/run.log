@@ -1,0 +1,182 @@
+2026-12-31 19:15:11,474 news: 2026-12-22: saved 40 articles
+2026-12-31 19:15:21,031 candidates: 2026-12-22 batch 1: 22 valid, 14 rejected
+2026-12-31 19:15:34,235 pipeline: round-1 solved: {'sports_fan': 7, 'entertainment_fan': 7, 'current_affairs_fan': 8}
+2026-12-31 19:15:37,706 learner: reflection: 1 change(s) from model
+2026-12-31 19:16:12,011 news: 2026-12-23: saved 40 articles
+2026-12-31 19:16:21,850 candidates: 2026-12-23 batch 1: 29 valid, 10 rejected
+2026-12-31 19:16:36,135 pipeline: round-2 solved: {'sports_fan': 7, 'entertainment_fan': 7, 'current_affairs_fan': 7}
+2026-12-31 19:16:38,028 learner: reflection: 2 change(s) from model
+2026-12-31 19:17:10,935 news: 2026-12-24: saved 39 articles
+2026-12-31 19:17:19,619 candidates: 2026-12-24 batch 1: 24 valid, 12 rejected
+2026-12-31 19:17:34,735 pipeline: round-3 solved: {'sports_fan': 7, 'entertainment_fan': 6, 'current_affairs_fan': 8}
+2026-12-31 19:17:38,958 learner: reflection: 1 change(s) from model
+2026-12-31 19:18:13,039 news: 2026-12-25: saved 39 articles
+2026-12-31 19:18:17,716 candidates: 2026-12-25 batch 1: 7 valid, 1 rejected
+2026-12-31 19:18:22,079 candidates: 2026-12-25 batch 2: 3 valid, 5 rejected
+2026-12-31 19:18:39,221 pipeline: round-4 solved: {'sports_fan': 5, 'entertainment_fan': 6, 'current_affairs_fan': 6}
+2026-12-31 19:19:16,223 news: 2026-12-26: saved 39 articles
+2026-12-31 19:19:25,181 candidates: 2026-12-26 batch 1: 30 valid, 7 rejected
+2026-12-31 19:19:44,192 pipeline: round-5 solved: {'sports_fan': 5, 'entertainment_fan': 5, 'current_affairs_fan': 4}
+2026-12-31 19:19:46,552 learner: reflection: 2 change(s) from model
+2026-12-31 19:20:21,629 news: 2026-12-27: saved 38 articles
+2026-12-31 19:20:25,722 candidates: 2026-12-27 batch 1: 1 valid, 7 rejected
+2026-12-31 19:20:29,966 candidates: 2026-12-27 batch 2: 4 valid, 4 rejected
+2026-12-31 19:20:34,546 candidates: 2026-12-27 batch 3: 5 valid, 3 rejected
+2026-12-31 19:21:39,397 candidates: 2026-12-27 batch 1: 0 valid, 36 rejected
+2026-12-31 19:21:48,508 candidates: 2026-12-27 batch 2: 21 valid, 15 rejected
+2026-12-31 19:21:57,313 candidates: 2026-12-27 batch 3: 2 valid, 3 rejected
+2026-12-31 19:22:14,102 llm: HTTP 503, retrying in 15s
+2026-12-31 19:22:32,336 pipeline: eval-baseline-2026-12-27-0 solved: {'sports_fan': 5, 'entertainment_fan': 4, 'current_affairs_fan': 6}
+2026-12-31 19:22:41,345 pipeline: eval-baseline-2026-12-27-0 solved: {'sports_fan': 4, 'entertainment_fan': 4, 'current_affairs_fan': 6}
+2026-12-31 19:22:50,759 pipeline: eval-baseline-2026-12-27-0 solved: {'sports_fan': 4, 'entertainment_fan': 4, 'current_affairs_fan': 6}
+2026-12-31 19:22:58,041 llm: HTTP 429, retrying in 15s
+2026-12-31 19:23:15,199 llm: HTTP 429, retrying in 15s
+2026-12-31 19:24:12,445 news: 2026-12-28: saved 39 articles
+2026-12-31 19:24:16,988 candidates: 2026-12-28 batch 1: 5 valid, 3 rejected
+2026-12-31 19:24:20,499 candidates: 2026-12-28 batch 2: 1 valid, 4 rejected
+2026-12-31 19:24:24,331 candidates: 2026-12-28 batch 3: 3 valid, 5 rejected
+2026-12-31 19:24:36,491 pipeline: eval-baseline-2026-12-28-0 solved: {'sports_fan': 8, 'entertainment_fan': 7, 'current_affairs_fan': 7}
+2026-12-31 19:24:49,151 pipeline: eval-baseline-2026-12-28-0 solved: {'sports_fan': 8, 'entertainment_fan': 7, 'current_affairs_fan': 7}
+2026-12-31 19:24:57,334 llm: HTTP 429, retrying in 15s
+2026-12-31 19:25:12,990 llm: HTTP 429, retrying in 30s
+2026-12-31 19:25:46,391 pipeline: eval-baseline-2026-12-28-0 solved: {'sports_fan': 8, 'entertainment_fan': 7, 'current_affairs_fan': 7}
+2026-12-31 19:26:03,482 candidates: 2026-12-27 batch 1: 21 valid, 15 rejected
+2026-12-31 19:26:10,038 candidates: 2026-12-27 batch 2: 1 valid, 7 rejected
+2026-12-31 19:26:26,002 pipeline: eval-learned-2026-12-27-0 solved: {'sports_fan': 3, 'entertainment_fan': 5, 'current_affairs_fan': 5}
+2026-12-31 19:26:38,505 pipeline: eval-learned-2026-12-27-0 solved: {'sports_fan': 3, 'entertainment_fan': 5, 'current_affairs_fan': 5}
+2026-12-31 19:26:40,549 llm: gemini:gemini-3.1-flash-lite returned invalid JSON (attempt 1)
+2026-12-31 19:26:46,078 llm: HTTP 429, retrying in 15s
+2026-12-31 19:27:01,767 llm: HTTP 429, retrying in 30s
+2026-12-31 19:27:37,588 pipeline: eval-learned-2026-12-27-0 solved: {'sports_fan': 3, 'entertainment_fan': 5, 'current_affairs_fan': 5}
+2026-12-31 19:27:48,340 candidates: 2026-12-28 batch 1: 0 valid, 8 rejected
+2026-12-31 19:27:52,642 candidates: 2026-12-28 batch 2: 8 valid, 0 rejected
+2026-12-31 19:28:35,600 candidates: 2026-12-28 batch 3: 28 valid, 14 rejected
+2026-12-31 19:28:49,828 pipeline: eval-learned-2026-12-28-0 solved: {'sports_fan': 8, 'entertainment_fan': 8, 'current_affairs_fan': 8}
+2026-12-31 19:29:02,100 pipeline: eval-learned-2026-12-28-0 solved: {'sports_fan': 7, 'entertainment_fan': 8, 'current_affairs_fan': 8}
+2026-12-31 19:29:09,336 llm: HTTP 429, retrying in 15s
+2026-12-31 19:29:34,428 pipeline: eval-learned-2026-12-28-0 solved: {'sports_fan': 7, 'entertainment_fan': 8, 'current_affairs_fan': 8}
+2026-12-31 19:31:41,471 candidates: 2026-12-27 batch 1: 0 valid, 36 rejected
+2026-12-31 19:31:41,507 candidates: 2026-12-27 batch 2: 21 valid, 15 rejected
+2026-12-31 19:31:44,630 candidates: 2026-12-27 batch 3: 2 valid, 3 rejected
+2026-12-31 19:31:50,014 pipeline: eval-baseline-2026-12-27-0 solved: {'sports_fan': 5, 'entertainment_fan': 4, 'current_affairs_fan': 6}
+2026-12-31 19:31:50,171 pipeline: eval-baseline-2026-12-27-0 solved: {'sports_fan': 4, 'entertainment_fan': 4, 'current_affairs_fan': 6}
+2026-12-31 19:31:50,295 pipeline: eval-baseline-2026-12-27-0 solved: {'sports_fan': 4, 'entertainment_fan': 4, 'current_affairs_fan': 6}
+2026-12-31 19:31:58,694 candidates: 2026-12-27 batch 1: 0 valid, 37 rejected
+2026-12-31 19:32:06,564 candidates: 2026-12-27 batch 2: 0 valid, 36 rejected
+2026-12-31 19:32:15,707 candidates: 2026-12-27 batch 3: 23 valid, 13 rejected
+2026-12-31 19:32:34,936 pipeline: eval-baseline-2026-12-27-1 solved: {'sports_fan': 4, 'entertainment_fan': 5, 'current_affairs_fan': 6}
+2026-12-31 19:32:48,197 pipeline: eval-baseline-2026-12-27-1 solved: {'sports_fan': 4, 'entertainment_fan': 5, 'current_affairs_fan': 5}
+2026-12-31 19:32:57,995 llm: HTTP 429, retrying in 15s
+2026-12-31 19:33:15,403 llm: HTTP 429, retrying in 30s
+2026-12-31 19:34:12,548 pipeline: eval-baseline-2026-12-27-1 solved: {'sports_fan': 4, 'entertainment_fan': 5, 'current_affairs_fan': 6}
+2026-12-31 19:34:38,391 candidates: 2026-12-28 batch 1: 5 valid, 3 rejected
+2026-12-31 19:34:38,430 candidates: 2026-12-28 batch 2: 1 valid, 4 rejected
+2026-12-31 19:34:38,467 candidates: 2026-12-28 batch 3: 3 valid, 5 rejected
+2026-12-31 19:34:39,203 pipeline: eval-baseline-2026-12-28-0 solved: {'sports_fan': 8, 'entertainment_fan': 7, 'current_affairs_fan': 7}
+2026-12-31 19:34:39,271 pipeline: eval-baseline-2026-12-28-0 solved: {'sports_fan': 8, 'entertainment_fan': 7, 'current_affairs_fan': 7}
+2026-12-31 19:34:39,404 pipeline: eval-baseline-2026-12-28-0 solved: {'sports_fan': 8, 'entertainment_fan': 7, 'current_affairs_fan': 7}
+2026-12-31 19:34:52,501 candidates: 2026-12-28 batch 1: 6 valid, 2 rejected
+2026-12-31 19:35:06,004 candidates: 2026-12-28 batch 2: 0 valid, 36 rejected
+2026-12-31 19:35:20,768 candidates: 2026-12-28 batch 3: 0 valid, 39 rejected
+2026-12-31 19:46:31,180 candidates: 2026-12-27 batch 1: 0 valid, 36 rejected
+2026-12-31 19:46:31,181 candidates: top rejection reasons: [('missing or malformed field', 36)]
+2026-12-31 19:46:31,191 candidates: 2026-12-27 batch 2: 21 valid, 15 rejected
+2026-12-31 19:46:31,191 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 8), ('answer must be 3-9 letters A-Z', 4), ('evidence not found in article', 2)]
+2026-12-31 19:46:33,413 candidates: 2026-12-27 batch 3: 2 valid, 3 rejected
+2026-12-31 19:46:33,413 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 1), ('duplicate answer', 1), ("reviewer: The evidence does not support Radomir Saičić winning Serbia's presiden", 1)]
+2026-12-31 19:46:35,263 pipeline: eval-baseline-2026-12-27-0 solved: {'sports_fan': 5, 'entertainment_fan': 4, 'current_affairs_fan': 6}
+2026-12-31 19:46:35,277 pipeline: eval-baseline-2026-12-27-0 solved: {'sports_fan': 4, 'entertainment_fan': 4, 'current_affairs_fan': 6}
+2026-12-31 19:46:35,298 pipeline: eval-baseline-2026-12-27-0 solved: {'sports_fan': 4, 'entertainment_fan': 4, 'current_affairs_fan': 6}
+2026-12-31 19:46:35,344 candidates: 2026-12-27 batch 1: 0 valid, 37 rejected
+2026-12-31 19:46:35,344 candidates: top rejection reasons: [('clue gives away the answer', 29), ('answer must be 3-9 letters A-Z', 7), ('answer is not a whole word in the evidence', 1)]
+2026-12-31 19:46:35,377 candidates: 2026-12-27 batch 2: 0 valid, 36 rejected
+2026-12-31 19:46:35,378 candidates: top rejection reasons: [('missing or malformed field', 36)]
+2026-12-31 19:46:35,430 candidates: 2026-12-27 batch 3: 23 valid, 13 rejected
+2026-12-31 19:46:35,431 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 6), ('answer must be 3-9 letters A-Z', 5), ("reviewer: The evidence mentions 'former \u2060LSU gymnast Livvy Dunne and her famous ", 1)]
+2026-12-31 19:46:36,502 pipeline: eval-baseline-2026-12-27-1 solved: {'sports_fan': 4, 'entertainment_fan': 5, 'current_affairs_fan': 6}
+2026-12-31 19:46:36,594 pipeline: eval-baseline-2026-12-27-1 solved: {'sports_fan': 4, 'entertainment_fan': 5, 'current_affairs_fan': 5}
+2026-12-31 19:46:36,677 pipeline: eval-baseline-2026-12-27-1 solved: {'sports_fan': 4, 'entertainment_fan': 5, 'current_affairs_fan': 6}
+2026-12-31 19:46:36,794 candidates: 2026-12-28 batch 1: 5 valid, 3 rejected
+2026-12-31 19:46:36,795 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 1), ('answer must be 3-9 letters A-Z', 1), ('reviewer: The evidence states James Pater is a Northampton full-back, but the an', 1)]
+2026-12-31 19:46:36,799 candidates: 2026-12-28 batch 2: 1 valid, 4 rejected
+2026-12-31 19:46:36,800 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 3), ('duplicate answer', 1)]
+2026-12-31 19:46:36,803 candidates: 2026-12-28 batch 3: 3 valid, 5 rejected
+2026-12-31 19:46:36,804 candidates: top rejection reasons: [('duplicate answer', 2), ('answer is not a whole word in the evidence', 2), ('answer must be 3-9 letters A-Z', 1)]
+2026-12-31 19:46:37,167 pipeline: eval-baseline-2026-12-28-0 solved: {'sports_fan': 8, 'entertainment_fan': 7, 'current_affairs_fan': 7}
+2026-12-31 19:46:37,194 pipeline: eval-baseline-2026-12-28-0 solved: {'sports_fan': 8, 'entertainment_fan': 7, 'current_affairs_fan': 7}
+2026-12-31 19:46:37,219 pipeline: eval-baseline-2026-12-28-0 solved: {'sports_fan': 8, 'entertainment_fan': 7, 'current_affairs_fan': 7}
+2026-12-31 19:46:44,981 llm: HTTP 503, retrying in 15s
+2026-12-31 19:47:04,847 candidates: 2026-12-28 batch 1: 8 valid, 0 rejected
+2026-12-31 19:47:09,967 llm: gemini:gemini-3.5-flash-lite returned invalid JSON (attempt 1)
+2026-12-31 19:47:22,507 llm: gemini:gemini-3.5-flash-lite returned invalid JSON (attempt 2)
+2026-12-31 19:47:25,633 llm: gemini:gemini-3.5-flash-lite returned invalid JSON (attempt 3)
+2026-12-31 19:47:25,634 llm: CREATOR_MODEL: gemini:gemini-3.5-flash-lite failed, switching to the next model (gemini:gemini-3.5-flash-lite did not return valid JSON after 3 tries)
+2026-12-31 19:47:29,015 llm: CREATOR_MODEL answered by fallback gemini:gemini-3.1-flash-lite
+2026-12-31 19:47:29,941 candidates: 2026-12-28 batch 2: 5 valid, 3 rejected
+2026-12-31 19:47:29,943 candidates: top rejection reasons: [('clue gives away the answer', 2), ('evidence not found in article', 1)]
+2026-12-31 19:47:38,641 candidates: 2026-12-28 batch 3: 19 valid, 11 rejected
+2026-12-31 19:47:38,643 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 4), ('evidence not found in article', 3), ('duplicate answer', 2)]
+2026-12-31 19:48:02,104 pipeline: eval-baseline-2026-12-28-1 solved: {'sports_fan': 7, 'entertainment_fan': 7, 'current_affairs_fan': 7}
+2026-12-31 19:48:13,675 pipeline: eval-baseline-2026-12-28-1 solved: {'sports_fan': 7, 'entertainment_fan': 7, 'current_affairs_fan': 8}
+2026-12-31 19:48:16,218 llm: HTTP 429, retrying in 15s
+2026-12-31 19:48:47,030 pipeline: eval-baseline-2026-12-28-1 solved: {'sports_fan': 7, 'entertainment_fan': 7, 'current_affairs_fan': 7}
+2026-12-31 19:48:54,462 candidates: 2026-12-27 batch 1: 21 valid, 15 rejected
+2026-12-31 19:48:54,463 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 5), ('answer must be 3-9 letters A-Z', 4), ('evidence not found in article', 3)]
+2026-12-31 19:48:56,515 candidates: 2026-12-27 batch 2: 1 valid, 7 rejected
+2026-12-31 19:48:56,515 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 4), ('answer must be 3-9 letters A-Z', 1), ('reviewer: Thomas Frank is the manager of Brentford, not Crystal Palace.', 1)]
+2026-12-31 19:49:00,324 pipeline: eval-learned-2026-12-27-0 solved: {'sports_fan': 3, 'entertainment_fan': 5, 'current_affairs_fan': 5}
+2026-12-31 19:49:00,401 pipeline: eval-learned-2026-12-27-0 solved: {'sports_fan': 3, 'entertainment_fan': 5, 'current_affairs_fan': 5}
+2026-12-31 19:49:00,457 pipeline: eval-learned-2026-12-27-0 solved: {'sports_fan': 3, 'entertainment_fan': 5, 'current_affairs_fan': 5}
+2026-12-31 19:49:10,601 candidates: 2026-12-27 batch 1: 24 valid, 12 rejected
+2026-12-31 19:49:10,603 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 6), ('answer must be 3-9 letters A-Z', 4), ('duplicate answer', 1)]
+2026-12-31 19:49:25,957 pipeline: eval-learned-2026-12-27-1 solved: {'sports_fan': 5, 'entertainment_fan': 6, 'current_affairs_fan': 6}
+2026-12-31 19:49:41,115 pipeline: eval-learned-2026-12-27-1 solved: {'sports_fan': 5, 'entertainment_fan': 6, 'current_affairs_fan': 6}
+2026-12-31 19:49:50,119 llm: HTTP 429, retrying in 15s
+2026-12-31 19:50:05,732 llm: HTTP 429, retrying in 30s
+2026-12-31 19:50:46,238 pipeline: eval-learned-2026-12-27-1 solved: {'sports_fan': 5, 'entertainment_fan': 6, 'current_affairs_fan': 6}
+2026-12-31 19:51:13,495 candidates: 2026-12-28 batch 1: 0 valid, 8 rejected
+2026-12-31 19:51:13,496 candidates: top rejection reasons: [('missing or malformed field', 8)]
+2026-12-31 19:51:13,536 candidates: 2026-12-28 batch 2: 8 valid, 0 rejected
+2026-12-31 19:51:16,275 candidates: 2026-12-28 batch 3: 28 valid, 14 rejected
+2026-12-31 19:51:16,275 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 7), ('evidence not found in article', 3), ('duplicate answer', 2)]
+2026-12-31 19:51:17,609 pipeline: eval-learned-2026-12-28-0 solved: {'sports_fan': 8, 'entertainment_fan': 8, 'current_affairs_fan': 8}
+2026-12-31 19:51:17,658 pipeline: eval-learned-2026-12-28-0 solved: {'sports_fan': 7, 'entertainment_fan': 8, 'current_affairs_fan': 8}
+2026-12-31 19:51:17,731 pipeline: eval-learned-2026-12-28-0 solved: {'sports_fan': 7, 'entertainment_fan': 8, 'current_affairs_fan': 8}
+2026-12-31 19:51:22,897 candidates: 2026-12-28 batch 1: 5 valid, 3 rejected
+2026-12-31 19:51:22,898 candidates: top rejection reasons: [('reviewer: The evidence explicitly states that Archie McParland scored a hat-tric', 1), ('reviewer: Bing Crosby has been dead for decades and did not achieve a US No 1 al', 1), ('reviewer: Andy Burnham is not the prime minister in the evidence or reality; the', 1)]
+2026-12-31 19:51:25,765 candidates: 2026-12-28 batch 2: 0 valid, 8 rejected
+2026-12-31 19:51:25,767 candidates: top rejection reasons: [('clue gives away the answer', 8)]
+2026-12-31 19:51:35,800 candidates: 2026-12-28 batch 3: 25 valid, 11 rejected
+2026-12-31 19:51:35,801 candidates: top rejection reasons: [('evidence not found in article', 4), ('answer is not a whole word in the evidence', 2), ('answer must be 3-9 letters A-Z', 1)]
+2026-12-31 19:52:14,130 pipeline: eval-learned-2026-12-28-1 solved: {'sports_fan': 7, 'entertainment_fan': 5, 'current_affairs_fan': 6}
+2026-12-31 19:52:15,938 llm: HTTP 503, retrying in 15s
+2026-12-31 19:52:54,953 pipeline: eval-learned-2026-12-28-1 solved: {'sports_fan': 5, 'entertainment_fan': 5, 'current_affairs_fan': 6}
+2026-12-31 19:53:13,897 llm: HTTP 503, retrying in 15s
+2026-12-31 19:53:41,071 pipeline: eval-learned-2026-12-28-1 solved: {'sports_fan': 3, 'entertainment_fan': 5, 'current_affairs_fan': 6}
+2026-12-31 20:03:27,162 news: 2026-12-21: saved 40 articles
+2026-12-31 20:03:31,576 candidates: 2026-12-21 batch 1: 6 valid, 2 rejected
+2026-12-31 20:03:31,581 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 2)]
+2026-12-31 20:03:34,442 llm: HTTP 503, retrying in 15s
+2026-12-31 20:03:51,492 llm: HTTP 503, retrying in 30s
+2026-12-31 20:04:26,672 candidates: 2026-12-21 batch 2: 8 valid, 4 rejected
+2026-12-31 20:04:26,673 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 2), ('evidence not found in article', 1), ('duplicate answer', 1)]
+2026-12-31 20:04:39,380 pipeline: final-1 solved: {'sports_fan': 4, 'entertainment_fan': 6, 'current_affairs_fan': 3}
+2026-12-31 20:05:14,049 news: 2026-12-29: saved 40 articles
+2026-12-31 20:05:22,989 candidates: 2026-12-29 batch 1: 28 valid, 7 rejected
+2026-12-31 20:05:22,989 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 5), ('evidence not found in article', 1), ('answer must be 3-9 letters A-Z', 1)]
+2026-12-31 20:05:44,698 pipeline: final-2 solved: {'sports_fan': 5, 'entertainment_fan': 5, 'current_affairs_fan': 6}
+2026-12-31 20:06:17,079 news: 2026-12-30: saved 39 articles
+2026-12-31 20:06:21,509 candidates: 2026-12-30 batch 1: 8 valid, 0 rejected
+2026-12-31 20:06:25,961 llm: HTTP 503, retrying in 15s
+2026-12-31 20:06:42,447 llm: HTTP 503, retrying in 30s
+2026-12-31 20:07:16,240 llm: HTTP 503, retrying in 45s
+2026-12-31 20:08:04,246 candidates: 2026-12-30 batch 2: 0 valid, 8 rejected
+2026-12-31 20:08:04,246 candidates: top rejection reasons: [('clue gives away the answer', 5), ('answer must be 3-9 letters A-Z', 2), ('duplicate answer', 1)]
+2026-12-31 20:08:11,442 llm: HTTP 503, retrying in 15s
+2026-12-31 20:08:34,242 candidates: 2026-12-30 batch 3: 0 valid, 36 rejected
+2026-12-31 20:08:34,242 candidates: top rejection reasons: [('clue gives away the answer', 27), ('answer is not a whole word in the evidence', 6), ('answer must be 3-9 letters A-Z', 3)]
+2026-12-31 20:08:46,870 candidates: 2026-12-30 batch 4: 0 valid, 37 rejected
+2026-12-31 20:08:46,872 candidates: top rejection reasons: [('clue gives away the answer', 30), ('answer must be 3-9 letters A-Z', 5), ('duplicate answer', 1)]
+2026-12-31 20:09:00,413 candidates: 2026-12-30 batch 5: 18 valid, 18 rejected
+2026-12-31 20:09:00,414 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 8), ('answer must be 3-9 letters A-Z', 5), ('evidence not found in article', 2)]
+2026-12-31 20:09:17,997 pipeline: final-3 solved: {'sports_fan': 7, 'entertainment_fan': 5, 'current_affairs_fan': 6}

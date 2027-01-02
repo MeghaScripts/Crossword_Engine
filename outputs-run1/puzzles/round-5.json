@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-26",
+  "grid": [
+    "PARSONS##",
+    "O########",
+    "R#####F##",
+    "T#S#PHILP",
+    "EGAN##N#I",
+    "R#L###A#C",
+    "#GESSEN#K",
+    "########L",
+    "########E"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "PARSONS",
+      "clue": "What is the surname of the director who entered the record books for topping the US box office aged just 20 with Backrooms?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
+        "url": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "PORTER",
+      "clue": "What is the surname of the author who wrote the opinion piece asking why more businesses are not embracing AI?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AI is everywhere. Why aren\u2019t more businesses embracing it?  | Eduardo Porter",
+        "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "FINAN",
+      "clue": "What is the surname of the actor praised by viewers for his role as a philosophy teacher in Waiting for the Out?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Guide #275: Don\u2019t listen to us \u2013 these are your favourite films, music and TV of 2026",
+        "url": "https://www.theguardian.com/culture/2026/dec/22/dont-listen-to-us-these-are-your-favourite-films-music-and-tv-of-2026",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "SALE",
+      "clue": "Which rugby club wrecked its own playoff hopes with two late red cards against Gloucester?",
+      "topic": "sports",
+      "source": {
+        "title": "Gloucester roar into Prem top four after red mist descends on Sale",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/sale-gloucester-prem-rugby-union-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "PHILP",
+      "clue": "What is the surname of the shadow home secretary awarded a satirical prize for gallantry after taking a boat into the Channel?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Flounce of the year? Keir \u2013 it\u2019s our 2026 alternative politics awards | John Crace",
+        "url": "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "PICKLE",
+      "clue": "What food flavour is experiencing a boom in demand for soft drinks and condiments this Christmas?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
+        "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "EGAN",
+      "clue": "What is the surname of the player who scored a controversial goal to earn Hull a point against Liverpool?",
+      "topic": "sports",
+      "source": {
+        "title": "Liverpool\u2019s Iraola left fuming as Egan earns Hull point with controversial goal",
+        "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "GESSEN",
+      "clue": "What is the surname of the Pulitzer prize winner who interrogates a family assassination plot in the podcast The Idiot?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Chats with strangers, \u2018rise and grind\u2019 AI agents and a \u2018poop knife\u2019: 19 podcasts to get you through long summer drives",
+        "url": "https://www.theguardian.com/media/2026/dec/27/chats-with-strangers-rise-and-grind-ai-agents-and-a-poop-knife-19-podcasts-to-get-you-through-long-summer-drives",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "LULAMBA"
+        },
+        {
+          "word": "1D",
+          "guess": "PORTER"
+        },
+        {
+          "word": "2D",
+          "guess": "HAWKE"
+        },
+        {
+          "word": "3D",
+          "guess": "SALE"
+        },
+        {
+          "word": "4A",
+          "guess": "KEIR"
+        },
+        {
+          "word": "5D",
+          "guess": "PICKLE"
+        },
+        {
+          "word": "6A",
+          "guess": "EGAN"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "PARSONS"
+        },
+        {
+          "word": "1D",
+          "guess": "PORTER"
+        },
+        {
+          "word": "2D",
+          "guess": "FINAN"
+        },
+        {
+          "word": "3D",
+          "guess": "SALE"
+        },
+        {
+          "word": "4A",
+          "guess": "KEIR"
+        },
+        {
+          "word": "5D",
+          "guess": "PICKLE"
+        },
+        {
+          "word": "6A",
+          "guess": "EGAN"
+        },
+        {
+          "word": "7A",
+          "guess": "GESSEN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KORINE"
+        },
+        {
+          "word": "1D",
+          "guess": "PORTER"
+        },
+        {
+          "word": "4A",
+          "guess": "PHILP"
+        },
+        {
+          "word": "3D",
+          "guess": "SALE"
+        },
+        {
+          "word": "5D",
+          "guess": "PICKLE"
+        },
+        {
+          "word": "6A",
+          "guess": "EGAN"
+        },
+        {
+          "word": "2D",
+          "guess": "SUCHET"
+        },
+        {
+          "word": "7A",
+          "guess": "JENRIK"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

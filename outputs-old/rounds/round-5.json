@@ -1,0 +1,206 @@
+{
+  "round": 5,
+  "news_date": "2026-12-26",
+  "models": {
+    "CREATOR_MODEL": "gemini:gemini-3.5-flash-lite,gemini:gemini-3.1-flash-lite",
+    "PLAYER_MODEL": "gemini:gemini-3.1-flash-lite",
+    "REFLECTION_MODEL": "gemini:gemini-3.5-flash-lite,gemini:gemini-3.1-flash-lite"
+  },
+  "articles": 39,
+  "batches": 1,
+  "valid_candidates": 30,
+  "rejected": [
+    {
+      "answer": "Donnarumma",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "Lulamba",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Hinshelwood",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "Maddison",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Pochettino",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "Burnham",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Guadagnino",
+      "reason": "answer must be 3-9 letters A-Z"
+    }
+  ],
+  "strategy_fit": -2.375,
+  "creator_models": [
+    "gemini:gemini-3.5-flash-lite"
+  ],
+  "answers": [
+    "SUCHET",
+    "SYBIHA",
+    "ELBA",
+    "MOYES",
+    "CRACE",
+    "CURRY",
+    "SHAAD",
+    "CASSIDY"
+  ],
+  "solved": {
+    "sports_fan": 5,
+    "entertainment_fan": 5,
+    "current_affairs_fan": 4
+  },
+  "score": {
+    "solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 4
+    },
+    "mean_deviation": 0.833,
+    "worst_deviation": 1.5,
+    "in_target": 2,
+    "loss": 1.583
+  },
+  "strategy_before": {
+    "topic_mix": {
+      "sports": 2,
+      "entertainment": 3,
+      "current_affairs": 2,
+      "other": 1
+    },
+    "difficulty": {
+      "easy": 2,
+      "medium": 5,
+      "hard": 1
+    },
+    "headline_words": 4,
+    "target_length": 5,
+    "clue_rules": [
+      "Write one clear sentence of at most 15 words.",
+      "Include a concrete detail from the article.",
+      "Avoid puns that hide what is being asked."
+    ]
+  },
+  "analysis": {
+    "sports_fan": {
+      "entertainment": "2/3",
+      "headline": "4/4",
+      "medium": "4/7",
+      "current_affairs": "1/2",
+      "body": "1/4",
+      "sports": "2/2",
+      "easy": "1/1",
+      "other": "0/1"
+    },
+    "entertainment_fan": {
+      "entertainment": "3/3",
+      "headline": "4/4",
+      "medium": "5/7",
+      "current_affairs": "1/2",
+      "body": "1/4",
+      "sports": "1/2",
+      "easy": "0/1",
+      "other": "0/1"
+    },
+    "current_affairs_fan": {
+      "entertainment": "2/3",
+      "headline": "3/4",
+      "medium": "4/7",
+      "current_affairs": "2/2",
+      "body": "1/4",
+      "sports": "0/2",
+      "easy": "0/1",
+      "other": "0/1"
+    }
+  },
+  "observations": [
+    "All three players failed word 7 (topic 'other', difficulty 'medium', body visibility), which was missed entirely.",
+    "Word 6 (sports, easy, body visibility) was missed by entertainment_fan and current_affairs_fan because body visibility makes non-topic words very hard.",
+    "Headline visibility words performed extremely well across all personas, while body visibility words caused most of the failures."
+  ],
+  "weaknesses": [
+    "The 'other' topic combined with body visibility created an impossible word for all personas.",
+    "Too many body visibility words (4 out of 8) hurt solvers who only read full articles on their specific topic and headlines for everything else."
+  ],
+  "expected_outcome": "By replacing the 'other' topic and increasing headline visibility, overall solve counts per persona should increase closer to the 5-6 target range, reducing the mean deviation.",
+  "changes": [
+    {
+      "param": "topic_mix",
+      "from": "other",
+      "to": "current_affairs",
+      "reason": "The 'other' topic resulted in 0% solves across all personas, so shifting it to current_affairs will improve solve rates.",
+      "evidence": "Word 7 (other topic) was missed by sports_fan, entertainment_fan, and current_affairs_fan."
+    },
+    {
+      "param": "headline_words",
+      "delta": 1,
+      "reason": "Increasing headline words from 4 to 5 will help non-topic fans solve more clues since they only read headlines for other topics.",
+      "evidence": "Headline words had much higher success rates than body words across all personas."
+    }
+  ],
+  "change_source": "model",
+  "strategy_after": {
+    "topic_mix": {
+      "sports": 2,
+      "entertainment": 3,
+      "current_affairs": 3,
+      "other": 0
+    },
+    "difficulty": {
+      "easy": 2,
+      "medium": 5,
+      "hard": 1
+    },
+    "headline_words": 5,
+    "target_length": 5,
+    "clue_rules": [
+      "Write one clear sentence of at most 15 words.",
+      "Include a concrete detail from the article.",
+      "Avoid puns that hide what is being asked."
+    ]
+  },
+  "strategy_verdict": "rolled back",
+  "next_strategy_tested": false,
+  "best_so_far": {
+    "round": 4,
+    "strategy": {
+      "topic_mix": {
+        "sports": 2,
+        "entertainment": 3,
+        "current_affairs": 2,
+        "other": 1
+      },
+      "difficulty": {
+        "easy": 2,
+        "medium": 5,
+        "hard": 1
+      },
+      "headline_words": 4,
+      "target_length": 5,
+      "clue_rules": [
+        "Write one clear sentence of at most 15 words.",
+        "Include a concrete detail from the article.",
+        "Avoid puns that hide what is being asked."
+      ]
+    },
+    "score": {
+      "solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 6
+      },
+      "mean_deviation": 0.5,
+      "worst_deviation": 0.5,
+      "in_target": 3,
+      "loss": 0.75
+    }
+  }
+}

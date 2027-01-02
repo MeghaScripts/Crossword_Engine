@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4-2",
+  "news_date": "2026-12-25",
+  "grid": [
+    "#####C###",
+    "###STUBB#",
+    "#N###R###",
+    "#I#RUTTE#",
+    "#G#A#I##P",
+    "WHAM#S##O",
+    "#Y#S####P",
+    "##SEATTLE",
+    "###Y#####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "CURTIS",
+      "clue": "What is the surname of the filmmaker behind the wildlife documentary Love Naturally?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Love Naturally review \u2013 Richard Curtis\u2019s animal documentary is tawdry and irritating",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/love-naturally-review-richard-curtis-bill-nighy-animal-documentary-bbc",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "STUBB",
+      "clue": "What is the surname of the Finnish president who commented on the suspected Russian missile?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+        "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "NIGHY",
+      "clue": "What is the surname of the actor narrating the wildlife documentary Love Naturally?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Love Naturally review \u2013 Richard Curtis\u2019s animal documentary is tawdry and irritating",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/love-naturally-review-richard-curtis-bill-nighy-animal-documentary-bbc",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "RUTTE",
+      "clue": "What is the surname of Nato's secretary general commenting on a suspected Russian cruise missile?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+        "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "RAMSEY",
+      "clue": "What is the surname of the Oxford United manager targeted by Bristol City?",
+      "topic": "sports",
+      "source": {
+        "title": "Aaron Ramsey is Bristol City\u2019s top target after impressive start to managerial career",
+        "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "POPE",
+      "clue": "What is the surname of the player whose place at No 3 for England was discussed in the cricket article?",
+      "topic": "sports",
+      "source": {
+        "title": "Joe Root asks for England to be \u2018fluid\u2019 as South Africa eye Centurion fightback",
+        "url": "https://www.theguardian.com/sport/2026/dec/25/joe-root-asks-for-england-to-be-fluid-as-south-africa-eye-centurion-fightback",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "WHAM",
+      "clue": "Which British pop duo secured the UK Christmas No 1 with Last Christmas?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Wham!\u2019s Last Christmas becomes UK Christmas No 1 for third time",
+        "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "SEATTLE",
+      "clue": "In which city do the Rams put their NFL season on the line on Christmas Day?",
+      "topic": "sports",
+      "source": {
+        "title": "NFL playoff race: Rams put their season on the line in Seattle on Christmas Day",
+        "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-playoff-race-rams-seahawks-broncos-chiefs-dolphins",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CURTIS"
+        },
+        {
+          "word": "4D",
+          "guess": "RAMSEY"
+        },
+        {
+          "word": "6A",
+          "guess": "WHAM"
+        },
+        {
+          "word": "7A",
+          "guess": "SEATTLE"
+        },
+        {
+          "word": "2A",
+          "guess": "STUBB"
+        },
+        {
+          "word": "3D",
+          "guess": "CURTIS"
+        },
+        {
+          "word": "4A",
+          "guess": "RUTTE"
+        },
+        {
+          "word": "5D",
+          "guess": "POPE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CURTIS"
+        },
+        {
+          "word": "2A",
+          "guess": "STUBB"
+        },
+        {
+          "word": "3D",
+          "guess": "NIGHY"
+        },
+        {
+          "word": "4A",
+          "guess": "RUTTE"
+        },
+        {
+          "word": "4D",
+          "guess": "RAMSEY"
+        },
+        {
+          "word": "5D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "6A",
+          "guess": "WHAM"
+        },
+        {
+          "word": "7A",
+          "guess": "SEATTLE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CURTIS"
+        },
+        {
+          "word": "2A",
+          "guess": "STUBB"
+        },
+        {
+          "word": "3D",
+          "guess": "CURTIS"
+        },
+        {
+          "word": "4A",
+          "guess": "RUTTE"
+        },
+        {
+          "word": "4D",
+          "guess": "RAMSEY"
+        },
+        {
+          "word": "5D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "6A",
+          "guess": "WHAM"
+        },
+        {
+          "word": "7A",
+          "guess": "SEATTLE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

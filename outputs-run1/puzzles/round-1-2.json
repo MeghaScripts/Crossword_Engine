@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1-2",
+  "news_date": "2026-12-22",
+  "grid": [
+    "FURMAN##M",
+    "O#######E",
+    "Y#I#####M",
+    "LAPID#D#P",
+    "E#S###U#H",
+    "S#W###D#I",
+    "#NICHOLLS",
+    "##C###E##",
+    "##H#SLYE#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "FURMAN",
+      "clue": "What is the surname of the Harvard University economist who discussed the economic impact of AI in 2026?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AI changed work in 2026 \u2013 just not how most predicted",
+        "url": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "FOYLES",
+      "clue": "Inside which famous London bookstore is Ray\u2019s Jazz Shop located?",
+      "topic": "entertainment",
+      "source": {
+        "title": "My Christmas ritual at this little London jazz shop has brought so much to my life",
+        "url": "https://www.theguardian.com/music/2026/dec/22/my-christmas-ritual-at-this-little-london-jazz-shop-has-brought-so-much-to-my-life",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "MEMPHIS",
+      "clue": "At which university football facility did Xavier Miles experience a fatal medical emergency?",
+      "topic": "sports",
+      "source": {
+        "title": "Memphis football player Xavier Miles dies after medical emergency at team facility",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/xavier-miles-university-of-memphis-football-dies",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "IPSWICH",
+      "clue": "Which football club is Anthony Barry in talks to manage?",
+      "topic": "sports",
+      "source": {
+        "title": "England assistant Anthony Barry in talks to become Ipswich manager",
+        "url": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "LAPID",
+      "clue": "What is the surname of Israel's foreign minister who described the suffering of Palestinians in Gaza as 'a human tragedy'?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
+        "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "DUDLEY",
+      "clue": "Which West Midlands borough granted the freedom of its area to Jude Bellingham?",
+      "topic": "sports",
+      "source": {
+        "title": "Jude Bellingham \u2018humbled\u2019 to receive freedom of Dudley at emotional ceremony",
+        "url": "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "NICHOLLS",
+      "clue": "What is the surname of the writer responsible for the television adaptation of The Secret Diary of Adrian Mole Aged 13\u00be?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Secret Diary of Adrian Mole Aged 13 \u00be review \u2013 maybe this TV version should never have happened ",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/the-secret-diary-of-adrian-mole-aged-13-review-bbc",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "SLYE",
+      "clue": "What is the surname of the chief executive of the National Energy System Operator who resigned abruptly in December?",
+      "topic": "other",
+      "source": {
+        "title": "UK grid operator says it may need more cash as balancing costs rise",
+        "url": "https://www.theguardian.com/environment/2026/dec/22/uk-grid-operator-says-it-may-need-more-cash-as-balancing-costs-rise",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "FOYLES"
+        },
+        {
+          "word": "2D",
+          "guess": "MEMPHIS"
+        },
+        {
+          "word": "3D",
+          "guess": "IPSWICH"
+        },
+        {
+          "word": "4A",
+          "guess": "LAPID"
+        },
+        {
+          "word": "5D",
+          "guess": "DUDLEY"
+        },
+        {
+          "word": "6A",
+          "guess": "TOWNSEND"
+        },
+        {
+          "word": "7A",
+          "guess": "GRAY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "FOYLES"
+        },
+        {
+          "word": "2D",
+          "guess": "IOWASTATE"
+        },
+        {
+          "word": "3D",
+          "guess": "IPSWICH"
+        },
+        {
+          "word": "4A",
+          "guess": "KATZ"
+        },
+        {
+          "word": "5D",
+          "guess": "DUDLEY"
+        },
+        {
+          "word": "6A",
+          "guess": "NICHOLLS"
+        },
+        {
+          "word": "7A",
+          "guess": "GRAY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "FURMAN"
+        },
+        {
+          "word": "1D",
+          "guess": "FOYLES"
+        },
+        {
+          "word": "2D",
+          "guess": "MEMPHIS"
+        },
+        {
+          "word": "3D",
+          "guess": "IPSWICH"
+        },
+        {
+          "word": "4A",
+          "guess": "LAPID"
+        },
+        {
+          "word": "5D",
+          "guess": "DUDLEY"
+        },
+        {
+          "word": "6A",
+          "guess": "SAVELLES"
+        },
+        {
+          "word": "7A",
+          "guess": "GRAY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

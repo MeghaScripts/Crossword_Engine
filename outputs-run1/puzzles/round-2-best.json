@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2-best",
+  "news_date": "2026-12-23",
+  "grid": [
+    "BOTSWANA#",
+    "O#U#####E",
+    "Y#G##S##I",
+    "##E##E##S",
+    "VAN##LUPE",
+    "##D##I##N",
+    "##H##G##K",
+    "##A#####O",
+    "##TORBITT"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "BOTSWANA",
+      "clue": "In which country did a 3.7bn-year-old continental core experience a magnitude 6.5 earthquake?",
+      "topic": "other",
+      "source": {
+        "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+        "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "BOY",
+      "clue": "What is the first word of the Australian artist's stage name?",
+      "topic": "entertainment",
+      "source": {
+        "title": "\u2018I feel like a walking miracle\u2019: from Terrigal to Tokyo, Boy Soda closes out the year on a high",
+        "url": "https://www.theguardian.com/music/2026/dec/24/i-feel-like-a-walking-miracle-from-terrigal-to-tokyo-boy-soda-closes-out-the-year-on-a-high",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "TUGENDHAT",
+      "clue": "What is the surname of the shadow foreign secretary holding seven private sector jobs?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "More than 100 MPs earn total of \u00a38m from second jobs and freelance work",
+        "url": "https://www.theguardian.com/politics/2026/dec/23/mps-second-jobs-freelance-work-earnings-8m",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "EISENKOT",
+      "clue": "What is the surname of the new Israeli prime minister visiting Mar-a-Lago?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+        "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "SELIG",
+      "clue": "What is the surname of the interim baseball commissioner discussed by Howard Bryant?",
+      "topic": "sports",
+      "source": {
+        "title": "Baseball wants to be the NFL. It should be careful what it wishes for | Howard Bryant",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/mlb-lockout-salary-cap-baseball-owners-nfl-labor",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "VAN",
+      "clue": "What is the first word of the PDC World Championship last-32 qualifier's surname?",
+      "topic": "sports",
+      "source": {
+        "title": "Michael van Gerwen marches on but more seeds are sent home before Christmas",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/pdc-world-championships-van-gerwen-barry-nijman-searle-woodhouse-heta",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "LUPE",
+      "clue": "What is the surname of the star of Nobody Wants This discussing her pregnancy?",
+      "topic": "entertainment",
+      "source": {
+        "title": "\u2018I was proud of growing bigger on camera\u2019: Justine Lupe on pregnancy, sex anthems and TV\u2019s kiss of the year",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/23/justine-lupe-pregnancy-sex-anthems-nobody-wants-this",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "TORBITT",
+      "clue": "What is the surname of the former Labour aide sentenced for a \u00a36,000 fraud on parliamentary expenses?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Former Labour aide sentenced for \u00a36,000 fraud on train tickets and hotels",
+        "url": "https://www.theguardian.com/politics/2026/dec/23/former-labour-aide-sentenced-for-expenses",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BOTSWANA"
+        },
+        {
+          "word": "1D",
+          "guess": "BOY"
+        },
+        {
+          "word": "2D",
+          "guess": "THORNBERRY"
+        },
+        {
+          "word": "3D",
+          "guess": "NETANYAHU"
+        },
+        {
+          "word": "4D",
+          "guess": "SELIG"
+        },
+        {
+          "word": "5A",
+          "guess": "VAN"
+        },
+        {
+          "word": "6A",
+          "guess": "LUPE"
+        },
+        {
+          "word": "7A",
+          "guess": "BARRATT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BOTSWANA"
+        },
+        {
+          "word": "1D",
+          "guess": "BOY"
+        },
+        {
+          "word": "2D",
+          "guess": "THORNBERRY"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "MANFR"
+        },
+        {
+          "word": "5A",
+          "guess": "VAN"
+        },
+        {
+          "word": "6A",
+          "guess": "LUPE"
+        },
+        {
+          "word": "7A",
+          "guess": "BARTLEY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BOTSWANA"
+        },
+        {
+          "word": "1D",
+          "guess": "BOY"
+        },
+        {
+          "word": "2D",
+          "guess": "TUGENDHAT"
+        },
+        {
+          "word": "3D",
+          "guess": "EISENKOT"
+        },
+        {
+          "word": "7A",
+          "guess": "TORBITT"
+        },
+        {
+          "word": "6A",
+          "guess": "LUPE"
+        },
+        {
+          "word": "5A",
+          "guess": "VAN"
+        },
+        {
+          "word": "4D",
+          "guess": "SELIG"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

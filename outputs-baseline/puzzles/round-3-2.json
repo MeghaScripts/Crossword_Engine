@@ -1,0 +1,236 @@
+{
+  "puzzle_id": "round-3-2",
+  "news_date": "2026-12-24",
+  "grid": [
+    "#M#######",
+    "HALES#H##",
+    "#I###GUZ#",
+    "#L####L##",
+    "DETRICK##",
+    "###E##S##",
+    "#JUDAH###",
+    "###D#####",
+    "#MOYES###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "MAILE",
+      "clue": "What is the surname of the Peel Hunt analyst who described the Imperial Brands takeover price as thin gruel?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Look through the boardroom fug: Imperial Brands has capitulated too cheaply | Nils Pratley",
+        "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/24/imperial-brands-capitulated-too-cheaply-altria-japan-tobacco",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "HALES",
+      "clue": "What is the surname of the former England cricketer whose appeal over the APL block was rejected?",
+      "topic": "sports",
+      "source": {
+        "title": "Moeen Ali and Alex Hales lose appeals over ECB block on Afghanistan T20 league",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/moeen-ali-and-alex-hales-lose-appeals-over-ecb-block-on-afghanistan-t20-league",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "HULKS",
+      "clue": "Which characters were featured riding dinosaurs in the premium post-credits scene for Avengers: Doomsday?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Avengers: Doomsday post-credits farrago shows that Marvel is taking its fans for granted. Bad idea",
+        "url": "https://www.theguardian.com/film/2026/dec/24/avengers-doomsday-post-credits-marvel-taking-fans-granted",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 6,
+      "answer": "GUZ",
+      "clue": "What is the first name of the comedian joining Miranda Hart alongside Tom Allen and Katherine Ryan?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Christmas Eve TV: Miranda Hart\u2019s games night is such fun",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/tv-tonight-celebrity-parlour-games-miranda-hart",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "DETRICK",
+      "clue": "What is the surname of the chief market strategist at LPL Financial mentioned regarding the S&P 500?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "What is a Santa rally and why does it happen?",
+        "url": "https://www.theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "REDDY",
+      "clue": "What is the surname of the medical student at Weill Cornell Medical College who discussed AI chatbots backing down?",
+      "topic": "other",
+      "source": {
+        "title": "Fear among doctors after AI found to abandon medical advice as patients push back ",
+        "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "JUDAH",
+      "clue": "What is the surname of the adviser to David Lammy who discussed the frequency of Chogm?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "If the Commonwealth must change to survive, what could it become?",
+        "url": "https://www.theguardian.com/world/2026/dec/24/if-the-commonwealth-must-change-to-survive-what-could-it-become",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "MOYES",
+      "clue": "Which Everton manager expressed frustration with his side's form ahead of the Boxing Day match?",
+      "topic": "sports",
+      "source": {
+        "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
+        "url": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PRATLEY"
+        },
+        {
+          "word": "2A",
+          "guess": "HALES"
+        },
+        {
+          "word": "3D",
+          "guess": "MUPPET"
+        },
+        {
+          "word": "4A",
+          "guess": "LEE"
+        },
+        {
+          "word": "5A",
+          "guess": "KROPP"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 1
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PRATLEY"
+        },
+        {
+          "word": "2A",
+          "guess": "HALES"
+        },
+        {
+          "word": "3D",
+          "guess": "HULKS"
+        },
+        {
+          "word": "4A",
+          "guess": "GUZ"
+        },
+        {
+          "word": "5A",
+          "guess": "STRATEN"
+        },
+        {
+          "word": "6D",
+          "guess": "SMITH"
+        },
+        {
+          "word": "7A",
+          "guess": "JONES"
+        },
+        {
+          "word": "8A",
+          "guess": "MOYES"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MAILE"
+        },
+        {
+          "word": "2A",
+          "guess": "HALES"
+        },
+        {
+          "word": "3D",
+          "guess": "MUPPET"
+        },
+        {
+          "word": "4A",
+          "guess": "JOE"
+        },
+        {
+          "word": "5A",
+          "guess": "DETRICK"
+        },
+        {
+          "word": "6D",
+          "guess": "ROBEL"
+        },
+        {
+          "word": "7A",
+          "guess": "JUDAH"
+        },
+        {
+          "word": "8A",
+          "guess": "MOYES"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

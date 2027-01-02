@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-24",
+  "grid": [
+    "SCIENCE##",
+    "##N######",
+    "#EDWARDS#",
+    "##I####H#",
+    "#HALES#E#",
+    "#A###H#L#",
+    "#R###A#T#",
+    "#T#MARVEL",
+    "#####D#R#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "SCIENCE",
+      "clue": "In which journal are the details of research on AI chatbots abandoning medical advice published?",
+      "topic": "other",
+      "source": {
+        "title": "Fear among doctors after AI found to abandon medical advice as patients push back ",
+        "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "INDIA",
+      "clue": "Which country hosted Brazil in an international football match in Kolkata?",
+      "topic": "sports",
+      "source": {
+        "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
+        "url": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "EDWARDS",
+      "clue": "What is the surname of the lead adviser to Reform's leader in Wales who sent the blocklist email?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Reform includes children\u2019s commissioner and Shelter on \u2018anti-party\u2019 blocklist",
+        "url": "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "SHELTER",
+      "clue": "Which housing charity was placed on Reform UK's 'anti-party' blocklist?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Reform includes children\u2019s commissioner and Shelter on \u2018anti-party\u2019 blocklist",
+        "url": "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "HALES",
+      "clue": "What is the surname of the English cricketer who lost his appeal against the ECB ban?",
+      "topic": "sports",
+      "source": {
+        "title": "Moeen Ali and Alex Hales lose appeals over ECB block on Afghanistan T20 league",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/moeen-ali-and-alex-hales-lose-appeals-over-ecb-block-on-afghanistan-t20-league",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "HART",
+      "clue": "What is the surname of the host of the television programme Celebrity Parlour Games?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Celebrity Parlour Games review \u2013 Miranda Hart is back \u2026 with half an hour of absolute nonsense",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/celebrity-parlour-games-review-miranda-hart-bbc",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "SHARD",
+      "clue": "Name the London skyscraper that appeared in photographs beneath the Christmas Eve supermoon.",
+      "topic": "other",
+      "source": {
+        "title": "Stunning supermoon lights up Christmas Eve sky",
+        "url": "https://www.theguardian.com/science/2026/dec/24/supermoon-cold-moon-christmas-eve-sky-largest-since-2018",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "MARVEL",
+      "clue": "Which studio faced criticism over the post-credits scene in Avengers: Doomsday?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Avengers: Doomsday post-credits farrago shows that Marvel is taking its fans for granted. Bad idea",
+        "url": "https://www.theguardian.com/film/2026/dec/24/avengers-doomsday-post-credits-marvel-taking-fans-granted",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "UNKNOWN"
+        },
+        {
+          "word": "2D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "3A",
+          "guess": "ADVISER"
+        },
+        {
+          "word": "4D",
+          "guess": "SHELTER"
+        },
+        {
+          "word": "5A",
+          "guess": "HALES"
+        },
+        {
+          "word": "5D",
+          "guess": "HART"
+        },
+        {
+          "word": "6D",
+          "guess": "SHARD"
+        },
+        {
+          "word": "7A",
+          "guess": "MARVEL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "NATURE"
+        },
+        {
+          "word": "2D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "3A",
+          "guess": "THOMSON"
+        },
+        {
+          "word": "4D",
+          "guess": "SHELTER"
+        },
+        {
+          "word": "5A",
+          "guess": "HALES"
+        },
+        {
+          "word": "5D",
+          "guess": "HART"
+        },
+        {
+          "word": "6D",
+          "guess": "SHARD"
+        },
+        {
+          "word": "7A",
+          "guess": "DISNEY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ARCHIVE"
+        },
+        {
+          "word": "2D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "3A",
+          "guess": "EDWARDS"
+        },
+        {
+          "word": "4D",
+          "guess": "SHELTER"
+        },
+        {
+          "word": "5A",
+          "guess": "HALES"
+        },
+        {
+          "word": "5D",
+          "guess": "HART"
+        },
+        {
+          "word": "6D",
+          "guess": "SHARD"
+        },
+        {
+          "word": "7A",
+          "guess": "MARVEL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

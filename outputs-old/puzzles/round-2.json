@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-23",
+  "grid": [
+    "#L#H#####",
+    "#E#U#C###",
+    "SORATA#H#",
+    "#N#N#R#O#",
+    "#E#G#M#U#",
+    "#####E#L#",
+    "#FIDELITY",
+    "###O#####",
+    "##OSWALD#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "LEONE",
+      "clue": "Which director worked with Clint Eastwood on the classic westerns described in article 18?",
+      "topic": "entertainment",
+      "source": {
+        "title": "A new kind of hero: Clint Eastwood\u2019s reinvention of the western was his finest achievement",
+        "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-westerns-modern-age-christopher-frayling",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "HUANG",
+      "clue": "Who is the CEO of Nvidia mentioned in connection with export controls in article 26?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+        "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "CARMEL",
+      "clue": "Which California town did Clint Eastwood serve as mayor of, according to article 12?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Most people thought Clint Eastwood was a Republican. The truth was complicated | David Smith",
+        "url": "https://www.theguardian.com/global/2026/dec/23/clint-eastwood-politics",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "SORATA",
+      "clue": "In which Bolivian municipality are miners trapped according to article 37?",
+      "topic": "other",
+      "source": {
+        "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Ni\u00f1o bites",
+        "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "HOULT",
+      "clue": "Which late West Brom and Derby goalkeeper is mourned in article 1?",
+      "topic": "sports",
+      "source": {
+        "title": "Russell Hoult, goalkeeper and hero of West Brom\u2019s \u2018great escape\u2019, dies aged 54",
+        "url": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "FIDELITY",
+      "clue": "Which pension provider reported a cyber-attack involving stolen customer data in article 34?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
+        "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 7,
+      "col": 4,
+      "answer": "DOS",
+      "clue": "Which hurdler's surname appears in article 10 alongside his record-breaking feats?",
+      "topic": "sports",
+      "source": {
+        "title": "Alison dos Santos: \u2018I\u2019m glad I have the scar \u2013 it shows I\u2019ve been fighting since I was a baby\u2019",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/alison-dos-santos-400m-hurdles-athletics-world-record-holder-karsten-warholm-rai-benjamin",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "OSWALD",
+      "clue": "Which passenger faced issues traveling with a mobility scooter in article 33?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Adam told Jetstar days in advance that he was travelling with a mobility scooter. A staff error left him stranded on a jet bridge",
+        "url": "https://www.theguardian.com/business/2026/dec/24/jetstar-passenger-mobility-scooter-travelling-with-disabilities-australia",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "LEONE"
+        },
+        {
+          "word": "2D",
+          "guess": "HUANG"
+        },
+        {
+          "word": "3D",
+          "guess": "CARMEL"
+        },
+        {
+          "word": "4A",
+          "guess": "SORATA"
+        },
+        {
+          "word": "5D",
+          "guess": "HOULT"
+        },
+        {
+          "word": "6A",
+          "guess": "FIDELITY"
+        },
+        {
+          "word": "7D",
+          "guess": "DOS"
+        },
+        {
+          "word": "8A",
+          "guess": "ADAM"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "LEONE"
+        },
+        {
+          "word": "3D",
+          "guess": "CARMEL"
+        },
+        {
+          "word": "5D",
+          "guess": "HOULT"
+        },
+        {
+          "word": "7D",
+          "guess": "DOS"
+        },
+        {
+          "word": "6A",
+          "guess": "FIDELITY"
+        },
+        {
+          "word": "2D",
+          "guess": "HUANG"
+        },
+        {
+          "word": "4A",
+          "guess": "SORATA"
+        },
+        {
+          "word": "8A",
+          "guess": "ADAM"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "LEONE"
+        },
+        {
+          "word": "2D",
+          "guess": "HUANG"
+        },
+        {
+          "word": "3D",
+          "guess": "CARMEL"
+        },
+        {
+          "word": "4A",
+          "guess": "POTOSI"
+        },
+        {
+          "word": "5D",
+          "guess": "HOULT"
+        },
+        {
+          "word": "6A",
+          "guess": "FIDELITY"
+        },
+        {
+          "word": "7D",
+          "guess": "DOS"
+        },
+        {
+          "word": "8A",
+          "guess": "OSWALD"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

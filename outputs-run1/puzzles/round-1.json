@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-22",
+  "grid": [
+    "###BYRNE#",
+    "#M#A#####",
+    "#I#R###F#",
+    "HENRIKSEN",
+    "#Z#Y#E#R#",
+    "#A###R#R#",
+    "#####ROAN",
+    "#######R#",
+    "###KUWAIT"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "BYRNE",
+      "clue": "What is the surname of the chair of the business select committee who summoned Royal Mail bosses to address late deliveries?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MPs call in Royal Mail bosses to address \u2018national scandal\u2019 of very late deliveries",
+        "url": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "BARRY",
+      "clue": "Which surname does Ipswich target, who currently serves as Thomas Tuchel\u2019s assistant?",
+      "topic": "sports",
+      "source": {
+        "title": "England assistant Anthony Barry in talks to become Ipswich manager",
+        "url": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "MIEZA",
+      "clue": "Near which modern-day town in northern Greece was a remarkable mosaic unearthed at the royal gymnasium?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Huge mosaic found at \u2018world\u2019s first university\u2019 where Aristotle taught Alexander the Great",
+        "url": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "FERRARI",
+      "clue": "What is the surname of Nigel Farage\u2019s partner who appeared alongside him in Reform UK\u2019s Christmas advert?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Reform UK Christmas advert filmed in village church despite diocese warning against it",
+        "url": "https://www.theguardian.com/politics/2026/dec/22/peterborough-diocese-reform-uk-christmas-advert-church",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "HENRIKSEN",
+      "clue": "What is the surname of the late Aliens and Terminator star who received heartfelt tributes from James Cameron and Ben Stiller?",
+      "topic": "entertainment",
+      "source": {
+        "title": "James Cameron, Ben Stiller and more pay tribute to Lance Henriksen: \u2018He always inspired me\u2019",
+        "url": "https://www.theguardian.com/film/2026/dec/22/lance-henriksen-tributes-james-cameron-ben-stiller",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "KERR",
+      "clue": "Which surname belongs to the star striker who returned to Chelsea from Gotham FC?",
+      "topic": "sports",
+      "source": {
+        "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
+        "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 6,
+      "answer": "ROAN",
+      "clue": "What is the second word of the musical artist's name whom Gerard Morgan thinks sounds like a village in the Peak District?",
+      "topic": "other",
+      "source": {
+        "title": "Making the whine flow at Christmas | Brief letters",
+        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/22/making-the-whine-flow-at-christmas",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "KUWAIT",
+      "clue": "In which Middle Eastern country did Iran strike the Ali Al Salem US airbase using surface-to-surface missiles?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tehran vows \u2018painful revenge\u2019 after US strike kills three Iranians inside Iraq",
+        "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BARRY"
+        },
+        {
+          "word": "1D",
+          "guess": "BARRY"
+        },
+        {
+          "word": "2D",
+          "guess": "PELLA"
+        },
+        {
+          "word": "3D",
+          "guess": "DREWRY"
+        },
+        {
+          "word": "4A",
+          "guess": "HENRIKSEN"
+        },
+        {
+          "word": "5D",
+          "guess": "KERR"
+        },
+        {
+          "word": "6A",
+          "guess": "ROCK"
+        },
+        {
+          "word": "7A",
+          "guess": "KUWAIT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BARRY"
+        },
+        {
+          "word": "1D",
+          "guess": "BARRY"
+        },
+        {
+          "word": "2D",
+          "guess": "PELLA"
+        },
+        {
+          "word": "3D",
+          "guess": "TICEHURST"
+        },
+        {
+          "word": "4A",
+          "guess": "HENRIKSEN"
+        },
+        {
+          "word": "5D",
+          "guess": "KERR"
+        },
+        {
+          "word": "6A",
+          "guess": "RAYS"
+        },
+        {
+          "word": "7A",
+          "guess": "IRAQ"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BYRNE"
+        },
+        {
+          "word": "1D",
+          "guess": "BARRY"
+        },
+        {
+          "word": "2D",
+          "guess": "NAOUSA"
+        },
+        {
+          "word": "3D",
+          "guess": "FERRARI"
+        },
+        {
+          "word": "4A",
+          "guess": "HENRIKSEN"
+        },
+        {
+          "word": "5D",
+          "guess": "KERR"
+        },
+        {
+          "word": "6A",
+          "guess": "RITA"
+        },
+        {
+          "word": "7A",
+          "guess": "KUWAIT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

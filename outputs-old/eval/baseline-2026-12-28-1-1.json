@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-baseline-2026-12-28-1",
+  "news_date": "2026-12-28",
+  "grid": [
+    "CROSBY##H",
+    "###H####U",
+    "##PEREIRA",
+    "L##I####N",
+    "U##N##B#G",
+    "CORBERAN#",
+    "Y##A##Y##",
+    "###U##E##",
+    "###M#ORSI"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "CROSBY",
+      "clue": "Which singer secured a US No 1 album with Ultimate Christmas?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record",
+        "url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "SHEINBAUM",
+      "clue": "Mexico\u2019s president voiced firm opposition to the US military attack on Cuba.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Brazil leads leftwing Latin America in denouncing Trump\u2019s Cuba attack",
+        "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "HUANG",
+      "clue": "Alice is a former executive at Megaspeed suspected of being a Chinese spy.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+        "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "PEREIRA",
+      "clue": "Fulham identified V\u00edtor as a potential managerial replacement.",
+      "topic": "sports",
+      "source": {
+        "title": "Fulham eye V\u00edtor Pereira as replacement for under-fire Arbeloa",
+        "url": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "LUCY",
+      "clue": "Series one winner of The Piano who performs at London King's Cross station.",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Charlotte Church joins The Piano for a festive singalong",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/tv-tonight-charlotte-church-claudia-winkleman-the-piano",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "BAYER",
+      "clue": "Which drug company announced it would accept new patients on an early access scheme?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bayer to resume scheme giving UK patients early access to cancer drugs ",
+        "url": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "CORBERAN",
+      "clue": "Which manager was in talks with Ipswich regarding their head coach position?",
+      "topic": "sports",
+      "source": {
+        "title": "Ipswich in advanced talks with Carlos Corber\u00e1n over becoming head coach",
+        "url": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 6,
+      "answer": "ORSI",
+      "clue": "Uruguayan president who rejected the military assault on Cuba.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Brazil leads leftwing Latin America in denouncing Trump\u2019s Cuba attack",
+        "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CROSBY"
+        },
+        {
+          "word": "7A",
+          "guess": "CORBERAN"
+        },
+        {
+          "word": "4A",
+          "guess": "PEREIRA"
+        },
+        {
+          "word": "6D",
+          "guess": "BAYER"
+        },
+        {
+          "word": "2D",
+          "guess": "SHEINBAUM"
+        },
+        {
+          "word": "3D",
+          "guess": "WANG"
+        },
+        {
+          "word": "5D",
+          "guess": "LUCY"
+        },
+        {
+          "word": "8A",
+          "guess": "ORSI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CROSBY"
+        },
+        {
+          "word": "2D",
+          "guess": "SHEINBAUM"
+        },
+        {
+          "word": "3D",
+          "guess": "ALICE"
+        },
+        {
+          "word": "4A",
+          "guess": "PEREIRA"
+        },
+        {
+          "word": "5D",
+          "guess": "LUCY"
+        },
+        {
+          "word": "6D",
+          "guess": "BAYER"
+        },
+        {
+          "word": "7A",
+          "guess": "CORBERAN"
+        },
+        {
+          "word": "8A",
+          "guess": "ORSI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CROSBY"
+        },
+        {
+          "word": "2D",
+          "guess": "SHEINBAUM"
+        },
+        {
+          "word": "3D",
+          "guess": "HUANG"
+        },
+        {
+          "word": "4A",
+          "guess": "PEREIRA"
+        },
+        {
+          "word": "7A",
+          "guess": "CORBERAN"
+        },
+        {
+          "word": "6D",
+          "guess": "BAYER"
+        },
+        {
+          "word": "8A",
+          "guess": "ORSI"
+        },
+        {
+          "word": "5D",
+          "guess": "LUCY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

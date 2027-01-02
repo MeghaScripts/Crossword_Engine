@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3-best-2",
+  "news_date": "2026-12-24",
+  "grid": [
+    "#########",
+    "##Z####F#",
+    "##I#HART#",
+    "A#L#A##S#",
+    "L#L#L##E#",
+    "TRIBE####",
+    "R###SMITH",
+    "I########",
+    "ANTHROPIC"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "ZILLI",
+      "clue": "Give the surname of the chef joining Sabrina Ghayour and Seema Pankhania as a contestant on MasterChef Christmas.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Christmas Eve TV: Miranda Hart\u2019s games night is such fun",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/tv-tonight-celebrity-parlour-games-miranda-hart",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "FTSE",
+      "clue": "What is the four-letter name of the share index tracking the biggest listed companies in the UK?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "What is a Santa rally and why does it happen?",
+        "url": "https://www.theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "HART",
+      "clue": "What is the surname of the presenter hosting the Victorian parlour games special on BBC One?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Celebrity Parlour Games review \u2013 Miranda Hart is back \u2026 with half an hour of absolute nonsense",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/celebrity-parlour-games-review-miranda-hart-bbc",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "HALES",
+      "clue": "State the surname of the former England international who lost his appeal against an ECB block on playing in the Afghanistan Premier League.",
+      "topic": "sports",
+      "source": {
+        "title": "Moeen Ali and Alex Hales lose appeals over ECB block on Afghanistan T20 league",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/moeen-ali-and-alex-hales-lose-appeals-over-ecb-block-on-afghanistan-t20-league",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "ALTRIA",
+      "clue": "Which tobacco company's Marlboro men teamed up with Japan Tobacco to make a joint bid for Imperial Brands?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Look through the boardroom fug: Imperial Brands has capitulated too cheaply | Nils Pratley",
+        "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/24/imperial-brands-capitulated-too-cheaply-altria-japan-tobacco",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "TRIBE",
+      "clue": "Which debutant batsman was placed in isolation after missing training due to illness?",
+      "topic": "sports",
+      "source": {
+        "title": "Fearless Tribe\u2019s debut reminded me of Alastair Cook and he must keep England place if fit | Mark Ramprakash",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/asa-tribe-england-south-africa-cricket-second-test-alastair-cook",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "SMITH",
+      "clue": "Give the surname of the England player who pulled out of the game in Johannesburg due to illness.",
+      "topic": "sports",
+      "source": {
+        "title": "Fearless Tribe\u2019s debut reminded me of Alastair Cook and he must keep England place if fit | Mark Ramprakash",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/asa-tribe-england-south-africa-cricket-second-test-alastair-cook",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "ANTHROPIC",
+      "clue": "Name the AI company founded alongside OpenAI and Google whose chatbots were tested for abandoning sound medical advice.",
+      "topic": "other",
+      "source": {
+        "title": "Fear among doctors after AI found to abandon medical advice as patients push back ",
+        "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "HART"
+        },
+        {
+          "word": "2D",
+          "guess": "FTSE"
+        },
+        {
+          "word": "3A",
+          "guess": "HART"
+        },
+        {
+          "word": "3D",
+          "guess": "HALES"
+        },
+        {
+          "word": "4D",
+          "guess": "PHILIP"
+        },
+        {
+          "word": "5A",
+          "guess": "TRIBE"
+        },
+        {
+          "word": "6A",
+          "guess": "SMITH"
+        },
+        {
+          "word": "7A",
+          "guess": "ANTHROPIC"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SINGH"
+        },
+        {
+          "word": "2D",
+          "guess": "FTSE"
+        },
+        {
+          "word": "3A",
+          "guess": "HART"
+        },
+        {
+          "word": "3D",
+          "guess": "HALES"
+        },
+        {
+          "word": "4D",
+          "guess": "PHILIP"
+        },
+        {
+          "word": "5A",
+          "guess": "TRIBE"
+        },
+        {
+          "word": "6A",
+          "guess": "TRIBE"
+        },
+        {
+          "word": "7A",
+          "guess": "ANTHROPIC"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "HART"
+        },
+        {
+          "word": "2D",
+          "guess": "FTSE"
+        },
+        {
+          "word": "3A",
+          "guess": "HART"
+        },
+        {
+          "word": "3D",
+          "guess": "HALES"
+        },
+        {
+          "word": "4D",
+          "guess": "ALTRIA"
+        },
+        {
+          "word": "5A",
+          "guess": "TRIBE"
+        },
+        {
+          "word": "6A",
+          "guess": "TRIBE"
+        },
+        {
+          "word": "7A",
+          "guess": "ANTHROPIC"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

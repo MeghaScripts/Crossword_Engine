@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-28",
+  "grid": [
+    "####SAMIH",
+    "##M###E##",
+    "#JOSH#G#A",
+    "##N###A#R",
+    "PATER#S#B",
+    "##E###P#E",
+    "#BRICKELL",
+    "##O###E#O",
+    "###BRAD#A"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "SAMIH",
+      "clue": "What is the name of one of the two dolphins who trusted Angela Ziltener since they were calves?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dolphins: My Close Encounters review \u2013 a beautiful love letter to the underwater world",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/dolphins-my-close-encounters-netflix-review",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "MEGASPEED",
+      "clue": "Which tech firm in Singapore faced charges linked to Nvidia AI chip smuggling?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+        "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "MONTERO",
+      "clue": "Which young Miami Marlins pitcher tragically died in a motorcycle accident?",
+      "topic": "sports",
+      "source": {
+        "title": "Marlins mourn \u2018heartbreaking loss\u2019 after death of 19-year-old pitcher Pedro Montero",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/pedro-montero-marlins-pitcher-dies-mlb",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "JOSH",
+      "clue": "What is the first name of the MP who stepped down to pave the way for Andy Burnham's return?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "\u2018Just give him a chance\u2019: Andy Burnham\u2019s constituents on his first months in office",
+        "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "ARBELOA",
+      "clue": "Which manager faced intense pressure after Fulham's slide into relegation trouble?",
+      "topic": "sports",
+      "source": {
+        "title": "Fulham eye V\u00edtor Pereira as replacement for under-fire Arbeloa",
+        "url": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "PATER",
+      "clue": "Which Northampton full-back starred in the Twickenham thriller against Harlequins?",
+      "topic": "sports",
+      "source": {
+        "title": "Teenager Pater steers Northampton past Harlequins in Twickenham thriller",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/harlequins-northampton-prem-rugby-union-match-report",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "BRICKELL",
+      "clue": "What is the surname of the leading Labour MP who warned that parliamentary rules on lobbying do not pass the sniff test?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Parliament\u2019s rules on lobbying and second jobs still fail \u2018sniff test\u2019, says top Labour MP",
+        "url": "https://www.theguardian.com/politics/2026/dec/28/parliaments-rules-on-lobbying-and-second-jobs-still-fail-sniff-test-says-top-labour-mp",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "BRAD",
+      "clue": "Which series two winner returns to tinkle the ivories at London King\u2019s Cross?",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Charlotte Church joins The Piano for a festive singalong",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/tv-tonight-charlotte-church-claudia-winkleman-the-piano",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KIKI"
+        },
+        {
+          "word": "2D",
+          "guess": "MEGASPEED"
+        },
+        {
+          "word": "3D",
+          "guess": "MONTERO"
+        },
+        {
+          "word": "4A",
+          "guess": "NONE"
+        },
+        {
+          "word": "5D",
+          "guess": "ARBELOA"
+        },
+        {
+          "word": "6A",
+          "guess": "PATER"
+        },
+        {
+          "word": "7A",
+          "guess": "MARSHALL"
+        },
+        {
+          "word": "8A",
+          "guess": "CHURCH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SAMIH"
+        },
+        {
+          "word": "2D",
+          "guess": "MEGASPEED"
+        },
+        {
+          "word": "3D",
+          "guess": "MONTERO"
+        },
+        {
+          "word": "4A",
+          "guess": "JOHN"
+        },
+        {
+          "word": "5D",
+          "guess": "ARBELOA"
+        },
+        {
+          "word": "6A",
+          "guess": "PATER"
+        },
+        {
+          "word": "7A",
+          "guess": "BRADWELL"
+        },
+        {
+          "word": "8A",
+          "guess": "BRAD"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KIKI"
+        },
+        {
+          "word": "2D",
+          "guess": "MEGASPEED"
+        },
+        {
+          "word": "3D",
+          "guess": "MONTERO"
+        },
+        {
+          "word": "4A",
+          "guess": "JOSH"
+        },
+        {
+          "word": "5D",
+          "guess": "ARBELOA"
+        },
+        {
+          "word": "6A",
+          "guess": "PATER"
+        },
+        {
+          "word": "7A",
+          "guess": "BRICKELL"
+        },
+        {
+          "word": "8A",
+          "guess": "CHURCH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

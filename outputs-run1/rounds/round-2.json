@@ -1,0 +1,314 @@
+{
+  "round": 2,
+  "news_date": "2026-12-23",
+  "models": {
+    "CREATOR_MODEL": "gemini:gemini-3.5-flash-lite,gemini:gemini-3.1-flash-lite",
+    "PLAYER_MODEL": "gemini:gemini-3.1-flash-lite",
+    "REFLECTION_MODEL": "gemini:gemini-3.5-flash-lite,gemini:gemini-3.1-flash-lite"
+  },
+  "puzzles_per_round": 2,
+  "puzzle_scores": [
+    {
+      "solved": {
+        "sports_fan": 2,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 8
+      },
+      "mean_deviation": 2.167,
+      "worst_deviation": 3.5,
+      "in_target": 1,
+      "loss": 3.917
+    },
+    {
+      "solved": {
+        "sports_fan": 1,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 7
+      },
+      "mean_deviation": 2.167,
+      "worst_deviation": 4.5,
+      "in_target": 1,
+      "loss": 4.417
+    }
+  ],
+  "articles": 40,
+  "batches": 2,
+  "valid_candidates": 48,
+  "rejected": [
+    {
+      "answer": "Hopper",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Hoult",
+      "reason": "clue is about a death"
+    },
+    {
+      "answer": "Robinson",
+      "reason": "evidence not found in article"
+    },
+    {
+      "answer": "Banbridge",
+      "reason": "clue does not say which part of the name"
+    },
+    {
+      "answer": "Cosmos",
+      "reason": "clue gives the other part of the name"
+    },
+    {
+      "answer": "Trafford",
+      "reason": "clue does not say which part of the name"
+    },
+    {
+      "answer": "Gattuso",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Warholm",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Rogove",
+      "reason": "clue gives the other part of the name"
+    },
+    {
+      "answer": "Luafalealo",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "Fitchet",
+      "reason": "article is a reader's letter"
+    },
+    {
+      "answer": "Fidelity",
+      "reason": "clue does not say which part of the name"
+    },
+    {
+      "answer": "Hoops",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Ngumoha",
+      "reason": "clue does not say which part of the name"
+    },
+    {
+      "answer": "Banbridge",
+      "reason": "clue does not say which part of the name"
+    },
+    {
+      "answer": "Cosmos",
+      "reason": "clue does not say which part of the name"
+    },
+    {
+      "answer": "Trafford",
+      "reason": "clue does not say which part of the name"
+    },
+    {
+      "answer": "Lazio",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Rogove",
+      "reason": "clue gives the other part of the name"
+    },
+    {
+      "answer": "Ono",
+      "reason": "clue gives the other part of the name"
+    },
+    {
+      "answer": "Unforgiven",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "Monbiot",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Toynbee",
+      "reason": "article is a reader's letter"
+    },
+    {
+      "answer": "Burnham",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Fidelity",
+      "reason": "clue does not say which part of the name"
+    }
+  ],
+  "strategy_fit": -2.062,
+  "creator_models": [
+    "gemini:gemini-3.5-flash-lite"
+  ],
+  "answers": [
+    "EGGERS",
+    "SELIG",
+    "HARKIN",
+    "OSWALD",
+    "SORATA",
+    "JONES",
+    "KERR",
+    "HARLESS",
+    "SODA",
+    "TORBITT",
+    "TUMBLR",
+    "HARKIN",
+    "MASON",
+    "SELIG",
+    "RAHUL",
+    "EGGERS"
+  ],
+  "solved": {
+    "sports_fan": 1.5,
+    "entertainment_fan": 5.0,
+    "current_affairs_fan": 7.5
+  },
+  "strategy_before": {
+    "topic_mix": {
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 3,
+      "other": 1
+    },
+    "difficulty": {
+      "easy": 3,
+      "medium": 4,
+      "hard": 1
+    },
+    "headline_words": 3,
+    "target_length": 5,
+    "clue_rules": [
+      "Write one clear sentence of at most 15 words.",
+      "Include a concrete detail from the article.",
+      "Avoid puns that hide what is being asked."
+    ]
+  },
+  "score": {
+    "solved": {
+      "sports_fan": 1.5,
+      "entertainment_fan": 5.0,
+      "current_affairs_fan": 7.5
+    },
+    "mean_deviation": 2.167,
+    "worst_deviation": 4.0,
+    "in_target": 1,
+    "loss": 4.167
+  },
+  "champion_score": {
+    "solved": {
+      "sports_fan": 5.5,
+      "entertainment_fan": 5.0,
+      "current_affairs_fan": 8.0
+    },
+    "mean_deviation": 1.333,
+    "worst_deviation": 2.5,
+    "in_target": 1,
+    "loss": 2.583
+  },
+  "strategy_verdict": "rolled back",
+  "analysis": {
+    "sports_fan": {
+      "other": "2/2",
+      "headline": "7/7",
+      "easy": "6/7",
+      "entertainment": "4/4",
+      "medium": "5/9",
+      "current_affairs": "1/6",
+      "body": "4/9",
+      "sports": "4/4"
+    },
+    "entertainment_fan": {
+      "other": "2/2",
+      "headline": "7/7",
+      "easy": "6/7",
+      "entertainment": "4/4",
+      "medium": "4/9",
+      "current_affairs": "1/6",
+      "body": "3/9",
+      "sports": "3/4"
+    },
+    "current_affairs_fan": {
+      "other": "2/2",
+      "headline": "7/7",
+      "easy": "7/7",
+      "entertainment": "4/4",
+      "medium": "9/9",
+      "current_affairs": "6/6",
+      "body": "9/9",
+      "sports": "4/4"
+    }
+  },
+  "observations": [
+    "Current affairs fan solved all 8 words while sports and entertainment fans struggled with current affairs questions.",
+    "Clues requiring the body of the article were only solved by the current affairs fan when outside their topic domain."
+  ],
+  "weaknesses": [
+    "Too many difficult current affairs clues requiring reading the full body text for non-experts."
+  ],
+  "expected_outcome": "Better balance across personas and higher solve rates for body-text clues.",
+  "changes": [
+    {
+      "param": "topic_mix",
+      "from": "current_affairs",
+      "to": "other",
+      "reason": "current_affairs_fan is above target",
+      "evidence": "{'sports_fan': 5.5, 'entertainment_fan': 5.0, 'current_affairs_fan': 8.0}"
+    }
+  ],
+  "change_source": "rules",
+  "strategy_after": {
+    "topic_mix": {
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2,
+      "other": 2
+    },
+    "difficulty": {
+      "easy": 3,
+      "medium": 4,
+      "hard": 1
+    },
+    "headline_words": 4,
+    "target_length": 5,
+    "clue_rules": [
+      "Write one clear sentence of at most 15 words.",
+      "Include a concrete detail from the article.",
+      "Avoid puns that hide what is being asked."
+    ]
+  },
+  "next_strategy_tested": true,
+  "best_so_far": {
+    "round": 1,
+    "strategy": {
+      "topic_mix": {
+        "sports": 2,
+        "entertainment": 2,
+        "current_affairs": 3,
+        "other": 1
+      },
+      "difficulty": {
+        "easy": 3,
+        "medium": 4,
+        "hard": 1
+      },
+      "headline_words": 4,
+      "target_length": 5,
+      "clue_rules": [
+        "Write one clear sentence of at most 15 words.",
+        "Include a concrete detail from the article.",
+        "Avoid puns that hide what is being asked."
+      ]
+    },
+    "score": {
+      "solved": {
+        "sports_fan": 5.5,
+        "entertainment_fan": 5.0,
+        "current_affairs_fan": 8.0
+      },
+      "mean_deviation": 1.333,
+      "worst_deviation": 2.5,
+      "in_target": 1,
+      "loss": 2.583
+    }
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5-best",
+  "news_date": "2026-12-26",
+  "grid": [
+    "###PORTER",
+    "########O",
+    "####HARJO",
+    "####U###T",
+    "#ELBA#F##",
+    "####N#I##",
+    "###EGAN##",
+    "######A##",
+    "SHEARING#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "PORTER",
+      "clue": "What is the surname of the author who wrote the opinion piece asking why more businesses aren't embracing AI?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AI is everywhere. Why aren\u2019t more businesses embracing it?  | Eduardo Porter",
+        "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "ROOT",
+      "clue": "What is the surname of the England cricket captain who was injured by a boundary stake?",
+      "topic": "sports",
+      "source": {
+        "title": "Ground staff remove boundary stakes after injury to England captain Joe Root",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/ground-staff-remove-boundary-stakes-injury-england-captain-joe-root-south-africa-cricket-second-test",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "HARJO",
+      "clue": "What is the surname of the showrunner who created Reservation Dogs and The Lowdown?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Lowdown review \u2013 can someone please shower Ethan Hawke with all the awards?",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-awards",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "HUANG",
+      "clue": "What is the surname of Nvidia's CEO who called the datacenter buildout the single largest infrastructure buildout in human history?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The year the big tech backlash got real",
+        "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "ELBA",
+      "clue": "What is the surname of the presenter of The Trust who received a grant as a teen for the National Youth Music Theatre?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Trust review \u2013 longtime friends Idris Elba and King Charles have brilliant chemistry",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-trust-review-netflix-idris-elba-king-charles-brilliant-chemistry",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "FINAN",
+      "clue": "What is the surname of the actor praised by James Fullbrook for his role in Waiting for the Out?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Guide #275: Don\u2019t listen to us \u2013 these are your favourite films, music and TV of 2026",
+        "url": "https://www.theguardian.com/culture/2026/dec/22/dont-listen-to-us-these-are-your-favourite-films-music-and-tv-of-2026",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "EGAN",
+      "clue": "What is the surname of the Hull player who earned a point against Liverpool with a controversial goal?",
+      "topic": "sports",
+      "source": {
+        "title": "Liverpool\u2019s Iraola left fuming as Egan earns Hull point with controversial goal",
+        "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "SHEARING",
+      "clue": "What is the surname of Capital Economics' chief economist who discussed current AI market valuations?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "From AI crash to El Ni\u00f1o: five threats to the global economy in 2027",
+        "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "PORTER"
+        },
+        {
+          "word": "2D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "3A",
+          "guess": "HARJO"
+        },
+        {
+          "word": "3D",
+          "guess": "HUANG"
+        },
+        {
+          "word": "4A",
+          "guess": "ELBA"
+        },
+        {
+          "word": "5D",
+          "guess": "HAWKE"
+        },
+        {
+          "word": "6A",
+          "guess": "EGAN"
+        },
+        {
+          "word": "7A",
+          "guess": "SHEPPARD"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "PORTER"
+        },
+        {
+          "word": "2D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "3A",
+          "guess": "HARJO"
+        },
+        {
+          "word": "3D",
+          "guess": "HUANG"
+        },
+        {
+          "word": "4A",
+          "guess": "ELBA"
+        },
+        {
+          "word": "5D",
+          "guess": "FINAN"
+        },
+        {
+          "word": "6A",
+          "guess": "EGAN"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "PORTER"
+        },
+        {
+          "word": "2D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "3A",
+          "guess": "HARJO"
+        },
+        {
+          "word": "3D",
+          "guess": "HUANG"
+        },
+        {
+          "word": "4A",
+          "guess": "ELBA"
+        },
+        {
+          "word": "5D",
+          "guess": "HAWKE"
+        },
+        {
+          "word": "6A",
+          "guess": "EGAN"
+        },
+        {
+          "word": "7A",
+          "guess": "SHEARING"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

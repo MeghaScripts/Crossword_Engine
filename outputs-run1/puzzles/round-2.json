@@ -1,0 +1,236 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-23",
+  "grid": [
+    "#########",
+    "#EGGERS##",
+    "H#####E##",
+    "A#OSWALD#",
+    "R##O##I#J",
+    "KERR##G#O",
+    "I##A####N",
+    "N##T####E",
+    "##HARLESS"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "EGGERS",
+      "clue": "What is the surname of the director who created the folk-horror film Werwulf?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Werwulf review \u2013 Robert Eggers\u2019 muddy, bloody folk-horror rampages through medieval England",
+        "url": "https://www.theguardian.com/film/2026/dec/23/werwulf-movie-review-robert-eggers-aaron-taylor-johnson-lily-rose-depp-willem-dafoe",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "SELIG",
+      "clue": "What is the surname of the interim baseball commissioner whose admiration for Pete Rozelle grew?",
+      "topic": "sports",
+      "source": {
+        "title": "Baseball wants to be the NFL. It should be careful what it wishes for | Howard Bryant",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/mlb-lockout-salary-cap-baseball-owners-nfl-labor",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "HARKIN",
+      "clue": "What is the surname of the former US senator of Iowa who leads the US Health and Education Trust?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Top UAE official offloads 49% stake in Trump family\u2019s World Liberty Financial",
+        "url": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "OSWALD",
+      "clue": "What is the surname of the passenger who was left stranded on a jet bridge due to a staff error?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Adam told Jetstar days in advance that he was travelling with a mobility scooter. A staff error left him stranded on a jet bridge",
+        "url": "https://www.theguardian.com/business/2026/dec/24/jetstar-passenger-mobility-scooter-travelling-with-disabilities-australia",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "SORATA",
+      "clue": "What is the name of the Bolivian municipality where dozens of miners were trapped by flash floods?",
+      "topic": "other",
+      "source": {
+        "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Ni\u00f1o bites",
+        "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "JONES",
+      "clue": "What is the surname of the green peer who formed half of the highest average attendance record in the Lords?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "More than 80 peers attended fewer than 10% of Lords sittings this year and eight none at all",
+        "url": "https://www.theguardian.com/politics/2026/dec/23/house-of-lords-peers-sittings-attendance-burnham-elected-senate",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "KERR",
+      "clue": "What is the surname of the striker who made a shock return to re-sign for Chelsea?",
+      "topic": "sports",
+      "source": {
+        "title": "Chelsea decide the best option to replace Sam Kerr \u2026 is to sign Sam Kerr",
+        "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "HARLESS",
+      "clue": "What is the surname of Justin Timberlake's mother, who spoke about the daycare allegations?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Justin Timberlake reflects further on alleged abuse as a toddler: \u2018I was having destructive thoughts\u2019",
+        "url": "https://www.theguardian.com/music/2026/dec/23/justin-timberlake-reflects-further-on-alleged-abuse-as-a-toddler-i-was-having-destructive-thoughts",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "EGGERS"
+        },
+        {
+          "word": "2D",
+          "guess": "SELIG"
+        },
+        {
+          "word": "3D",
+          "guess": "GRASSL"
+        },
+        {
+          "word": "4A",
+          "guess": "ADAMSL"
+        },
+        {
+          "word": "5D",
+          "guess": "ORUROA"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "EGGERS"
+        },
+        {
+          "word": "2D",
+          "guess": "SELIG"
+        },
+        {
+          "word": "3D",
+          "guess": "HARKIN"
+        },
+        {
+          "word": "4A",
+          "guess": "ADAM"
+        },
+        {
+          "word": "5D",
+          "guess": "EMPTY"
+        },
+        {
+          "word": "6D",
+          "guess": "EMPTY"
+        },
+        {
+          "word": "7A",
+          "guess": "KERR"
+        },
+        {
+          "word": "8A",
+          "guess": "HARLESS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "EGGERS"
+        },
+        {
+          "word": "3D",
+          "guess": "HARKIN"
+        },
+        {
+          "word": "4A",
+          "guess": "OSWALD"
+        },
+        {
+          "word": "7A",
+          "guess": "KERR"
+        },
+        {
+          "word": "6D",
+          "guess": "JONES"
+        },
+        {
+          "word": "2D",
+          "guess": "SELIG"
+        },
+        {
+          "word": "5D",
+          "guess": "SORATA"
+        },
+        {
+          "word": "8A",
+          "guess": "HARLESS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

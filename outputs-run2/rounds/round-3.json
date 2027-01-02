@@ -1,0 +1,501 @@
+{
+  "round": 3,
+  "news_date": "2026-12-24",
+  "models": {
+    "CREATOR_MODEL": "gemini:gemini-3.5-flash-lite,gemini:gemini-3.1-flash-lite",
+    "PLAYER_MODEL": "gemini:gemini-3.1-flash-lite",
+    "REFLECTION_MODEL": "gemini:gemini-3.5-flash-lite,gemini:gemini-3.1-flash-lite"
+  },
+  "puzzles_per_round": 2,
+  "puzzle_scores": [
+    {
+      "solved": {
+        "sports_fan": 8,
+        "entertainment_fan": 8,
+        "current_affairs_fan": 8
+      },
+      "mean_deviation": 2.5,
+      "worst_deviation": 2.5,
+      "in_target": 0,
+      "loss": 3.75
+    },
+    {
+      "solved": {
+        "sports_fan": 7,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 7
+      },
+      "mean_deviation": 1.167,
+      "worst_deviation": 1.5,
+      "in_target": 1,
+      "loss": 1.917
+    }
+  ],
+  "articles": 39,
+  "batches": 6,
+  "valid_candidates": 60,
+  "rejected": [
+    {
+      "answer": "Tribe",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Doumb\u00e9",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Jardros",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Tomasson",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Hart",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Altria",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Sorata",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Matchworks",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Sultan",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Siam",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Lagos",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Nile",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Vatican",
+      "reason": "evidence not found in article"
+    },
+    {
+      "answer": "Cairo",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Paris",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Milan",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Tokyo",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Oslo",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Toulon",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Madrid",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Sydney",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Perth",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Darwin",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Delhi",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Kochi",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Agra",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Patna",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Surat",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Kyoto",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Osaka",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Seoul",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Hanoi",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Manila",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Taipei",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Dhaka",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Accra",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Dakar",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Tunis",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Rabat",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Boots",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Jelly",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Clubs",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Match",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "ROME",
+      "reason": "reviewer: The evidence states that Macron petitioned to *keep the show in France* rather than in Rome ('Emily in Paris in Rome doesn\u2019t make sense'), which directly contradicts the clue stating he petitioned Rome."
+    },
+    {
+      "answer": "Tribe",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Leeds",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Forests",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Shelter",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Matchworks",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Bolivia",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Jarrold",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "doumb\u00e9",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "mamma",
+      "reason": "evidence not found in article"
+    },
+    {
+      "answer": "clach",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "m\u00e9sz\u00e1ros",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "t\u00f4",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "matchworks",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "tara",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "carmelo",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "edward",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "shawn",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Doumb\u00e9",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "Paul",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Mitchell",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "M\u00e9sz\u00e1ros",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "Paris",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Collins",
+      "reason": "evidence not found in article"
+    },
+    {
+      "answer": "Matchworks",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "POLAND",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "SORATA",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "CHELSEA",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "TCHAIKOVSKY",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "DUBAI",
+      "reason": "reviewer: The evidence mentions the fight happened in Dubai, but does not mention the Coca-Cola Arena."
+    }
+  ],
+  "strategy_fit": -1.75,
+  "creator_models": [
+    "gemini:gemini-3.5-flash-lite"
+  ],
+  "answers": [
+    "SHARD",
+    "SORATA",
+    "AKIN",
+    "HALES",
+    "KHAN",
+    "ROME",
+    "JARROLDS",
+    "TRIBE",
+    "TICE",
+    "HALES",
+    "PARIS",
+    "SUHANA",
+    "SHELTER",
+    "SORATA",
+    "REDDY",
+    "TRIBE"
+  ],
+  "solved": {
+    "sports_fan": 7.5,
+    "entertainment_fan": 6.5,
+    "current_affairs_fan": 7.5
+  },
+  "score": {
+    "solved": {
+      "sports_fan": 7.5,
+      "entertainment_fan": 6.5,
+      "current_affairs_fan": 7.5
+    },
+    "mean_deviation": 1.833,
+    "worst_deviation": 2.0,
+    "in_target": 0,
+    "loss": 2.833
+  },
+  "strategy_before": {
+    "topic_mix": {
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 3,
+      "other": 1
+    },
+    "difficulty": {
+      "easy": 3,
+      "medium": 4,
+      "hard": 1
+    },
+    "headline_words": 3,
+    "target_length": 5,
+    "clue_rules": [
+      "Write one clear sentence of at most 15 words.",
+      "Include a concrete detail from the article.",
+      "Avoid puns that hide what is being asked."
+    ]
+  },
+  "analysis": {
+    "sports_fan": {
+      "other": "1/2",
+      "body": "9/10",
+      "easy": "5/5",
+      "current_affairs": "6/6",
+      "medium": "9/9",
+      "hard": "1/2",
+      "sports": "4/4",
+      "headline": "6/6",
+      "entertainment": "4/4"
+    },
+    "entertainment_fan": {
+      "other": "1/2",
+      "body": "7/10",
+      "easy": "5/5",
+      "current_affairs": "5/6",
+      "medium": "7/9",
+      "hard": "1/2",
+      "sports": "3/4",
+      "headline": "6/6",
+      "entertainment": "4/4"
+    },
+    "current_affairs_fan": {
+      "other": "1/2",
+      "body": "9/10",
+      "easy": "5/5",
+      "current_affairs": "6/6",
+      "medium": "9/9",
+      "hard": "1/2",
+      "sports": "4/4",
+      "headline": "6/6",
+      "entertainment": "4/4"
+    }
+  },
+  "observations": [
+    "All personas struggled with the hard clue about the medical student: 'Medical student at Weill Cornell who highlighted how AI chatbots back down when pushed.'",
+    "The current strategy has 3 headline words, which resulted in a higher loss compared to 4 headline words previously tried in best_so_far."
+  ],
+  "weaknesses": [
+    "Hard clues that require body-text knowledge on niche topics ('other') cause failures across all personas.",
+    "Headline word count of 3 underperformed compared to 4."
+  ],
+  "expected_outcome": "Decreasing hard difficulty to medium and increasing headline words back to 4 will improve overall solver rates and reduce the loss score.",
+  "changes": [
+    {
+      "param": "headline_words",
+      "delta": 1
+    },
+    {
+      "param": "difficulty",
+      "from": "hard",
+      "to": "medium"
+    }
+  ],
+  "change_source": "model",
+  "strategy_after": {
+    "topic_mix": {
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 3,
+      "other": 1
+    },
+    "difficulty": {
+      "easy": 3,
+      "medium": 5,
+      "hard": 0
+    },
+    "headline_words": 5,
+    "target_length": 5,
+    "clue_rules": [
+      "Write one clear sentence of at most 15 words.",
+      "Include a concrete detail from the article.",
+      "Avoid puns that hide what is being asked."
+    ]
+  },
+  "strategy_verdict": "rolled back",
+  "next_strategy_tested": true,
+  "best_so_far": {
+    "round": 1,
+    "strategy": {
+      "topic_mix": {
+        "sports": 2,
+        "entertainment": 2,
+        "current_affairs": 3,
+        "other": 1
+      },
+      "difficulty": {
+        "easy": 3,
+        "medium": 4,
+        "hard": 1
+      },
+      "headline_words": 4,
+      "target_length": 5,
+      "clue_rules": [
+        "Write one clear sentence of at most 15 words.",
+        "Include a concrete detail from the article.",
+        "Avoid puns that hide what is being asked."
+      ]
+    },
+    "score": {
+      "solved": {
+        "sports_fan": 5.5,
+        "entertainment_fan": 5.5,
+        "current_affairs_fan": 7.0
+      },
+      "mean_deviation": 0.833,
+      "worst_deviation": 1.5,
+      "in_target": 2,
+      "loss": 1.583
+    }
+  }
+}

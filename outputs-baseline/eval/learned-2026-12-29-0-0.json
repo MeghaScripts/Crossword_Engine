@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-learned-2026-12-29-0",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#########",
+    "###BURKE#",
+    "B####U###",
+    "U##WALTZ#",
+    "R####L##P",
+    "N#DAVIS#R",
+    "H###O###I",
+    "A###L###C",
+    "MACKENZIE"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "BURKE",
+      "clue": "Whose surname is that of the philosopher whose independent judgment was demanded for MPs?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MPs need a proper job description | Letters",
+        "url": "https://www.theguardian.com/politics/2026/dec/29/mps-need-a-proper-job-description",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "RULLI",
+      "clue": "Which goalkeeper made a decisive contribution for Everton against Manchester City?",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester City drop Donnarumma then two points at improved Everton",
+        "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "BURNHAM",
+      "clue": "Which UK prime minister stated that the UK cannot support Donald Trump's military strikes on Cuba?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham says UK \u2018can\u2019t support\u2019 Trump\u2019s strikes on Cuba as ministers urge de-escalation",
+        "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "WALTZ",
+      "clue": "Whose surname is that of the US ambassador to the UN who held up a poster showing the distance to Cuba?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "\u2018Very basic and pretty old\u2019: images of alleged Cuban drones leave experts sceptical over threat to US ",
+        "url": "https://www.theguardian.com/world/2026/dec/29/images-alleged-cuban-drones-experts-sceptical-threat-us",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "PRICE",
+      "clue": "Whose surname is that of the spellbinding soprano who performs in Tosca on US television in 1955?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+        "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "DAVIS",
+      "clue": "Which former Wizard did Golden State acquire in a 2026 trade?",
+      "topic": "sports",
+      "source": {
+        "title": "Can Anthony Davis give Steph Curry and the Warriors one last shot at an NBA title?",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "answer": "VOLE",
+      "clue": "Which semi-aquatic rodent has been reintroduced to the waters of the River Wey in Hampshire?",
+      "topic": "other",
+      "source": {
+        "title": "A \u2018plop\u2019 and tiny footprints: water vole scheme brings Ratty back to the Wey ",
+        "url": "https://www.theguardian.com/environment/2026/dec/29/water-vole-scheme-brings-ratty-back-river-wey",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "MACKENZIE",
+      "clue": "Whose surname is that of the orthopaedic surgeon who became the first director of the National Museum of Australian Zoology?",
+      "topic": "entertainment",
+      "source": {
+        "title": "A book bound in human skin and a dog that convicted a killer: tell us about Australia\u2019s strangest museum exhibits",
+        "url": "https://www.theguardian.com/culture/2026/dec/30/a-book-bound-in-human-skin-and-a-dog-that-convicted-a-killer-tell-us-about-australias-strangest-museum-exhibits",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BURKE"
+        },
+        {
+          "word": "2D",
+          "guess": "RULLI"
+        },
+        {
+          "word": "3D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "4A",
+          "guess": "LINDA"
+        },
+        {
+          "word": "5D",
+          "guess": "PRICE"
+        },
+        {
+          "word": "6A",
+          "guess": "DAVIS"
+        },
+        {
+          "word": "7D",
+          "guess": "VOLE"
+        },
+        {
+          "word": "8A",
+          "guess": "MCINERNEY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BURNS"
+        },
+        {
+          "word": "2D",
+          "guess": "DONNA"
+        },
+        {
+          "word": "3D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "4A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "5D",
+          "guess": "PRICE"
+        },
+        {
+          "word": "6A",
+          "guess": "DAVIS"
+        },
+        {
+          "word": "7D",
+          "guess": "VOLE"
+        },
+        {
+          "word": "8A",
+          "guess": "MACKENZIE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "4A",
+          "guess": "WALTZ"
+        },
+        {
+          "word": "1A",
+          "guess": "BURKE"
+        },
+        {
+          "word": "2D",
+          "guess": "ROBIN"
+        },
+        {
+          "word": "5D",
+          "guess": "PRICE"
+        },
+        {
+          "word": "6A",
+          "guess": "DAVIS"
+        },
+        {
+          "word": "7D",
+          "guess": "VOLE"
+        },
+        {
+          "word": "8A",
+          "guess": "MCKENZIE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

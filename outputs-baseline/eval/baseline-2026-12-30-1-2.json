@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-baseline-2026-12-30-1",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#C######B",
+    "#U#CHIESA",
+    "#B##A###D",
+    "#AMORIM#E",
+    "####R###N",
+    "W#EFIRA#O",
+    "A###S###C",
+    "N###O###H",
+    "GOVIND###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "CUBA",
+      "clue": "Which Caribbean nation was the target of Christmas military strikes ordered by Donald Trump?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
+        "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "BADENOCH",
+      "clue": "What is the surname of the Conservative party leader criticised for her silence on a US attack?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
+        "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "CHIESA",
+      "clue": "Which player scored with his first touch to cap Liverpool's comeback against Aston Villa?",
+      "topic": "sports",
+      "source": {
+        "title": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
+        "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "HARRISON",
+      "clue": "What is the surname of the writer who penned the television review for The Traitors?",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Hannah Fry reveals the knotty science behind The Traitors",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/tv-tonight-hannah-fry-reveals-the-knotty-science-behind-the-traitors",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "AMORIM",
+      "clue": "What is the surname of the manager under whom Rashford lost his place at Manchester United in December 2024?",
+      "topic": "sports",
+      "source": {
+        "title": "Rashford \u2018always plays with joy\u2019, Fernandes says after vital win for Manchester United",
+        "url": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 1,
+      "answer": "WANG",
+      "clue": "What is the surname of Meta's chief AI officer who apologized for offensive remarks?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Meta AI chief apologizes for saying AI is superior to \u2018stupid\u2019 humans, using slur",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "EFIRA",
+      "clue": "What is the surname of the actor compared to Cameron Diaz who felt insecure about her acting?",
+      "topic": "entertainment",
+      "source": {
+        "title": "\u2018I like taking risks. I\u2019m not scared at all\u2019: Virginie Efira on sex scenes, insecurity and learning Japanese",
+        "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "GOVIND",
+      "clue": "What is the surname of the community pharmacist and former chair warning against unregulated weight-loss drugs?",
+      "topic": "other",
+      "source": {
+        "title": "\u2018You\u2019re risking your life\u2019: experts warn against buying weight-loss drugs from unregulated sellers",
+        "url": "https://www.theguardian.com/science/2026/dec/30/experts-warning-weight-loss-drugs-unregulated-online-sellers",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CUBA"
+        },
+        {
+          "word": "2D",
+          "guess": "BADENOCH"
+        },
+        {
+          "word": "3A",
+          "guess": "CHIESA"
+        },
+        {
+          "word": "4D",
+          "guess": "FRY"
+        },
+        {
+          "word": "5A",
+          "guess": "AMORIM"
+        },
+        {
+          "word": "6D",
+          "guess": "LECU"
+        },
+        {
+          "word": "7A",
+          "guess": "EFIRA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CUBA"
+        },
+        {
+          "word": "2D",
+          "guess": "BADENOCH"
+        },
+        {
+          "word": "3A",
+          "guess": "GAKPO"
+        },
+        {
+          "word": "4D",
+          "guess": "HARRISON"
+        },
+        {
+          "word": "5A",
+          "guess": "AMORIM"
+        },
+        {
+          "word": "6D",
+          "guess": "LECU"
+        },
+        {
+          "word": "7A",
+          "guess": "EFIRA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CUBA"
+        },
+        {
+          "word": "2D",
+          "guess": "BADENOCH"
+        },
+        {
+          "word": "3A",
+          "guess": "SALAH"
+        },
+        {
+          "word": "4D",
+          "guess": "FRY"
+        },
+        {
+          "word": "5A",
+          "guess": "AMORIM"
+        },
+        {
+          "word": "6D",
+          "guess": "WANG"
+        },
+        {
+          "word": "7A",
+          "guess": "EFIRA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

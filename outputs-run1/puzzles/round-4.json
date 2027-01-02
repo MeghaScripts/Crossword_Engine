@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-25",
+  "grid": [
+    "C###HULL#",
+    "U######A#",
+    "R######U#",
+    "TRIBE##S#",
+    "I####WHAM",
+    "STUBB##N#",
+    "###Y###N#",
+    "###RAMSEY",
+    "###D#####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "CURTIS",
+      "clue": "What is the surname of the man who co-wrote and executive produced Love Naturally?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Love Naturally review \u2013 Richard Curtis\u2019s animal documentary is tawdry and irritating",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/love-naturally-review-richard-curtis-bill-nighy-animal-documentary-bbc",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "HULL",
+      "clue": "Which Yorkshire city is hosting Liverpool on Boxing Day?",
+      "topic": "sports",
+      "source": {
+        "title": "\u2018No doubt\u2019: Iraola insists Szoboszlai still has a place in Liverpool\u2019s midfield",
+        "url": "https://www.theguardian.com/football/2026/dec/25/dominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "LAUSANNE",
+      "clue": "Which Swiss football club wears blue and white at the Stade de la Tuili\u00e8re?",
+      "topic": "sports",
+      "source": {
+        "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+        "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "TRIBE",
+      "clue": "What is the surname of the England cricketer whose condition required surgery on Christmas Eve?",
+      "topic": "sports",
+      "source": {
+        "title": "Joe Root asks for England to be \u2018fluid\u2019 as South Africa eye Centurion fightback",
+        "url": "https://www.theguardian.com/sport/2026/dec/25/joe-root-asks-for-england-to-be-fluid-as-south-africa-eye-centurion-fightback",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "WHAM",
+      "clue": "Which pop duo secured this year\u2019s UK Christmas No 1 with Last Christmas?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Wham!\u2019s Last Christmas becomes UK Christmas No 1 for third time",
+        "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "STUBB",
+      "clue": "What is the surname of Finland's president who commented on the downed cruise missile?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+        "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 4,
+      "answer": "BYRD",
+      "clue": "What is the surname of the researcher working at startup Caddis Technologies on floating drones?",
+      "topic": "other",
+      "source": {
+        "title": "Floating drones use UV light to clear US lakes of dangerous algae",
+        "url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "RAMSEY",
+      "clue": "What is the surname of the Oxford United manager targeted by Bristol City?",
+      "topic": "sports",
+      "source": {
+        "title": "Aaron Ramsey is Bristol City\u2019s top target after impressive start to managerial career",
+        "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CURTIS"
+        },
+        {
+          "word": "2A",
+          "guess": "HULL"
+        },
+        {
+          "word": "3D",
+          "guess": "LAUSANNE"
+        },
+        {
+          "word": "4A",
+          "guess": "TRIBE"
+        },
+        {
+          "word": "5A",
+          "guess": "WHAM"
+        },
+        {
+          "word": "6A",
+          "guess": "STUBB"
+        },
+        {
+          "word": "7D",
+          "guess": "BASS"
+        },
+        {
+          "word": "8A",
+          "guess": "RAMSEY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CURTIS"
+        },
+        {
+          "word": "2A",
+          "guess": "LEEDS"
+        },
+        {
+          "word": "3D",
+          "guess": "LAUSANNE"
+        },
+        {
+          "word": "4A",
+          "guess": "ROOTS"
+        },
+        {
+          "word": "5A",
+          "guess": "WHAM"
+        },
+        {
+          "word": "6A",
+          "guess": "STUBB"
+        },
+        {
+          "word": "7D",
+          "guess": "BART"
+        },
+        {
+          "word": "8A",
+          "guess": "RAMSEY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CURTIS"
+        },
+        {
+          "word": "2A",
+          "guess": "YORK"
+        },
+        {
+          "word": "3D",
+          "guess": "LAUSANNE"
+        },
+        {
+          "word": "4A",
+          "guess": "ROOTS"
+        },
+        {
+          "word": "5A",
+          "guess": "WHAM"
+        },
+        {
+          "word": "6A",
+          "guess": "STUBB"
+        },
+        {
+          "word": "7D",
+          "guess": "BART"
+        },
+        {
+          "word": "8A",
+          "guess": "RAMSEY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

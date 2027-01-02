@@ -1,0 +1,442 @@
+{
+  "round": 5,
+  "news_date": "2026-12-26",
+  "models": {
+    "CREATOR_MODEL": "gemini:gemini-3.5-flash-lite,gemini:gemini-3.1-flash-lite",
+    "PLAYER_MODEL": "gemini:gemini-3.1-flash-lite",
+    "REFLECTION_MODEL": "gemini:gemini-3.5-flash-lite,gemini:gemini-3.1-flash-lite"
+  },
+  "puzzles_per_round": 2,
+  "puzzle_scores": [
+    {
+      "solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 6
+      },
+      "mean_deviation": 0.5,
+      "worst_deviation": 0.5,
+      "in_target": 3,
+      "loss": 0.75
+    },
+    {
+      "solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 8,
+        "current_affairs_fan": 7
+      },
+      "mean_deviation": 1.5,
+      "worst_deviation": 2.5,
+      "in_target": 1,
+      "loss": 2.75
+    }
+  ],
+  "articles": 39,
+  "batches": 5,
+  "valid_candidates": 38,
+  "rejected": [
+    {
+      "answer": "Gloucester",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "Donnarumma",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "Guardiola",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Pochettino",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "Arirang",
+      "reason": "clue gives the other part of the name"
+    },
+    {
+      "answer": "Guadagnino",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "Hurstville",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "Lulamba",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Brighton",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Taiz",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Elvis",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Arsenal",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Ludwig",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Ford",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Pakistan",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Gloucester",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Root",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Moyes",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Pickle",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Elba",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Oates",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Hinshelwood",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Bavuma",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Odudu",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Pochettino",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Maddison",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Zelenskyy",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Donnarumma",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Egan",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Sadiki",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Sybiha",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Haywood",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Luque",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Burmester",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Carleton",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Simons",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Henderson",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Arbeloa",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Skivington",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Taylor",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Huang",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Shearing",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Suchet",
+      "reason": "missing or malformed field"
+    },
+    {
+      "answer": "Pakistan",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Taylor",
+      "reason": "clue gives the other part of the name"
+    },
+    {
+      "answer": "Gloucester",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "Hurstville",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "TSHIUNZA",
+      "reason": "reviewer: Christ Tshiunza plays for Exeter, not Sale, according to the evidence which states Sale wrecked their own hopes with red cards for Tshiunza and O'Flaherty (who both play for Exeter Chiefs against Sale)."
+    },
+    {
+      "answer": "GARCIA",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "BASS",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "ROGER",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "ROWE",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "LULAMBA",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "HINSHELWOOD",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "DAVIS",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "PICKLE",
+      "reason": "answer is not a whole word in the evidence"
+    }
+  ],
+  "strategy_fit": -3.812,
+  "creator_models": [
+    "gemini:gemini-3.5-flash-lite"
+  ],
+  "answers": [
+    "CARLETON",
+    "PICKLE",
+    "SHEARING",
+    "HARJO",
+    "HUANG",
+    "ROOT",
+    "ELBA",
+    "EGAN",
+    "BIRD",
+    "BRISTOL",
+    "ETHAN",
+    "TAIZ",
+    "COLOGNE",
+    "ROOT",
+    "LUDWIG",
+    "LAKE"
+  ],
+  "solved": {
+    "sports_fan": 6.0,
+    "entertainment_fan": 7.0,
+    "current_affairs_fan": 6.5
+  },
+  "strategy_before": {
+    "topic_mix": {
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 3,
+      "other": 1
+    },
+    "difficulty": {
+      "easy": 3,
+      "medium": 4,
+      "hard": 1
+    },
+    "headline_words": 5,
+    "target_length": 5,
+    "clue_rules": [
+      "Write one clear sentence of at most 15 words.",
+      "Include a concrete detail from the article.",
+      "Avoid puns that hide what is being asked."
+    ]
+  },
+  "score": {
+    "solved": {
+      "sports_fan": 6.0,
+      "entertainment_fan": 7.0,
+      "current_affairs_fan": 6.5
+    },
+    "mean_deviation": 1.0,
+    "worst_deviation": 1.5,
+    "in_target": 1,
+    "loss": 1.75
+  },
+  "champion_score": {
+    "solved": {
+      "sports_fan": 6.0,
+      "entertainment_fan": 7.0,
+      "current_affairs_fan": 6.5
+    },
+    "mean_deviation": 1.0,
+    "worst_deviation": 1.5,
+    "in_target": 1,
+    "loss": 1.75
+  },
+  "strategy_verdict": "kept",
+  "analysis": {
+    "sports_fan": {
+      "other": "1/2",
+      "body": "3/7",
+      "hard": "0/2",
+      "current_affairs": "4/6",
+      "headline": "9/9",
+      "easy": "7/9",
+      "entertainment": "4/5",
+      "medium": "5/5",
+      "sports": "3/3"
+    },
+    "entertainment_fan": {
+      "other": "1/2",
+      "body": "5/7",
+      "hard": "0/2",
+      "current_affairs": "5/6",
+      "headline": "9/9",
+      "easy": "9/9",
+      "entertainment": "5/5",
+      "medium": "5/5",
+      "sports": "3/3"
+    },
+    "current_affairs_fan": {
+      "other": "1/2",
+      "body": "4/7",
+      "hard": "1/2",
+      "current_affairs": "6/6",
+      "headline": "9/9",
+      "easy": "8/9",
+      "entertainment": "3/5",
+      "medium": "4/5",
+      "sports": "3/3"
+    }
+  },
+  "observations": [
+    "Headline visibility words are performing extremely well with all players getting 9/9 correct across both puzzles.",
+    "Hard difficulty questions remain a major stumbling block, with zero players getting puzzle 1's economic expert right (PORTER) and only current_affairs_fan getting puzzle 1's other economic expert (SHEPPARD).",
+    "The entertainment fan struggled with puzzle 2's body-visibility question about Christian in The Trust wanting to be an animal ('WOLF'), whereas current_affairs_fan guessed 'LION'."
+  ],
+  "weaknesses": [
+    "Hard difficulty body-text clues are failing across multiple personas due to obscure proper nouns found only in the body text.",
+    "Body visibility overall yields significantly lower success rates compared to headline visibility."
+  ],
+  "expected_outcome": "Reducing the frequency of hard clues will improve solver success on body-text questions, and slightly increasing headline words will continue to leverage the strong performance on headline-sourced clues.",
+  "changes": [
+    {
+      "param": "headline_words",
+      "delta": -1,
+      "reason": "most personas found it too easy",
+      "evidence": "['entertainment_fan', 'current_affairs_fan']"
+    }
+  ],
+  "change_source": "rules",
+  "strategy_after": {
+    "topic_mix": {
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 3,
+      "other": 1
+    },
+    "difficulty": {
+      "easy": 3,
+      "medium": 4,
+      "hard": 1
+    },
+    "headline_words": 4,
+    "target_length": 5,
+    "clue_rules": [
+      "Write one clear sentence of at most 15 words.",
+      "Include a concrete detail from the article.",
+      "Avoid puns that hide what is being asked."
+    ]
+  },
+  "next_strategy_tested": false,
+  "best_so_far": {
+    "round": 2,
+    "strategy": {
+      "topic_mix": {
+        "sports": 2,
+        "entertainment": 2,
+        "current_affairs": 3,
+        "other": 1
+      },
+      "difficulty": {
+        "easy": 3,
+        "medium": 4,
+        "hard": 1
+      },
+      "headline_words": 5,
+      "target_length": 5,
+      "clue_rules": [
+        "Write one clear sentence of at most 15 words.",
+        "Include a concrete detail from the article.",
+        "Avoid puns that hide what is being asked."
+      ]
+    },
+    "score": {
+      "solved": {
+        "sports_fan": 6.0,
+        "entertainment_fan": 7.0,
+        "current_affairs_fan": 6.5
+      },
+      "mean_deviation": 1.0,
+      "worst_deviation": 1.5,
+      "in_target": 1,
+      "loss": 1.75
+    }
+  }
+}

@@ -1,0 +1,1831 @@
+[
+  {
+    "round": 1,
+    "news_date": "2026-12-22",
+    "models": {
+      "CREATOR_MODEL": "gemini:gemini-3.5-flash-lite,gemini:gemini-3.1-flash-lite",
+      "PLAYER_MODEL": "gemini:gemini-3.1-flash-lite",
+      "REFLECTION_MODEL": "gemini:gemini-3.5-flash-lite,gemini:gemini-3.1-flash-lite"
+    },
+    "puzzles_per_round": 2,
+    "puzzle_scores": [
+      {
+        "solved": {
+          "sports_fan": 4,
+          "entertainment_fan": 3,
+          "current_affairs_fan": 6
+        },
+        "mean_deviation": 1.5,
+        "worst_deviation": 2.5,
+        "in_target": 1,
+        "loss": 2.75
+      },
+      {
+        "solved": {
+          "sports_fan": 5,
+          "entertainment_fan": 4,
+          "current_affairs_fan": 6
+        },
+        "mean_deviation": 0.833,
+        "worst_deviation": 1.5,
+        "in_target": 2,
+        "loss": 1.583
+      }
+    ],
+    "articles": 40,
+    "batches": 6,
+    "valid_candidates": 54,
+    "rejected": [
+      {
+        "answer": "Strikers",
+        "reason": "clue gives the other part of the name"
+      },
+      {
+        "answer": "Wembanyama",
+        "reason": "answer must be 3-9 letters A-Z"
+      },
+      {
+        "answer": "Carr\u00e9",
+        "reason": "answer must be 3-9 letters A-Z"
+      },
+      {
+        "answer": "Gotham",
+        "reason": "clue does not say which part of the name"
+      },
+      {
+        "answer": "Maradona",
+        "reason": "clue is about a death"
+      },
+      {
+        "answer": "Holland",
+        "reason": "clue gives the other part of the name"
+      },
+      {
+        "answer": "Capra",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "Minogue",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "Jumanji",
+        "reason": "clue is too vague"
+      },
+      {
+        "answer": "Ahmed",
+        "reason": "evidence not found in article"
+      },
+      {
+        "answer": "Villeneuve",
+        "reason": "answer must be 3-9 letters A-Z"
+      },
+      {
+        "answer": "Wessex",
+        "reason": "clue gives the other part of the name"
+      },
+      {
+        "answer": "Hartlepool",
+        "reason": "answer must be 3-9 letters A-Z"
+      },
+      {
+        "answer": "Greens",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "Parramatta",
+        "reason": "answer must be 3-9 letters A-Z"
+      },
+      {
+        "answer": "Habib",
+        "reason": "clue is about a death"
+      },
+      {
+        "answer": "Musk",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "BARRY",
+        "reason": "clue does not say which part of the name"
+      },
+      {
+        "answer": "KERR",
+        "reason": "clue does not say which part of the name"
+      },
+      {
+        "answer": "EWA",
+        "reason": "evidence not found in article"
+      },
+      {
+        "answer": "WOOD",
+        "reason": "clue does not say which part of the name"
+      },
+      {
+        "answer": "BYRNE",
+        "reason": "duplicate answer"
+      },
+      {
+        "answer": "HUOT",
+        "reason": "clue does not say which part of the name"
+      },
+      {
+        "answer": "JANSEN",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "AHMED",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "MATHIAS",
+        "reason": "clue is about a death"
+      },
+      {
+        "answer": "Strikers",
+        "reason": "clue gives the other part of the name"
+      },
+      {
+        "answer": "Wemanyama",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "Dublin",
+        "reason": "clue gives the other part of the name"
+      },
+      {
+        "answer": "Gotham",
+        "reason": "clue does not say which part of the name"
+      },
+      {
+        "answer": "Maradona",
+        "reason": "clue is about a death"
+      },
+      {
+        "answer": "Holland",
+        "reason": "clue gives the other part of the name"
+      },
+      {
+        "answer": "Henriksen",
+        "reason": "clue is about a death"
+      },
+      {
+        "answer": "Minogue",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "Latif",
+        "reason": "clue is too vague"
+      },
+      {
+        "answer": "Villeneuve",
+        "reason": "answer must be 3-9 letters A-Z"
+      },
+      {
+        "answer": "Deanshanger",
+        "reason": "answer must be 3-9 letters A-Z"
+      },
+      {
+        "answer": "Wessex",
+        "reason": "clue gives the other part of the name"
+      },
+      {
+        "answer": "Hartlepool",
+        "reason": "answer must be 3-9 letters A-Z"
+      },
+      {
+        "answer": "Greens",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "Parramatta",
+        "reason": "answer must be 3-9 letters A-Z"
+      },
+      {
+        "answer": "Mathias",
+        "reason": "clue is about a death"
+      },
+      {
+        "answer": "Musk",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "BARRY",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "KERR",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "BELLINGHAM",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "MOLE",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "BAIT",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "BYRNE",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "MENDONI",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "STARSHIP",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "BARRY",
+        "reason": "clue does not say which part of the name"
+      },
+      {
+        "answer": "LAPID",
+        "reason": "duplicate answer"
+      },
+      {
+        "answer": "HARRIS",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "BYRNE",
+        "reason": "duplicate answer"
+      },
+      {
+        "answer": "AHMED",
+        "reason": "answer is not a whole word in the evidence"
+      }
+    ],
+    "strategy_fit": -4.375,
+    "creator_models": [
+      "gemini:gemini-3.5-flash-lite"
+    ],
+    "answers": [
+      "BYRNE",
+      "BARRY",
+      "MIEZA",
+      "FERRARI",
+      "HENRIKSEN",
+      "KERR",
+      "ROAN",
+      "KUWAIT",
+      "FURMAN",
+      "FOYLES",
+      "MEMPHIS",
+      "IPSWICH",
+      "LAPID",
+      "DUDLEY",
+      "NICHOLLS",
+      "SLYE"
+    ],
+    "solved": {
+      "sports_fan": 4.5,
+      "entertainment_fan": 3.5,
+      "current_affairs_fan": 6.0
+    },
+    "strategy_before": {
+      "topic_mix": {
+        "sports": 2,
+        "entertainment": 2,
+        "current_affairs": 3,
+        "other": 1
+      },
+      "difficulty": {
+        "easy": 3,
+        "medium": 4,
+        "hard": 1
+      },
+      "headline_words": 4,
+      "target_length": 5,
+      "clue_rules": [
+        "Write one clear sentence of at most 15 words.",
+        "Include a concrete detail from the article.",
+        "Avoid puns that hide what is being asked."
+      ]
+    },
+    "score": {
+      "solved": {
+        "sports_fan": 4.5,
+        "entertainment_fan": 3.5,
+        "current_affairs_fan": 6.0
+      },
+      "mean_deviation": 1.167,
+      "worst_deviation": 2.0,
+      "in_target": 1,
+      "loss": 2.167
+    },
+    "champion_score": {
+      "solved": {
+        "sports_fan": 4.5,
+        "entertainment_fan": 3.5,
+        "current_affairs_fan": 6.0
+      },
+      "mean_deviation": 1.167,
+      "worst_deviation": 2.0,
+      "in_target": 1,
+      "loss": 2.167
+    },
+    "strategy_verdict": "kept",
+    "analysis": {
+      "sports_fan": {
+        "current_affairs": "2/6",
+        "body": "3/10",
+        "medium": "3/7",
+        "sports": "5/5",
+        "headline": "6/6",
+        "easy": "6/6",
+        "hard": "0/3",
+        "entertainment": "2/3",
+        "other": "0/2"
+      },
+      "entertainment_fan": {
+        "current_affairs": "0/6",
+        "body": "2/10",
+        "medium": "2/7",
+        "sports": "4/5",
+        "headline": "5/6",
+        "easy": "5/6",
+        "hard": "0/3",
+        "entertainment": "3/3",
+        "other": "0/2"
+      },
+      "current_affairs_fan": {
+        "current_affairs": "5/6",
+        "body": "6/10",
+        "medium": "4/7",
+        "sports": "5/5",
+        "headline": "6/6",
+        "easy": "6/6",
+        "hard": "2/3",
+        "entertainment": "2/3",
+        "other": "0/2"
+      }
+    },
+    "observations": [
+      "Personas consistently struggle with body-only clues unless they read the full article for that topic.",
+      "Clues designated as 'easy' and sourced from headlines were solved by all personas, indicating they are too easy and predictable.",
+      "Current affairs and entertainment fans missed questions outside their topics when the clues relied purely on body text details."
+    ],
+    "weaknesses": [
+      "Too many easy headline clues leading to 100% solve rates for all personas.",
+      "Heavy reliance on body-only clues that penalize non-readers."
+    ],
+    "expected_outcome": "Reducing headline visibility will increase puzzle difficulty for non-specialized personas, leading to a better spread of scores and lowering the mean deviation.",
+    "changes": [
+      {
+        "param": "headline_words",
+        "delta": -1,
+        "reason": "Too many words are coming directly from headlines, making them trivial for all personas to solve.",
+        "evidence": "Clues like 'Which football club is Anthony Barry in talks to manage?' and 'Which surname belongs to the star striker who returned to Chelsea from Gotham FC?' were solved by 100% of personas due to headline visibility."
+      }
+    ],
+    "change_source": "model",
+    "strategy_after": {
+      "topic_mix": {
+        "sports": 2,
+        "entertainment": 2,
+        "current_affairs": 3,
+        "other": 1
+      },
+      "difficulty": {
+        "easy": 3,
+        "medium": 4,
+        "hard": 1
+      },
+      "headline_words": 3,
+      "target_length": 5,
+      "clue_rules": [
+        "Write one clear sentence of at most 15 words.",
+        "Include a concrete detail from the article.",
+        "Avoid puns that hide what is being asked."
+      ]
+    },
+    "next_strategy_tested": true,
+    "best_so_far": {
+      "round": 1,
+      "strategy": {
+        "topic_mix": {
+          "sports": 2,
+          "entertainment": 2,
+          "current_affairs": 3,
+          "other": 1
+        },
+        "difficulty": {
+          "easy": 3,
+          "medium": 4,
+          "hard": 1
+        },
+        "headline_words": 4,
+        "target_length": 5,
+        "clue_rules": [
+          "Write one clear sentence of at most 15 words.",
+          "Include a concrete detail from the article.",
+          "Avoid puns that hide what is being asked."
+        ]
+      },
+      "score": {
+        "solved": {
+          "sports_fan": 4.5,
+          "entertainment_fan": 3.5,
+          "current_affairs_fan": 6.0
+        },
+        "mean_deviation": 1.167,
+        "worst_deviation": 2.0,
+        "in_target": 1,
+        "loss": 2.167
+      }
+    }
+  },
+  {
+    "round": 2,
+    "news_date": "2026-12-23",
+    "models": {
+      "CREATOR_MODEL": "gemini:gemini-3.5-flash-lite,gemini:gemini-3.1-flash-lite",
+      "PLAYER_MODEL": "gemini:gemini-3.1-flash-lite",
+      "REFLECTION_MODEL": "gemini:gemini-3.5-flash-lite,gemini:gemini-3.1-flash-lite"
+    },
+    "puzzles_per_round": 2,
+    "puzzle_scores": [
+      {
+        "solved": {
+          "sports_fan": 2,
+          "entertainment_fan": 5,
+          "current_affairs_fan": 8
+        },
+        "mean_deviation": 2.167,
+        "worst_deviation": 3.5,
+        "in_target": 1,
+        "loss": 3.917
+      },
+      {
+        "solved": {
+          "sports_fan": 1,
+          "entertainment_fan": 5,
+          "current_affairs_fan": 7
+        },
+        "mean_deviation": 2.167,
+        "worst_deviation": 4.5,
+        "in_target": 1,
+        "loss": 4.417
+      }
+    ],
+    "articles": 40,
+    "batches": 2,
+    "valid_candidates": 48,
+    "rejected": [
+      {
+        "answer": "Hopper",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "Hoult",
+        "reason": "clue is about a death"
+      },
+      {
+        "answer": "Robinson",
+        "reason": "evidence not found in article"
+      },
+      {
+        "answer": "Banbridge",
+        "reason": "clue does not say which part of the name"
+      },
+      {
+        "answer": "Cosmos",
+        "reason": "clue gives the other part of the name"
+      },
+      {
+        "answer": "Trafford",
+        "reason": "clue does not say which part of the name"
+      },
+      {
+        "answer": "Gattuso",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "Warholm",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "Rogove",
+        "reason": "clue gives the other part of the name"
+      },
+      {
+        "answer": "Luafalealo",
+        "reason": "answer must be 3-9 letters A-Z"
+      },
+      {
+        "answer": "Fitchet",
+        "reason": "article is a reader's letter"
+      },
+      {
+        "answer": "Fidelity",
+        "reason": "clue does not say which part of the name"
+      },
+      {
+        "answer": "Hoops",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "Ngumoha",
+        "reason": "clue does not say which part of the name"
+      },
+      {
+        "answer": "Banbridge",
+        "reason": "clue does not say which part of the name"
+      },
+      {
+        "answer": "Cosmos",
+        "reason": "clue does not say which part of the name"
+      },
+      {
+        "answer": "Trafford",
+        "reason": "clue does not say which part of the name"
+      },
+      {
+        "answer": "Lazio",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "Rogove",
+        "reason": "clue gives the other part of the name"
+      },
+      {
+        "answer": "Ono",
+        "reason": "clue gives the other part of the name"
+      },
+      {
+        "answer": "Unforgiven",
+        "reason": "answer must be 3-9 letters A-Z"
+      },
+      {
+        "answer": "Monbiot",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "Toynbee",
+        "reason": "article is a reader's letter"
+      },
+      {
+        "answer": "Burnham",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "Fidelity",
+        "reason": "clue does not say which part of the name"
+      }
+    ],
+    "strategy_fit": -2.062,
+    "creator_models": [
+      "gemini:gemini-3.5-flash-lite"
+    ],
+    "answers": [
+      "EGGERS",
+      "SELIG",
+      "HARKIN",
+      "OSWALD",
+      "SORATA",
+      "JONES",
+      "KERR",
+      "HARLESS",
+      "SODA",
+      "TORBITT",
+      "TUMBLR",
+      "HARKIN",
+      "MASON",
+      "SELIG",
+      "RAHUL",
+      "EGGERS"
+    ],
+    "solved": {
+      "sports_fan": 1.5,
+      "entertainment_fan": 5.0,
+      "current_affairs_fan": 7.5
+    },
+    "strategy_before": {
+      "topic_mix": {
+        "sports": 2,
+        "entertainment": 2,
+        "current_affairs": 3,
+        "other": 1
+      },
+      "difficulty": {
+        "easy": 3,
+        "medium": 4,
+        "hard": 1
+      },
+      "headline_words": 3,
+      "target_length": 5,
+      "clue_rules": [
+        "Write one clear sentence of at most 15 words.",
+        "Include a concrete detail from the article.",
+        "Avoid puns that hide what is being asked."
+      ]
+    },
+    "score": {
+      "solved": {
+        "sports_fan": 1.5,
+        "entertainment_fan": 5.0,
+        "current_affairs_fan": 7.5
+      },
+      "mean_deviation": 2.167,
+      "worst_deviation": 4.0,
+      "in_target": 1,
+      "loss": 4.167
+    },
+    "champion_score": {
+      "solved": {
+        "sports_fan": 5.5,
+        "entertainment_fan": 5.0,
+        "current_affairs_fan": 8.0
+      },
+      "mean_deviation": 1.333,
+      "worst_deviation": 2.5,
+      "in_target": 1,
+      "loss": 2.583
+    },
+    "strategy_verdict": "rolled back",
+    "analysis": {
+      "sports_fan": {
+        "other": "2/2",
+        "headline": "7/7",
+        "easy": "6/7",
+        "entertainment": "4/4",
+        "medium": "5/9",
+        "current_affairs": "1/6",
+        "body": "4/9",
+        "sports": "4/4"
+      },
+      "entertainment_fan": {
+        "other": "2/2",
+        "headline": "7/7",
+        "easy": "6/7",
+        "entertainment": "4/4",
+        "medium": "4/9",
+        "current_affairs": "1/6",
+        "body": "3/9",
+        "sports": "3/4"
+      },
+      "current_affairs_fan": {
+        "other": "2/2",
+        "headline": "7/7",
+        "easy": "7/7",
+        "entertainment": "4/4",
+        "medium": "9/9",
+        "current_affairs": "6/6",
+        "body": "9/9",
+        "sports": "4/4"
+      }
+    },
+    "observations": [
+      "Current affairs fan solved all 8 words while sports and entertainment fans struggled with current affairs questions.",
+      "Clues requiring the body of the article were only solved by the current affairs fan when outside their topic domain."
+    ],
+    "weaknesses": [
+      "Too many difficult current affairs clues requiring reading the full body text for non-experts."
+    ],
+    "expected_outcome": "Better balance across personas and higher solve rates for body-text clues.",
+    "changes": [
+      {
+        "param": "topic_mix",
+        "from": "current_affairs",
+        "to": "other",
+        "reason": "current_affairs_fan is above target",
+        "evidence": "{'sports_fan': 5.5, 'entertainment_fan': 5.0, 'current_affairs_fan': 8.0}"
+      }
+    ],
+    "change_source": "rules",
+    "strategy_after": {
+      "topic_mix": {
+        "sports": 2,
+        "entertainment": 2,
+        "current_affairs": 2,
+        "other": 2
+      },
+      "difficulty": {
+        "easy": 3,
+        "medium": 4,
+        "hard": 1
+      },
+      "headline_words": 4,
+      "target_length": 5,
+      "clue_rules": [
+        "Write one clear sentence of at most 15 words.",
+        "Include a concrete detail from the article.",
+        "Avoid puns that hide what is being asked."
+      ]
+    },
+    "next_strategy_tested": true,
+    "best_so_far": {
+      "round": 1,
+      "strategy": {
+        "topic_mix": {
+          "sports": 2,
+          "entertainment": 2,
+          "current_affairs": 3,
+          "other": 1
+        },
+        "difficulty": {
+          "easy": 3,
+          "medium": 4,
+          "hard": 1
+        },
+        "headline_words": 4,
+        "target_length": 5,
+        "clue_rules": [
+          "Write one clear sentence of at most 15 words.",
+          "Include a concrete detail from the article.",
+          "Avoid puns that hide what is being asked."
+        ]
+      },
+      "score": {
+        "solved": {
+          "sports_fan": 5.5,
+          "entertainment_fan": 5.0,
+          "current_affairs_fan": 8.0
+        },
+        "mean_deviation": 1.333,
+        "worst_deviation": 2.5,
+        "in_target": 1,
+        "loss": 2.583
+      }
+    }
+  },
+  {
+    "round": 3,
+    "news_date": "2026-12-24",
+    "models": {
+      "CREATOR_MODEL": "gemini:gemini-3.5-flash-lite,gemini:gemini-3.1-flash-lite",
+      "PLAYER_MODEL": "gemini:gemini-3.1-flash-lite",
+      "REFLECTION_MODEL": "gemini:gemini-3.5-flash-lite,gemini:gemini-3.1-flash-lite"
+    },
+    "puzzles_per_round": 2,
+    "puzzle_scores": [
+      {
+        "solved": {
+          "sports_fan": 6,
+          "entertainment_fan": 5,
+          "current_affairs_fan": 7
+        },
+        "mean_deviation": 0.833,
+        "worst_deviation": 1.5,
+        "in_target": 2,
+        "loss": 1.583
+      },
+      {
+        "solved": {
+          "sports_fan": 0,
+          "entertainment_fan": 7,
+          "current_affairs_fan": 7
+        },
+        "mean_deviation": 2.833,
+        "worst_deviation": 5.5,
+        "in_target": 0,
+        "loss": 5.583
+      }
+    ],
+    "articles": 39,
+    "batches": 5,
+    "valid_candidates": 33,
+    "rejected": [
+      {
+        "answer": "Doumb\u00e9",
+        "reason": "answer must be 3-9 letters A-Z"
+      },
+      {
+        "answer": "Moyes",
+        "reason": "evidence not found in article"
+      },
+      {
+        "answer": "Tribe",
+        "reason": "clue does not say which part of the name"
+      },
+      {
+        "answer": "Forest",
+        "reason": "clue does not say which part of the name"
+      },
+      {
+        "answer": "Mitchell",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "Khan",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "M\u00e9sz\u00e1ros",
+        "reason": "answer must be 3-9 letters A-Z"
+      },
+      {
+        "answer": "Oxford",
+        "reason": "clue gives the other part of the name"
+      },
+      {
+        "answer": "T\u00f4 L\u00e2m",
+        "reason": "answer must be 3-9 letters A-Z"
+      },
+      {
+        "answer": "Matchworks",
+        "reason": "answer must be 3-9 letters A-Z"
+      },
+      {
+        "answer": "Gibson",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "Dubai",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Leeds",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Tribe",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Forest",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Hales",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Moyes",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Jansen",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Brighton",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Norwich",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Thunder",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "India",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "King",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Peaks",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Hart",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "M\u00e9sz\u00e1ros",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Paris",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Marvel",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Star",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Mumbai",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Coles",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Evans",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Mary",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Oxfam",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Oliver",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Wrobel",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "T\u00f4 L\u00e2m",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Farage",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Brands",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Matchworks",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Bolivia",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Lonsdale",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "FTSE",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Glasgow",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Jarrolds",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Reddy",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Healey",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Collins",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "Dub\u00e9",
+        "reason": "answer must be 3-9 letters A-Z"
+      },
+      {
+        "answer": "Barry",
+        "reason": "clue does not say which part of the name"
+      },
+      {
+        "answer": "Tribe",
+        "reason": "clue does not say which part of the name"
+      },
+      {
+        "answer": "Tomasson",
+        "reason": "clue does not say which part of the name"
+      },
+      {
+        "answer": "OLIVER",
+        "reason": "reviewer: Oliver is the surname, not the first name, of Shane Oliver."
+      },
+      {
+        "answer": "DOUMBE",
+        "reason": "clue does not say which part of the name"
+      },
+      {
+        "answer": "TOMASSON",
+        "reason": "clue does not say which part of the name"
+      },
+      {
+        "answer": "HARLES",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "FARAGE",
+        "reason": "clue does not say which part of the name"
+      },
+      {
+        "answer": "JARRYS",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "MATCHWORKS",
+        "reason": "answer must be 3-9 letters A-Z"
+      },
+      {
+        "answer": "TROY",
+        "reason": "evidence not found in article"
+      },
+      {
+        "answer": "BRYAN",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "TRENT",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "TOKYO",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "MAORI",
+        "reason": "answer is not a whole word in the evidence"
+      }
+    ],
+    "strategy_fit": -5.562,
+    "creator_models": [
+      "gemini:gemini-3.5-flash-lite"
+    ],
+    "answers": [
+      "SCIENCE",
+      "INDIA",
+      "EDWARDS",
+      "SHELTER",
+      "HALES",
+      "HART",
+      "SHARD",
+      "MARVEL",
+      "VIJAY",
+      "JARROLDS",
+      "SORATA",
+      "SHELTER",
+      "INDIA",
+      "DUBAI",
+      "BOB",
+      "HART"
+    ],
+    "solved": {
+      "sports_fan": 3.0,
+      "entertainment_fan": 6.0,
+      "current_affairs_fan": 7.0
+    },
+    "strategy_before": {
+      "topic_mix": {
+        "sports": 2,
+        "entertainment": 2,
+        "current_affairs": 2,
+        "other": 2
+      },
+      "difficulty": {
+        "easy": 3,
+        "medium": 4,
+        "hard": 1
+      },
+      "headline_words": 4,
+      "target_length": 5,
+      "clue_rules": [
+        "Write one clear sentence of at most 15 words.",
+        "Include a concrete detail from the article.",
+        "Avoid puns that hide what is being asked."
+      ]
+    },
+    "score": {
+      "solved": {
+        "sports_fan": 3.0,
+        "entertainment_fan": 6.0,
+        "current_affairs_fan": 7.0
+      },
+      "mean_deviation": 1.833,
+      "worst_deviation": 3.5,
+      "in_target": 0,
+      "loss": 3.583
+    },
+    "champion_score": {
+      "solved": {
+        "sports_fan": 6.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 6.0
+      },
+      "mean_deviation": 0.834,
+      "worst_deviation": 1.5,
+      "in_target": 2,
+      "loss": 1.583
+    },
+    "strategy_verdict": "rolled back",
+    "analysis": {
+      "sports_fan": {
+        "current_affairs": "7/8",
+        "headline": "5/5",
+        "easy": "6/6",
+        "body": "7/11",
+        "hard": "1/2",
+        "other": "0/3",
+        "medium": "5/8",
+        "sports": "3/3",
+        "entertainment": "2/2"
+      },
+      "entertainment_fan": {
+        "current_affairs": "5/7",
+        "headline": "5/5",
+        "easy": "6/6",
+        "body": "3/10",
+        "hard": "1/2",
+        "other": "0/3",
+        "medium": "1/7",
+        "sports": "1/3",
+        "entertainment": "2/2"
+      },
+      "current_affairs_fan": {
+        "current_affairs": "8/8",
+        "headline": "5/5",
+        "easy": "6/6",
+        "body": "7/11",
+        "hard": "2/2",
+        "other": "0/3",
+        "medium": "4/8",
+        "sports": "2/3",
+        "entertainment": "2/2"
+      }
+    },
+    "observations": [
+      "Sports fan and Current affairs fan solved 6 words each, while Entertainment fan solved 4 words.",
+      "Entertainment fan struggles significantly with body-only visibility words (3/10) because they only read full articles on their own topic (entertainment).",
+      "Clues mentioning specific body details like 'What is the surname of the medical student at Weill Cornell Medical College...' resulted in 0% solve rates across all personas."
+    ],
+    "weaknesses": [
+      "Entertainment fan misses many non-headline words due to the topic mix and reading restrictions.",
+      "Overly obscure body details lead to complete failure on certain clues."
+    ],
+    "expected_outcome": "Balancing the topic mix toward entertainment will help the entertainment fan solve more words, and avoiding extremely obscure body details will improve overall solve rates on difficult clues.",
+    "changes": [
+      {
+        "param": "topic_mix",
+        "from": "other",
+        "to": "entertainment",
+        "reason": "entertainment_fan is below target",
+        "evidence": "{'sports_fan': 6.0, 'entertainment_fan': 4.0, 'current_affairs_fan': 6.0}"
+      }
+    ],
+    "change_source": "rules",
+    "strategy_after": {
+      "topic_mix": {
+        "sports": 2,
+        "entertainment": 3,
+        "current_affairs": 3,
+        "other": 0
+      },
+      "difficulty": {
+        "easy": 3,
+        "medium": 4,
+        "hard": 1
+      },
+      "headline_words": 4,
+      "target_length": 5,
+      "clue_rules": [
+        "Write one clear sentence of at most 15 words.",
+        "Include a concrete detail from the article.",
+        "Avoid puns that hide what is being asked."
+      ]
+    },
+    "next_strategy_tested": true,
+    "best_so_far": {
+      "round": 1,
+      "strategy": {
+        "topic_mix": {
+          "sports": 2,
+          "entertainment": 2,
+          "current_affairs": 3,
+          "other": 1
+        },
+        "difficulty": {
+          "easy": 3,
+          "medium": 4,
+          "hard": 1
+        },
+        "headline_words": 4,
+        "target_length": 5,
+        "clue_rules": [
+          "Write one clear sentence of at most 15 words.",
+          "Include a concrete detail from the article.",
+          "Avoid puns that hide what is being asked."
+        ]
+      },
+      "score": {
+        "solved": {
+          "sports_fan": 6.0,
+          "entertainment_fan": 4.0,
+          "current_affairs_fan": 6.0
+        },
+        "mean_deviation": 0.834,
+        "worst_deviation": 1.5,
+        "in_target": 2,
+        "loss": 1.583
+      }
+    }
+  },
+  {
+    "round": 4,
+    "news_date": "2026-12-25",
+    "models": {
+      "CREATOR_MODEL": "gemini:gemini-3.5-flash-lite,gemini:gemini-3.1-flash-lite",
+      "PLAYER_MODEL": "gemini:gemini-3.1-flash-lite",
+      "REFLECTION_MODEL": "gemini:gemini-3.5-flash-lite,gemini:gemini-3.1-flash-lite"
+    },
+    "puzzles_per_round": 2,
+    "puzzle_scores": [
+      {
+        "solved": {
+          "sports_fan": 7,
+          "entertainment_fan": 5,
+          "current_affairs_fan": 5
+        },
+        "mean_deviation": 0.833,
+        "worst_deviation": 1.5,
+        "in_target": 2,
+        "loss": 1.583
+      },
+      {
+        "solved": {
+          "sports_fan": 7,
+          "entertainment_fan": 7,
+          "current_affairs_fan": 6
+        },
+        "mean_deviation": 1.167,
+        "worst_deviation": 1.5,
+        "in_target": 1,
+        "loss": 1.917
+      }
+    ],
+    "articles": 39,
+    "batches": 11,
+    "valid_candidates": 20,
+    "rejected": [
+      {
+        "answer": "Rams",
+        "reason": "clue does not say which part of the name"
+      },
+      {
+        "answer": "Abaza",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "Lille",
+        "reason": "evidence not found in article"
+      },
+      {
+        "answer": "Spurs",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "Mog",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "HMRC",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "NIGHY",
+        "reason": "reviewer: This clue is about someone's injury or health condition/medical procedure context or is related to a policy regarding illness/death, but more importantly, violates the instruction to reject clues about someone's death or injury."
+      },
+      {
+        "answer": "SALE",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "STAYS",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "CHLOE",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "LEO",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "RAMSEY",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "FINLAND",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "RAMSEY",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "TRENT",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "BALDING",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "CURTIS",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "FROST",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "FINLAND",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "STUBB",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "BOWIE",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "STUBB",
+        "reason": "duplicate answer"
+      },
+      {
+        "answer": "BALDING",
+        "reason": "article is a reader's letter"
+      },
+      {
+        "answer": "BLOQUEEN",
+        "reason": "clue does not say which part of the name"
+      },
+      {
+        "answer": "AMANDALAND",
+        "reason": "answer must be 3-9 letters A-Z"
+      },
+      {
+        "answer": "SZOBOSZLAI",
+        "reason": "answer must be 3-9 letters A-Z"
+      },
+      {
+        "answer": "ABAZA",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "SALE",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "BLOQUEEN",
+        "reason": "clue does not say which part of the name"
+      },
+      {
+        "answer": "STARRING",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "TRENT",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "SANTANGELO",
+        "reason": "answer must be 3-9 letters A-Z"
+      },
+      {
+        "answer": "DEZERBI",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "ABAZA",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "SALE",
+        "reason": "clue gives away the answer"
+      },
+      {
+        "answer": "TRENT",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "MAHINDRA",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "AMANDA",
+        "reason": "clue gives away the answer"
+      },
+      {
+        "answer": "BLUNDELL",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "SUDAN",
+        "reason": "evidence not found in article"
+      },
+      {
+        "answer": "ROME",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "Rams",
+        "reason": "clue does not say which part of the name"
+      },
+      {
+        "answer": "Fincantieri",
+        "reason": "answer must be 3-9 letters A-Z"
+      },
+      {
+        "answer": "Sale",
+        "reason": "clue does not say which part of the name"
+      },
+      {
+        "answer": "Abaza",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "Bloqueen",
+        "reason": "clue does not say which part of the name"
+      },
+      {
+        "answer": "Szoboszlai",
+        "reason": "answer must be 3-9 letters A-Z"
+      },
+      {
+        "answer": "STUBB",
+        "reason": "duplicate answer"
+      },
+      {
+        "answer": "TCHAIKOVSKY",
+        "reason": "answer must be 3-9 letters A-Z"
+      },
+      {
+        "answer": "BALDING",
+        "reason": "article is a reader's letter"
+      },
+      {
+        "answer": "ABAZA",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "SANTANGELO",
+        "reason": "answer must be 3-9 letters A-Z"
+      },
+      {
+        "answer": "SZOBOSZLAI",
+        "reason": "answer must be 3-9 letters A-Z"
+      },
+      {
+        "answer": "WHAM",
+        "reason": "duplicate answer"
+      },
+      {
+        "answer": "SALE",
+        "reason": "clue does not say which part of the name"
+      },
+      {
+        "answer": "SALE",
+        "reason": "clue gives the other part of the name"
+      },
+      {
+        "answer": "SEATTLE",
+        "reason": "duplicate answer"
+      },
+      {
+        "answer": "AMANDA",
+        "reason": "clue gives away the answer"
+      },
+      {
+        "answer": "AMANDA",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "CLARE",
+        "reason": "article is a reader's letter"
+      },
+      {
+        "answer": "CLARE",
+        "reason": "article is a reader's letter"
+      },
+      {
+        "answer": "STUBB",
+        "reason": "duplicate answer"
+      },
+      {
+        "answer": "O\u2019DONNELL",
+        "reason": "answer must be 3-9 letters A-Z"
+      },
+      {
+        "answer": "SALE",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "SALES",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "BOREALIS",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "BUSH",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "FINLAND",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "AMANDA",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "TOTE",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "POPE",
+        "reason": "missing or malformed field"
+      },
+      {
+        "answer": "SALE",
+        "reason": "clue gives away the answer"
+      },
+      {
+        "answer": "MOG",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "RUSSIA",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "STUBB",
+        "reason": "duplicate answer"
+      },
+      {
+        "answer": "CHADWICK",
+        "reason": "evidence not found in article"
+      },
+      {
+        "answer": "OPPENHEIMER",
+        "reason": "answer must be 3-9 letters A-Z"
+      },
+      {
+        "answer": "HACKMAN",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "ROGER",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "SEATTLE",
+        "reason": "duplicate answer"
+      },
+      {
+        "answer": "LEO",
+        "reason": "clue gives the other part of the name"
+      },
+      {
+        "answer": "HARRY",
+        "reason": "evidence not found in article"
+      },
+      {
+        "answer": "LORENZO",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "SZOBOSZLAI",
+        "reason": "answer must be 3-9 letters A-Z"
+      },
+      {
+        "answer": "TAYLOR",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "RAMSEY",
+        "reason": "duplicate answer"
+      },
+      {
+        "answer": "BAMFORD",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "CHARD",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "BALL",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "BRYAN",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "WHAM",
+        "reason": "duplicate answer"
+      },
+      {
+        "answer": "VANDAL",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "HAGGERD",
+        "reason": "answer is not a whole word in the evidence"
+      },
+      {
+        "answer": "BALDING",
+        "reason": "article is a reader's letter"
+      },
+      {
+        "answer": "RUTTE",
+        "reason": "duplicate answer"
+      }
+    ],
+    "strategy_fit": -7.75,
+    "creator_models": [
+      "gemini:gemini-3.5-flash-lite"
+    ],
+    "answers": [
+      "CURTIS",
+      "HULL",
+      "LAUSANNE",
+      "TRIBE",
+      "WHAM",
+      "STUBB",
+      "BYRD",
+      "RAMSEY",
+      "CURTIS",
+      "STUBB",
+      "NIGHY",
+      "RUTTE",
+      "RAMSEY",
+      "POPE",
+      "WHAM",
+      "SEATTLE"
+    ],
+    "solved": {
+      "sports_fan": 7.0,
+      "entertainment_fan": 6.0,
+      "current_affairs_fan": 5.5
+    },
+    "strategy_before": {
+      "topic_mix": {
+        "sports": 2,
+        "entertainment": 3,
+        "current_affairs": 3,
+        "other": 0
+      },
+      "difficulty": {
+        "easy": 3,
+        "medium": 4,
+        "hard": 1
+      },
+      "headline_words": 4,
+      "target_length": 5,
+      "clue_rules": [
+        "Write one clear sentence of at most 15 words.",
+        "Include a concrete detail from the article.",
+        "Avoid puns that hide what is being asked."
+      ]
+    },
+    "score": {
+      "solved": {
+        "sports_fan": 7.0,
+        "entertainment_fan": 6.0,
+        "current_affairs_fan": 5.5
+      },
+      "mean_deviation": 1.0,
+      "worst_deviation": 1.5,
+      "in_target": 1,
+      "loss": 1.75
+    },
+    "champion_score": {
+      "solved": {
+        "sports_fan": 7.5,
+        "entertainment_fan": 7.5,
+        "current_affairs_fan": 8.0
+      },
+      "mean_deviation": 2.167,
+      "worst_deviation": 2.5,
+      "in_target": 0,
+      "loss": 3.417
+    },
+    "strategy_verdict": "kept",
+    "analysis": {
+      "sports_fan": {
+        "entertainment": "4/5",
+        "body": "8/10",
+        "easy": "10/11",
+        "sports": "7/7",
+        "headline": "6/6",
+        "medium": "4/4",
+        "current_affairs": "3/3",
+        "other": "0/1",
+        "hard": "0/1"
+      },
+      "entertainment_fan": {
+        "entertainment": "5/5",
+        "body": "6/10",
+        "easy": "9/11",
+        "sports": "4/7",
+        "headline": "6/6",
+        "medium": "3/4",
+        "current_affairs": "3/3",
+        "other": "0/1",
+        "hard": "0/1"
+      },
+      "current_affairs_fan": {
+        "entertainment": "4/5",
+        "body": "5/10",
+        "easy": "8/11",
+        "sports": "4/7",
+        "headline": "6/6",
+        "medium": "3/4",
+        "current_affairs": "3/3",
+        "other": "0/1",
+        "hard": "0/1"
+      }
+    },
+    "observations": [
+      "Persona readers only solved body-visibility clues when they read the full article for that specific topic (e.g. sports fan solved sports body clues like LEEDS and CRICKETER, while entertainment and current affairs fans missed them).",
+      "Headline-visibility clues were solved by all personas regardless of their topic specialisation, indicating they are too easy or give away the answer without needing the article."
+    ],
+    "weaknesses": [
+      "Body clues require reading the full text to solve, shutting out non-specialist personas and causing high failure rates for those words.",
+      "Too many clues rely on headlines or are too easy across all personas, limiting differentiation."
+    ],
+    "expected_outcome": "Decreasing headline words will make headline clues slightly harder and more balanced, while the new rule for body clues will improve clue quality and engagement for non-specialist readers.",
+    "changes": [
+      {
+        "param": "topic_mix",
+        "from": "sports",
+        "to": "other",
+        "reason": "sports_fan is above target",
+        "evidence": "{'sports_fan': 7.0, 'entertainment_fan': 6.0, 'current_affairs_fan': 5.5}"
+      }
+    ],
+    "change_source": "rules",
+    "strategy_after": {
+      "topic_mix": {
+        "sports": 1,
+        "entertainment": 3,
+        "current_affairs": 3,
+        "other": 1
+      },
+      "difficulty": {
+        "easy": 3,
+        "medium": 4,
+        "hard": 1
+      },
+      "headline_words": 4,
+      "target_length": 5,
+      "clue_rules": [
+        "Write one clear sentence of at most 15 words.",
+        "Include a concrete detail from the article.",
+        "Avoid puns that hide what is being asked."
+      ]
+    },
+    "next_strategy_tested": true,
+    "best_so_far": {
+      "round": 4,
+      "strategy": {
+        "topic_mix": {
+          "sports": 2,
+          "entertainment": 3,
+          "current_affairs": 3,
+          "other": 0
+        },
+        "difficulty": {
+          "easy": 3,
+          "medium": 4,
+          "hard": 1
+        },
+        "headline_words": 4,
+        "target_length": 5,
+        "clue_rules": [
+          "Write one clear sentence of at most 15 words.",
+          "Include a concrete detail from the article.",
+          "Avoid puns that hide what is being asked."
+        ]
+      },
+      "score": {
+        "solved": {
+          "sports_fan": 7.0,
+          "entertainment_fan": 6.0,
+          "current_affairs_fan": 5.5
+        },
+        "mean_deviation": 1.0,
+        "worst_deviation": 1.5,
+        "in_target": 1,
+        "loss": 1.75
+      }
+    }
+  }
+]

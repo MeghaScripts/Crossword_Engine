@@ -1,0 +1,11 @@
+{
+  "dates": [
+    "2026-12-29",
+    "2026-12-30"
+  ],
+  "repeats": 3,
+  "samples_per_date": 2,
+  "learned_from_round": 1,
+  "results": {},
+  "verdict": "No change: the best tested strategy was the baseline."
+}

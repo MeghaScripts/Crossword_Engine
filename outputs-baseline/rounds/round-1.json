@@ -1,0 +1,415 @@
+{
+  "round": 1,
+  "news_date": "2026-12-22",
+  "models": {
+    "CREATOR_MODEL": "gemini:gemini-3.5-flash-lite,gemini:gemini-3.1-flash-lite",
+    "PLAYER_MODEL": "gemini:gemini-3.1-flash-lite",
+    "REFLECTION_MODEL": "gemini:gemini-3.5-flash-lite,gemini:gemini-3.1-flash-lite"
+  },
+  "puzzles_per_round": 2,
+  "puzzle_scores": [
+    {
+      "solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 7
+      },
+      "mean_deviation": 0.833,
+      "worst_deviation": 1.5,
+      "in_target": 2,
+      "loss": 1.583
+    },
+    {
+      "solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 6
+      },
+      "mean_deviation": 0.833,
+      "worst_deviation": 1.5,
+      "in_target": 2,
+      "loss": 1.583
+    }
+  ],
+  "articles": 40,
+  "batches": 5,
+  "valid_candidates": 54,
+  "rejected": [
+    {
+      "answer": "Ahmed",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Mole",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "STOKES",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "BARRY",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "KERR",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "SHARPE",
+      "reason": "evidence not found in article"
+    },
+    {
+      "answer": "MARADONA",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "BELLINGHAM",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "TUGGLE",
+      "reason": "evidence not found in article"
+    },
+    {
+      "answer": "SCHNEIDER",
+      "reason": "clue gives the other part of the name"
+    },
+    {
+      "answer": "TYNER",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "MINOGUE",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "VILLENEUVE",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "FARAGE",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "MUSK",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "STARS",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "BAIT",
+      "reason": "clue gives the other part of the name"
+    },
+    {
+      "answer": "HARTLEPOOL",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "Kerr",
+      "reason": "clue gives away the answer"
+    },
+    {
+      "answer": "Cooper",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Hartlepool",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "Musk",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "STOKES",
+      "reason": "reviewer: Clue asks for an England player's family, but the evidence only mentions Ben Stokes himself."
+    },
+    {
+      "answer": "TCHIUZA",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "AHMED",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "FARAGE",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "ALTMAN",
+      "reason": "clue gives the other part of the name"
+    },
+    {
+      "answer": "CORENSWET",
+      "reason": "reviewer: Clue asks for an actor's surname (Corenswet) but contains the actor's first name (David)."
+    },
+    {
+      "answer": "STOKES",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "MILES",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "BARRY",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "CARRE",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "MARADONA",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "ANTONELLI",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "BELLINGHAM",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "TUGGLE",
+      "reason": "evidence not found in article"
+    },
+    {
+      "answer": "HOLLAND",
+      "reason": "clue gives the other part of the name"
+    },
+    {
+      "answer": "HENRIKSEN",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "TYNER",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "AHMED",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "CHALAMET",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "FARAGE",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "EISENKOT",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "HARTLEPOOL",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "GREENS",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "PARRAMATTA",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "MATHIAS",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "ARISTOTLE",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "MUSK",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "TURTLE",
+      "reason": "duplicate answer"
+    }
+  ],
+  "strategy_fit": -1.25,
+  "creator_models": [
+    "gemini:gemini-3.5-flash-lite"
+  ],
+  "answers": [
+    "STOKES",
+    "SLYE",
+    "BARRY",
+    "SAVELL",
+    "LAPID",
+    "FARAGE",
+    "BYRNE",
+    "MOLE",
+    "MATHIAS",
+    "ROAN",
+    "SAVELL",
+    "ISAK",
+    "BYRNE",
+    "MOLE",
+    "ARISTOTLE",
+    "KERR"
+  ],
+  "solved": {
+    "sports_fan": 5.5,
+    "entertainment_fan": 5.0,
+    "current_affairs_fan": 6.5
+  },
+  "strategy_before": {
+    "topic_mix": {
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 3,
+      "other": 1
+    },
+    "difficulty": {
+      "easy": 3,
+      "medium": 4,
+      "hard": 1
+    },
+    "headline_words": 4,
+    "target_length": 5,
+    "clue_rules": [
+      "Write one clear sentence of at most 15 words.",
+      "Include a concrete detail from the article.",
+      "Avoid puns that hide what is being asked."
+    ]
+  },
+  "score": {
+    "solved": {
+      "sports_fan": 5.5,
+      "entertainment_fan": 5.0,
+      "current_affairs_fan": 6.5
+    },
+    "mean_deviation": 0.833,
+    "worst_deviation": 1.5,
+    "in_target": 1,
+    "loss": 1.583
+  },
+  "champion_score": {
+    "solved": {
+      "sports_fan": 5.5,
+      "entertainment_fan": 5.0,
+      "current_affairs_fan": 6.5
+    },
+    "mean_deviation": 0.833,
+    "worst_deviation": 1.5,
+    "in_target": 1,
+    "loss": 1.583
+  },
+  "strategy_verdict": "kept",
+  "analysis": {
+    "sports_fan": {
+      "sports": "4/4",
+      "headline": "8/8",
+      "easy": "6/6",
+      "other": "0/2",
+      "body": "3/8",
+      "medium": "5/10",
+      "entertainment": "4/4",
+      "current_affairs": "3/6"
+    },
+    "entertainment_fan": {
+      "sports": "3/4",
+      "headline": "8/8",
+      "easy": "6/6",
+      "other": "0/2",
+      "body": "2/8",
+      "medium": "4/10",
+      "entertainment": "4/4",
+      "current_affairs": "3/6"
+    },
+    "current_affairs_fan": {
+      "sports": "3/4",
+      "headline": "8/8",
+      "easy": "6/6",
+      "other": "0/2",
+      "body": "5/8",
+      "medium": "7/10",
+      "entertainment": "4/4",
+      "current_affairs": "6/6"
+    }
+  },
+  "observations": [
+    "All personas solved all headline-visible clues (8/8 each), showing perfect performance when clues match the headlines they read.",
+    "Body-visible clues had much lower success rates, especially for sports_fan (3/8) and entertainment_fan (2/8) who only read headlines for non-topic articles.",
+    "The 'other' topic had 0% success across all personas (0/2) because those clues relied on body text details in obscure articles."
+  ],
+  "weaknesses": [
+    "Too many body-visible clues on topics the personas do not read full articles for, leading to misses.",
+    "Topic 'other' performs poorly since personas only see headlines for it."
+  ],
+  "expected_outcome": "An increase in overall solved words for sports_fan and entertainment_fan as more clues become headline-visible.",
+  "changes": [
+    {
+      "param": "headline_words",
+      "delta": 1,
+      "reason": "Increasing headline words increases the visibility of words in the puzzle, helping non-current-affairs fans solve more body clues.",
+      "evidence": "Personas scored 8/8 on headline-visible words but struggled heavily on body-visible words."
+    }
+  ],
+  "change_source": "model",
+  "strategy_after": {
+    "topic_mix": {
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 3,
+      "other": 1
+    },
+    "difficulty": {
+      "easy": 3,
+      "medium": 4,
+      "hard": 1
+    },
+    "headline_words": 5,
+    "target_length": 5,
+    "clue_rules": [
+      "Write one clear sentence of at most 15 words.",
+      "Include a concrete detail from the article.",
+      "Avoid puns that hide what is being asked."
+    ]
+  },
+  "next_strategy_tested": true,
+  "best_so_far": {
+    "round": 1,
+    "strategy": {
+      "topic_mix": {
+        "sports": 2,
+        "entertainment": 2,
+        "current_affairs": 3,
+        "other": 1
+      },
+      "difficulty": {
+        "easy": 3,
+        "medium": 4,
+        "hard": 1
+      },
+      "headline_words": 4,
+      "target_length": 5,
+      "clue_rules": [
+        "Write one clear sentence of at most 15 words.",
+        "Include a concrete detail from the article.",
+        "Avoid puns that hide what is being asked."
+      ]
+    },
+    "score": {
+      "solved": {
+        "sports_fan": 5.5,
+        "entertainment_fan": 5.0,
+        "current_affairs_fan": 6.5
+      },
+      "mean_deviation": 0.833,
+      "worst_deviation": 1.5,
+      "in_target": 1,
+      "loss": 1.583
+    }
+  }
+}

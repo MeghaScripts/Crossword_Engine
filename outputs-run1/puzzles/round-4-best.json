@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4-best",
+  "news_date": "2026-12-25",
+  "grid": [
+    "#SAILORS#",
+    "#T####A##",
+    "#U#A##M#L",
+    "#B#BEES#O",
+    "#B#A##E#N",
+    "###Z#BYRD",
+    "#WHAM###O",
+    "########N",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "SAILORS",
+      "clue": "Who spends hours curled up vomiting during the high winds of the Great Lakes races?",
+      "topic": "sports",
+      "source": {
+        "title": "Vomiting and elation: the dangerous, pulse-racing thrill of Great Lakes sailing",
+        "url": "https://www.theguardian.com/sport/2026/dec/25/dangerous-great-lakes-sailing",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "STUBB",
+      "clue": "What is the surname of the president of Finland quoted about the airspace violation?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+        "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "RAMSEY",
+      "clue": "What is the surname of the Oxford United manager who emerged as Bristol City's top target for their head coach vacancy?",
+      "topic": "sports",
+      "source": {
+        "title": "Aaron Ramsey is Bristol City\u2019s top target after impressive start to managerial career",
+        "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "ABAZA",
+      "clue": "What is the name of the Siberian town whose coat of arms depicts a bear wearing a blacksmith's apron?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Increase in brown bear attacks as many Russian hunters fight in Ukraine",
+        "url": "https://www.theguardian.com/world/2026/dec/25/russia-brown-bear-attacks-rise",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "LONDON",
+      "clue": "Which UK city faces warnings of a silent housing crash according to property forecasts?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Why the UK property market\u2019s \u2018tale of two halves\u2019 is expected to continue in 2027",
+        "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "BEES",
+      "clue": "Which pollinating insects are the subject of a pioneering rights ordinance voted on by the Italian town of Sant\u2019Angelo Limosano?",
+      "topic": "other",
+      "source": {
+        "title": "Italian town votes on granting rights to bees as sentient beings in European first",
+        "url": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "BYRD",
+      "clue": "What is the surname of the researcher at startup Caddis Technologies who develops cleaning drones?",
+      "topic": "other",
+      "source": {
+        "title": "Floating drones use UV light to clear US lakes of dangerous algae",
+        "url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "WHAM",
+      "clue": "Which pop duo secured the UK Christmas No 1 with their festive classic Last Christmas?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Wham!\u2019s Last Christmas becomes UK Christmas No 1 for third time",
+        "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SAILORS"
+        },
+        {
+          "word": "7A",
+          "guess": "WHAM"
+        },
+        {
+          "word": "2D",
+          "guess": "RAMSEY"
+        },
+        {
+          "word": "5A",
+          "guess": "BEES"
+        },
+        {
+          "word": "1D",
+          "guess": "STUBB"
+        },
+        {
+          "word": "3D",
+          "guess": "ABAKA"
+        },
+        {
+          "word": "4D",
+          "guess": "LONDON"
+        },
+        {
+          "word": "6A",
+          "guess": "BYRD"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SAILORS"
+        },
+        {
+          "word": "1D",
+          "guess": "STUBB"
+        },
+        {
+          "word": "2D",
+          "guess": "RAMSEY"
+        },
+        {
+          "word": "3D",
+          "guess": "TOMSK"
+        },
+        {
+          "word": "4D",
+          "guess": "LONDON"
+        },
+        {
+          "word": "5A",
+          "guess": "BEES"
+        },
+        {
+          "word": "6A",
+          "guess": "BYRD"
+        },
+        {
+          "word": "7A",
+          "guess": "WHAM"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SAILORS"
+        },
+        {
+          "word": "1D",
+          "guess": "STUBB"
+        },
+        {
+          "word": "2D",
+          "guess": "RAMSEY"
+        },
+        {
+          "word": "3D",
+          "guess": "ABAZA"
+        },
+        {
+          "word": "4D",
+          "guess": "LONDON"
+        },
+        {
+          "word": "5A",
+          "guess": "BEES"
+        },
+        {
+          "word": "6A",
+          "guess": "BYRD"
+        },
+        {
+          "word": "7A",
+          "guess": "WHAM"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

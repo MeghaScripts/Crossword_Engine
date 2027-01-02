@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-26",
+  "grid": [
+    "########A",
+    "#####HULL",
+    "E##C####C",
+    "L##A#R##A",
+    "BRISTOL#R",
+    "A##S#O##A",
+    "###I#TAIZ",
+    "###D#####",
+    "##SYBIHA#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "ALCARAZ",
+      "clue": "Wimbledon tennis champion Carlos has been spotted drinking pickle juice.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
+        "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 6,
+      "answer": "HULL",
+      "clue": "Mikel Arteta noted Arsenal\u2019s clean sheet against this team back in November.",
+      "topic": "sports",
+      "source": {
+        "title": "Mikel Arteta aims to entertain but Arsenal need \u2018total control\u2019 in defence",
+        "url": "https://www.theguardian.com/football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "ELBA",
+      "clue": "Idris presents a new documentary about the King\u2019s Trust.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Trust review \u2013 longtime friends Idris Elba and King Charles have brilliant chemistry",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-trust-review-netflix-idris-elba-king-charles-brilliant-chemistry",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "CASSIDY",
+      "clue": "Caitlin who recommends the podcast series The Last 12 Weeks.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Chats with strangers, \u2018rise and grind\u2019 AI agents and a \u2018poop knife\u2019: 19 podcasts to get you through long summer drives",
+        "url": "https://www.theguardian.com/media/2026/dec/27/chats-with-strangers-rise-and-grind-ai-agents-and-a-poop-knife-19-podcasts-to-get-you-through-long-summer-drives",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "ROOT",
+      "clue": "England captain taken to hospital for a scan after falling on a boundary stake.",
+      "topic": "sports",
+      "source": {
+        "title": "Ground staff remove boundary stakes after injury to England captain Joe Root",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/ground-staff-remove-boundary-stakes-injury-england-captain-joe-root-south-africa-cricket-second-test",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "BRISTOL",
+      "clue": "City found to be the ketamine capital of Europe according to wastewater measurements.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Drugs are a drain on Britain\u2019s economy. Politicians must tackle the issue head on ",
+        "url": "https://www.theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 6,
+      "answer": "TAIZ",
+      "clue": "A Houthi drone strike killed seven civilians at a school in this Yemeni city.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+        "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "SYBIHA",
+      "clue": "Andrii who is Ukraine\u2019s foreign minister and commented on Russian attacks after a ceasefire.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+        "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "2A",
+          "guess": "HULL"
+        },
+        {
+          "word": "7A",
+          "guess": "TAIZ"
+        },
+        {
+          "word": "3D",
+          "guess": "ELBA"
+        },
+        {
+          "word": "1D",
+          "guess": "ALCARAZ"
+        },
+        {
+          "word": "4D",
+          "guess": "MORANNE"
+        },
+        {
+          "word": "6A",
+          "guess": "BRISTOL"
+        },
+        {
+          "word": "8A",
+          "guess": "SYBIHA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "ALCARAZ"
+        },
+        {
+          "word": "2A",
+          "guess": "HULL"
+        },
+        {
+          "word": "3D",
+          "guess": "ELBA"
+        },
+        {
+          "word": "4D",
+          "guess": "CASSIDY"
+        },
+        {
+          "word": "5D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "6A",
+          "guess": "BRISTOL"
+        },
+        {
+          "word": "7A",
+          "guess": "TAIZ"
+        },
+        {
+          "word": "8A",
+          "guess": "SYBIHA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "ALCARAZ"
+        },
+        {
+          "word": "2A",
+          "guess": "HULL"
+        },
+        {
+          "word": "3D",
+          "guess": "ELBA"
+        },
+        {
+          "word": "4D",
+          "guess": "MORAN"
+        },
+        {
+          "word": "5D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "6A",
+          "guess": "BRISTOL"
+        },
+        {
+          "word": "7A",
+          "guess": "TAIZ"
+        },
+        {
+          "word": "8A",
+          "guess": "SYBIHA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

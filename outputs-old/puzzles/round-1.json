@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-22",
+  "grid": [
+    "##B###S##",
+    "##Y#WOOD#",
+    "KERR##L##",
+    "##N#A#A##",
+    "#MENDONI#",
+    "####R#K##",
+    "###MILES#",
+    "####A####",
+    "##DUNE###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "BYRNE",
+      "clue": "Liam chairs the business select committee calling Royal Mail bosses in for questioning.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MPs call in Royal Mail bosses to address \u2018national scandal\u2019 of very late deliveries",
+        "url": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "SOLANKE",
+      "clue": "Dominic scored for Tottenham at home in a defeat by Brighton during the 2024-25 season.",
+      "topic": "sports",
+      "source": {
+        "title": "\u2018I prefer to lose than be dishonest\u2019: De Zerbi claims Spurs will not play-act for penalties",
+        "url": "https://www.theguardian.com/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "WOOD",
+      "clue": "Michael is a 21-year-old software engineer navigating the age of AI at work.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "\u2018Otherwise you\u2019ll get replaced\u2019: how AI is forcing entry-level workers to \u2018seniorize\u2019",
+        "url": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "KERR",
+      "clue": "Sam rejoins Chelsea from Gotham FC in a surprise transfer deal.",
+      "topic": "sports",
+      "source": {
+        "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
+        "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "ADRIAN",
+      "clue": "Mole is the misunderstood intellectual teenager featured in Sue Townsend's famous book.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Secret Diary of Adrian Mole Aged 13 \u00be review \u2013 maybe this TV version should never have happened ",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/the-secret-diary-of-adrian-mole-aged-13-review-bbc",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "MENDONI",
+      "clue": "Lina is the Greek culture minister who announced the discovery of a large mosaic at Mieza.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Huge mosaic found at \u2018world\u2019s first university\u2019 where Aristotle taught Alexander the Great",
+        "url": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "MILES",
+      "clue": "Xavier was a University of Memphis football player who tragically died after a medical emergency.",
+      "topic": "sports",
+      "source": {
+        "title": "Memphis football player Xavier Miles dies after medical emergency at team facility",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/xavier-miles-university-of-memphis-football-dies",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "DUNE",
+      "clue": "Part Three of this sci-fi epic draws audiences back to theaters for more galactic drama.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dune: Part Three: death, shapeshifting and a sandworm heist \u2013 discuss with spoilers",
+        "url": "https://www.theguardian.com/film/2026/dec/22/dune-part-three-death-discuss-with-spoilers",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BYRNE"
+        },
+        {
+          "word": "2D",
+          "guess": "SOLANKE"
+        },
+        {
+          "word": "3A",
+          "guess": "JOBS"
+        },
+        {
+          "word": "4A",
+          "guess": "KERR"
+        },
+        {
+          "word": "5D",
+          "guess": "ADRIAN"
+        },
+        {
+          "word": "6A",
+          "guess": "MENDONI"
+        },
+        {
+          "word": "7A",
+          "guess": "MILES"
+        },
+        {
+          "word": "8A",
+          "guess": "DUNE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BYRNE"
+        },
+        {
+          "word": "2D",
+          "guess": "SOLANKE"
+        },
+        {
+          "word": "3A",
+          "guess": "JOBS"
+        },
+        {
+          "word": "4A",
+          "guess": "KERR"
+        },
+        {
+          "word": "5D",
+          "guess": "ADRIAN"
+        },
+        {
+          "word": "6A",
+          "guess": "MENDONI"
+        },
+        {
+          "word": "7A",
+          "guess": "MILES"
+        },
+        {
+          "word": "8A",
+          "guess": "DUNE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BYRNE"
+        },
+        {
+          "word": "2D",
+          "guess": "SOLANKE"
+        },
+        {
+          "word": "3A",
+          "guess": "WOOD"
+        },
+        {
+          "word": "4A",
+          "guess": "KERR"
+        },
+        {
+          "word": "6A",
+          "guess": "MENDONI"
+        },
+        {
+          "word": "7A",
+          "guess": "MILES"
+        },
+        {
+          "word": "8A",
+          "guess": "DUNE"
+        },
+        {
+          "word": "5D",
+          "guess": "ADRIAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

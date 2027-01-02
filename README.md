@@ -84,3 +84,6 @@ no model calls.
 They used the models set in .env.example and these dates:
 
     python run_final.py --dates 2026-12-21 2026-12-31 2027-01-01
+
+## Earlier experiment runs
+The outputs-* folders are older runs kept for reference. The submitted results are only in outputs/.

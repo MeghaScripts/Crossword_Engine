@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "##CROSS##",
+    "#M###P##D",
+    "LITHUANIA",
+    "#N###I##V",
+    "#N#C#N##I",
+    "#I#O####L",
+    "REAL####A",
+    "###I#####",
+    "STANLEY##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "CROSS",
+      "clue": "Against which former world champion did Beau Greaves lose in the last 16 of the PDC World Darts Championship?",
+      "topic": "sports",
+      "source": {
+        "title": "\u2018I don\u2019t feel any different\u2019: Beau Greaves on becoming a female darts trailblazer",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/beau-greaves-on-becoming-female-darts-trailblazer",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "SPAIN",
+      "clue": "Which European nation dramatically increased its solar capacity to 41.7GW and kept its electricity prices low during the energy crisis?",
+      "topic": "other",
+      "source": {
+        "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
+        "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "MINNIE",
+      "clue": "What is the first name of the actress starring as negotiator Sylvia Voxley in the heist thriller The Day?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Day review \u2013 Minnie Driver\u2019s heist thriller is utterly mesmerising \u2026 and will leave you agog",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/31/the-day-review-paramount-minnie-driver",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "DAVILA",
+      "clue": "What is the surname of the federal judge who rejected the bid by tech companies to block California's youth social media law?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Judge rejects Google, Meta and TikTok bid to block California youth social media law",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "LITHUANIA",
+      "clue": "Which Baltic country is leading the diplomatic effort to build a pan-European memorial for victims of totalitarianism?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Letters to loved ones to fill Brussels square in proposed European memorial to victims of totalitarianism",
+        "url": "https://www.theguardian.com/world/2026/dec/31/never-break-love-into-crumbs-an-extraordinary-letter-from-a-mother-to-her-daughter-on-the-eve-of-her-execution",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "COLIN",
+      "clue": "What is the first name of the Edinburgh reader who wrote a letter arguing against fighting the politics of division with further division?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Don\u2019t fight the politics of division with further division | Letter",
+        "url": "https://www.theguardian.com/politics/2026/dec/31/dont-fight-the-politics-of-division-with-further-division",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "REAL",
+      "clue": "Which Spanish club agreed a compensation fee to sign 16-year-old JJ Gabriel after he walked out on Manchester United?",
+      "topic": "sports",
+      "source": {
+        "title": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
+        "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "STANLEY",
+      "clue": "What is the first name of the acclaimed director who clashed with Gustav Hasford during the filming of Full Metal Jacket?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer",
+        "url": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CROSS"
+        },
+        {
+          "word": "2D",
+          "guess": "SPAIN"
+        },
+        {
+          "word": "3D",
+          "guess": "MINNIE"
+        },
+        {
+          "word": "4D",
+          "guess": "GILLAM"
+        },
+        {
+          "word": "5A",
+          "guess": "LITHUANIA"
+        },
+        {
+          "word": "6D",
+          "guess": "ALIST"
+        },
+        {
+          "word": "7A",
+          "guess": "REAL"
+        },
+        {
+          "word": "8A",
+          "guess": "STANLEY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SMITH"
+        },
+        {
+          "word": "2D",
+          "guess": "SPAIN"
+        },
+        {
+          "word": "3D",
+          "guess": "MINNIE"
+        },
+        {
+          "word": "4D",
+          "guess": "THOMAS"
+        },
+        {
+          "word": "5A",
+          "guess": "LITHUANIA"
+        },
+        {
+          "word": "6D",
+          "guess": "ALICE"
+        },
+        {
+          "word": "7A",
+          "guess": "REAL"
+        },
+        {
+          "word": "8A",
+          "guess": "STANLEY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SMITH"
+        },
+        {
+          "word": "2D",
+          "guess": "SPAIN"
+        },
+        {
+          "word": "3D",
+          "guess": "MINNIE"
+        },
+        {
+          "word": "4D",
+          "guess": "DAVILA"
+        },
+        {
+          "word": "5A",
+          "guess": "LITHUANIA"
+        },
+        {
+          "word": "6D",
+          "guess": "COLIN"
+        },
+        {
+          "word": "7A",
+          "guess": "REAL"
+        },
+        {
+          "word": "8A",
+          "guess": "STANLEY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

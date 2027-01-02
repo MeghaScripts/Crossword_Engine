@@ -1,0 +1,25 @@
+2027-01-01 06:09:19,847 candidates: 2026-12-22 batch 1: 25 valid, 11 rejected
+2027-01-01 06:09:19,854 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 4), ('answer must be 3-9 letters A-Z', 3), ('duplicate answer', 1)]
+2027-01-01 06:09:21,380 pipeline: round-1 solved: {'sports_fan': 6, 'entertainment_fan': 5, 'current_affairs_fan': 7}
+2027-01-01 06:09:21,402 candidates: 2026-12-22 batch 1: 26 valid, 11 rejected
+2027-01-01 06:09:21,402 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 7), ('answer must be 3-9 letters A-Z', 3), ('reviewer: The clue asks for an England cricket captain, but Ben Stokes is descri', 1)]
+2027-01-01 06:09:26,797 pipeline: round-1-2 solved: {'sports_fan': 5, 'entertainment_fan': 6, 'current_affairs_fan': 7}
+2027-01-01 06:09:31,081 learner: reflection: 2 change(s) from model
+2027-01-01 06:09:42,556 candidates: 2026-12-23 batch 1: 35 valid, 5 rejected
+2027-01-01 06:09:42,558 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 4), ('answer must be 3-9 letters A-Z', 1)]
+2027-01-01 06:09:56,635 pipeline: round-2 solved: {'sports_fan': 5, 'entertainment_fan': 5, 'current_affairs_fan': 6}
+2027-01-01 06:10:02,550 candidates: 2026-12-23 batch 1: 7 valid, 1 rejected
+2027-01-01 06:10:02,551 candidates: top rejection reasons: [('evidence not found in article', 1)]
+2027-01-01 06:10:10,814 candidates: 2026-12-23 batch 2: 5 valid, 3 rejected
+2027-01-01 06:10:10,814 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 2), ("reviewer: Tehran is a country's capital city, but the evidence refers to it as t", 1)]
+2027-01-01 06:10:21,602 candidates: 2026-12-23 batch 3: 22 valid, 14 rejected
+2027-01-01 06:10:21,602 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 11), ('answer must be 3-9 letters A-Z', 2), ('evidence not found in article', 1)]
+2027-01-01 06:12:58,876 candidates: 2026-12-23 batch 1: 35 valid, 5 rejected
+2027-01-01 06:12:58,878 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 4), ('answer must be 3-9 letters A-Z', 1)]
+2027-01-01 06:12:59,762 pipeline: round-2 solved: {'sports_fan': 5, 'entertainment_fan': 5, 'current_affairs_fan': 6}
+2027-01-01 06:12:59,784 candidates: 2026-12-23 batch 1: 7 valid, 1 rejected
+2027-01-01 06:12:59,784 candidates: top rejection reasons: [('evidence not found in article', 1)]
+2027-01-01 06:12:59,813 candidates: 2026-12-23 batch 2: 5 valid, 3 rejected
+2027-01-01 06:12:59,813 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 2), ("reviewer: Tehran is a country's capital city, but the evidence refers to it as t", 1)]
+2027-01-01 06:13:00,475 candidates: 2026-12-23 batch 3: 22 valid, 14 rejected
+2027-01-01 06:13:00,475 candidates: top rejection reasons: [('answer is not a whole word in the evidence', 11), ('answer must be 3-9 letters A-Z', 2), ('evidence not found in article', 1)]
