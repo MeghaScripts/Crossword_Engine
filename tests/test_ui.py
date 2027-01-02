@@ -2,6 +2,7 @@
 import sys
 import tempfile
 import time
+import types
 import unittest
 import warnings
 from pathlib import Path
@@ -63,7 +64,7 @@ class ProcessTests(unittest.TestCase):
 @unittest.skipIf(AppTest is None, "UI packages not installed")
 class PageTests(unittest.TestCase):
     def test_every_page_renders(self):
-        for name in ("overview", "training", "learning", "story", "watch", "players", "evaluation",
+        for name in ("live", "overview", "training", "learning", "story", "watch", "players", "evaluation",
                      "finals", "logs", "configuration"):
             script = (f"import sys; sys.path.insert(0, r'{ROOT}')\n"
                       f"import runpy, streamlit as st\n"
@@ -83,6 +84,37 @@ class LogTests(unittest.TestCase):
         self.assertEqual([r["level"] for r in rows], ["WARNING", "ERROR"])
         self.assertIn("503", data.explain(rows[0]["message"]))
         self.assertNotIn("abc123", rows[1]["message"])
+
+
+class ActivityTests(unittest.TestCase):
+    def setUp(self):
+        from engine import activity
+        self.activity = activity
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        self.path = Path(folder.name) / "activity.jsonl"
+        for patcher in (mock.patch.object(activity, "PATH", self.path),
+                        mock.patch.dict(activity._state, failed=False)):
+            patcher.start()
+            self.addCleanup(patcher.stop)
+
+    def test_watching_changes_nothing_and_never_breaks_a_run(self):
+        module = types.SimpleNamespace(add=lambda a, b=0: a + b)
+        self.activity.watch(module, "add", before=lambda args, kwargs: 1 / 0,
+                            after=lambda args, kwargs, out: ("sum", {"value": out}))
+        self.assertEqual(module.add(2, b=3), 5)
+        self.assertIn('"value": 5', self.path.read_text())
+        with mock.patch.object(self.activity, "PATH", self.path / "no" / "folder"):
+            self.assertEqual(module.add(1), 1)
+
+    def test_errors_are_recorded_and_still_raised(self):
+        def fail():
+            raise RuntimeError("HTTP 429")
+        module = types.SimpleNamespace(fail=fail)
+        self.activity.watch(module, "fail")
+        with self.assertRaises(RuntimeError):
+            module.fail()
+        self.assertIn('"kind": "error"', self.path.read_text())
 
 
 if __name__ == "__main__":

@@ -23,6 +23,10 @@ Clue rules are how you learn to write better clues. Compare the clues every pers
 missed with the clues every persona solved. If a difference in wording explains it,
 make one of your changes an add_rule saying what to do, or a drop_rule for a rule
 that is causing misses. Quote the clues as evidence.
+Each clue has a "diagnosis" and an "observed_difficulty" measured from play. Trust these over
+the "difficulty" label. Fix a "possible clue problem" with a clearer clue rule, not by changing
+difficulty. Treat "possibly too easy" as a difficulty problem. "mentions" is how many of the day's articles
+contain the answer: a low number means it is less familiar.
 "past_tests" compares your earlier changes with the old strategy on the same news. Do not repeat
 a combination that was rolled back. Each result comes from few puzzles, so treat it
 as a hint, not proof.
@@ -55,6 +59,35 @@ def combine(scores: list[dict]) -> dict:
             "loss": mean(s["loss"] for s in scores)}
 
 
+def diagnose(topic: str, results: dict, visibility: str = "") -> dict:
+    """Difficulty seen in play, and whether a miss points at the clue or the difficulty."""
+    solved = {name: r != "not attempted" and r["solved"] for name, r in results.items()}
+    tried = [name for name, r in results.items() if r != "not attempted"]
+    count = sum(solved.values())
+    rate = round(count / len(tried), 2) if tried else None
+    observed = ("unknown" if rate is None else
+                "easy" if rate == 1 else "medium" if rate > 0.5 else "hard")
+    readers = [name for name, (own, _) in PERSONAS.items() if own == topic and name in tried]
+    if readers and not any(solved[name] for name in readers):
+        note = "possible clue problem: the reader of the full article missed it"
+    elif tried and count == len(results):
+        note = "every persona solved it: possibly too easy"
+    elif readers and count == len(readers):
+        note = "needs the article: only its reader solved it"
+    else:
+        note = "no clear signal"
+    wrong = [r for r in results.values() if r != "not attempted" and not r["solved"]]
+    guesses = {r.get("guess") for r in wrong if r.get("guess")}
+    if note.startswith("possible clue problem"):
+        if len(guesses) > 1:
+            note += "; different wrong guesses, so it may be ambiguous"
+        elif wrong and not guesses:
+            note += "; no guess at all, so it may lack context"
+    elif note.startswith("every persona") and visibility == "headline":
+        note += "; the headline may give it away"
+    return {"solve_rate": rate, "observed_difficulty": observed, "diagnosis": note}
+
+
 def feedback(puzzle: dict, chosen: list[dict]) -> list[dict]:
     """Per-word results. Answers are deliberately left out."""
     extra = {c["answer"]: c for c in chosen}
@@ -68,11 +101,14 @@ def feedback(puzzle: dict, chosen: list[dict]) -> list[dict]:
                     right = attempt["guess"] == word["answer"]
                     results[play["persona"]] = {
                         "order": order, "solved": right,
+                        "confidence": attempt.get("confidence"),
                         "guess": "(correct)" if right else attempt["guess"]}
             results.setdefault(play["persona"], "not attempted")
         rows.append({"clue": word["clue"], "topic": word["topic"],
                      "length": len(word["answer"]), "difficulty": info["difficulty"],
-                     "visibility": info["visibility"], "results": results})
+                     "visibility": info["visibility"], "results": results,
+                     "mentions": info.get("mentions"),
+                     **diagnose(word["topic"], results, info["visibility"])})
     return rows
 
 
@@ -111,6 +147,30 @@ def rule_changes(score: dict) -> list[dict]:
     elif high:
         changes.append({"param": "topic_mix", "from": PERSONAS[high[0]][0], "to": "other",
                         "reason": f"{high[0]} is above target", "evidence": str(score["solved"])})
+    return changes
+
+
+def diagnosis_changes(rows: list[dict]) -> list[dict]:
+    """Changes that follow from why words were missed, not just how many."""
+    notes = [(r.get("diagnosis", ""), r) for r in rows]
+    unclear = [r for n, r in notes if n.startswith("possible clue problem")]
+    obscure = [r for r in unclear if (r.get("mentions") or 9) <= 1]
+    given = [r for n, r in notes if "headline may give it away" in n]
+    changes = []
+    if len(obscure) >= 2:
+        changes.append({"param": "add_rule",
+                        "text": "Choose widely known answers; skip people named only once.",
+                        "reason": "unfamiliar answers were missed by their own readers",
+                        "evidence": " | ".join(r["clue"] for r in obscure[:2])})
+    elif len(unclear) >= 2:
+        changes.append({"param": "add_rule",
+                        "text": "Add enough detail that only one answer fits: name the show, team or event.",
+                        "reason": "readers of the full article missed these",
+                        "evidence": " | ".join(r["clue"] for r in unclear[:2])})
+    if len(given) >= 2:
+        changes.append({"param": "headline_words", "delta": -1,
+                        "reason": "headlines gave answers away",
+                        "evidence": " | ".join(r["clue"] for r in given[:2])})
     return changes
 
 
@@ -189,9 +249,13 @@ def reflect(strategy: dict, score: dict, rows: list[dict],
             new, applied = apply(strategy, applied[:-1])
         return new, applied
 
-    new, applied = untried(reply.get("changes"))
-    source = "model"
+    proposed = reply.get("changes")
+    proposed = proposed if isinstance(proposed, list) else []
+    diagnosed = diagnosis_changes(rows)
+    new, applied = untried(proposed + diagnosed)  # apply() keeps one per parameter
+    source = "model" if any(c in proposed for c in applied) else "diagnosis"
     if not applied:
+        log.info("model proposed %d change(s), none usable", len(proposed))
         new, applied = untried(rule_changes(score))
         source = "rules"
     log.info("reflection: %d change(s) from %s", len(applied), source)

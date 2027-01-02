@@ -1,0 +1,272 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-31",
+  "grid": [
+    "#BRENT##O",
+    "#U######X",
+    "#RICH###F",
+    "#N######O",
+    "#H#MILLER",
+    "BALI####D",
+    "#M#N#####",
+    "###G#####",
+    "###SOLAR#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "BRENT",
+      "clue": "What is the international oil benchmark whose price rose by over 6% following US reports on Iran?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+        "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "BURNHAM",
+      "clue": "What is the surname of the politician who put tackling the cost of living crisis at the heart of his 2027 plans in his first new year message as prime minister?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+        "url": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "OXFORD",
+      "clue": "At which university is Breakthrough Listen director and astrophysicist Andrew Siemion based?",
+      "topic": "other",
+      "source": {
+        "title": "Scientists taking ingenious steps in search for aliens",
+        "url": "https://www.theguardian.com/science/2026/dec/31/scientists-taking-ingenious-steps-in-search-for-aliens",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "RICH",
+      "clue": "What is the surname of the writer who created the movie Artificial after seeing a ChatGPT prototype?",
+      "topic": "entertainment",
+      "source": {
+        "title": "\u2018Our deep soul need for intimacy gets buried by AI rubble\u2019: Andrew Garfield on cults, daddies and doomsday",
+        "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "MILLER",
+      "clue": "What is the surname of the heavyweight boxer whose hairpiece was knocked loose by Kingsley Ibeh?",
+      "topic": "sports",
+      "source": {
+        "title": "The best, worst and weirdest of American sports in 2026",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/best-worst-us-sports-media-2026-year-in-review-awards",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "MINGS",
+      "clue": "What is the surname of the Aston Villa player whose red card against Liverpool sparked an appeal?",
+      "topic": "sports",
+      "source": {
+        "title": "Aston Villa launch appeal against Tyrone Mings\u2019 red card in Liverpool game",
+        "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "BALI",
+      "clue": "On which Indonesian island did media rights agencies make presentations to national cricket boards in November?",
+      "topic": "sports",
+      "source": {
+        "title": "English cricket warned to expect major finance hit after slump in Indian media rights",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/cricket-finances-indian-media-rights-slump-ecb-icc",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "SOLAR",
+      "clue": "What renewable technology helped Spain keep electricity prices low during the energy crisis?",
+      "topic": "other",
+      "source": {
+        "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
+        "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BRENT",
+          "confidence": 0.9
+        },
+        {
+          "word": "1D",
+          "guess": "BURNHAM",
+          "confidence": 0.9
+        },
+        {
+          "word": "2D",
+          "guess": "OXFORD",
+          "confidence": 0.6
+        },
+        {
+          "word": "3A",
+          "guess": "ROSE",
+          "confidence": 0.4
+        },
+        {
+          "word": "4A",
+          "guess": "MILLER",
+          "confidence": 0.9
+        },
+        {
+          "word": "4D",
+          "guess": "MINGS",
+          "confidence": 1.0
+        },
+        {
+          "word": "5A",
+          "guess": "BALI",
+          "confidence": 1.0
+        },
+        {
+          "word": "6A",
+          "guess": "SOLAR",
+          "confidence": 1.0
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BRENT",
+          "confidence": 0.9
+        },
+        {
+          "word": "1D",
+          "guess": "BURNHAM",
+          "confidence": 0.9
+        },
+        {
+          "word": "2D",
+          "guess": "OXFORD",
+          "confidence": 0.4
+        },
+        {
+          "word": "3A",
+          "guess": "RICH",
+          "confidence": 0.9
+        },
+        {
+          "word": "4A",
+          "guess": "MINGS",
+          "confidence": 0.8
+        },
+        {
+          "word": "4D",
+          "guess": "MINGS",
+          "confidence": 0.9
+        },
+        {
+          "word": "5A",
+          "guess": "BALI",
+          "confidence": 0.6
+        },
+        {
+          "word": "6A",
+          "guess": "SOLAR",
+          "confidence": 1.0
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BRENT",
+          "confidence": 1.0
+        },
+        {
+          "word": "1D",
+          "guess": "BURNHAM",
+          "confidence": 1.0
+        },
+        {
+          "word": "4D",
+          "guess": "MINGS",
+          "confidence": 1.0
+        },
+        {
+          "word": "6A",
+          "guess": "SOLAR",
+          "confidence": 1.0
+        },
+        {
+          "word": "2D",
+          "guess": "OXFORD",
+          "confidence": 0.4
+        },
+        {
+          "word": "3A",
+          "guess": "ROSE",
+          "confidence": 0.3
+        },
+        {
+          "word": "4A",
+          "guess": "MURRAY",
+          "confidence": 0.8
+        },
+        {
+          "word": "5A",
+          "guess": "BALI",
+          "confidence": 0.6
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

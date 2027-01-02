@@ -2,52 +2,94 @@
   "puzzle_id": "round-1",
   "news_date": "2026-12-22",
   "grid": [
-    "#########",
-    "###STOKES",
-    "#B######L",
-    "#A##S#L#Y",
-    "#R#FARAGE",
-    "#R##V#P##",
-    "BYRNE#I##",
-    "####L#D##",
-    "##MOLE###"
+    "###PANAMA",
+    "D#B#H#R#D",
+    "U#A#M#I#R",
+    "BYRNE#S#I",
+    "L#R#D#T#A",
+    "I#Y###O#N",
+    "N#####T##",
+    "######L##",
+    "###DINERS"
   ],
   "words": [
     {
       "id": "1A",
       "direction": "across",
-      "row": 2,
+      "row": 1,
       "col": 4,
-      "answer": "STOKES",
-      "clue": "What is the surname of the England cricketer who has decamped to Adelaide to play in the Big Bash League?",
-      "topic": "sports",
+      "answer": "PANAMA",
+      "clue": "On the Pacific coast of which country were olive ridley sea turtle eggs found to contain microplastics?",
+      "topic": "other",
       "source": {
-        "title": "England feel different with Stokes in Australian crowds rather than on South African pitches",
-        "url": "https://www.theguardian.com/sport/2026/dec/22/england-feel-different-ben-stokes-joe-root-cricket-south-africa",
+        "title": "Vulnerable sea turtle species at risk from microplastics in their eggs",
+        "url": "https://www.theguardian.com/environment/2026/dec/22/sea-turtles-olive-ridley-at-risk-microplastics-eggs",
         "published_date": "2026-12-22"
       }
     },
     {
       "id": "2D",
       "direction": "down",
-      "row": 2,
-      "col": 9,
-      "answer": "SLYE",
-      "clue": "What is the surname of the UK grid operator chief executive who was forced to resign abruptly?",
-      "topic": "other",
+      "row": 1,
+      "col": 5,
+      "answer": "AHMED",
+      "clue": "What is the surname of the creator behind the hit comedy show Bait?",
+      "topic": "entertainment",
       "source": {
-        "title": "UK grid operator says it may need more cash as balancing costs rise",
-        "url": "https://www.theguardian.com/environment/2026/dec/22/uk-grid-operator-says-it-may-need-more-cash-as-balancing-costs-rise",
+        "title": "\u2018I taught Patrick Stewart the word bloodclaat!\u2019 Riz Ahmed on his wickedly funny hit show ",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/riz-ahmed-interview-bait-patrick-stewart",
         "published_date": "2026-12-22"
       }
     },
     {
       "id": "3D",
       "direction": "down",
-      "row": 3,
-      "col": 2,
+      "row": 1,
+      "col": 7,
+      "answer": "ARISTOTLE",
+      "clue": "Which ancient philosopher taught Alexander the Great at the royal gymnasium in northern Greece?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Huge mosaic found at \u2018world\u2019s first university\u2019 where Aristotle taught Alexander the Great",
+        "url": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "ADRIAN",
+      "clue": "What is the first name of Sue Townsend's iconic fictional diarist brought to television by David Nicholls?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Secret Diary of Adrian Mole Aged 13 \u00be review \u2013 maybe this TV version should never have happened ",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/the-secret-diary-of-adrian-mole-aged-13-review-bbc",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "DUBLIN",
+      "clue": "In which city did Rhys Carr\u00e9 score a brilliant 30-metre solo try for Wales against Ireland?",
+      "topic": "sports",
+      "source": {
+        "title": "The Breakdown | Twickenham magic, Wales\u2019s heroics, Red Roses beaten: rugby union\u2019s 15 defining moments of 2026",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/rugby-union-15-defining-moments-2026-england-france-ireland-italy-wales-new-zealand-south-africa-prem-champions-cup",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
       "answer": "BARRY",
-      "clue": "What is the surname of Thomas Tuchel's assistant who is in talks to manage Ipswich?",
+      "clue": "What is the surname of Thomas Tuchel's England assistant who is in talks to manage Ipswich?",
       "topic": "sports",
       "source": {
         "title": "England assistant Anthony Barry in talks to become Ipswich manager",
@@ -56,54 +98,12 @@
       }
     },
     {
-      "id": "4D",
-      "direction": "down",
-      "row": 4,
-      "col": 5,
-      "answer": "SAVELL",
-      "clue": "What is the surname of the actor who plays teenage diarist Adrian Mole in the BBC adaptation?",
-      "topic": "entertainment",
-      "source": {
-        "title": "TV tonight: Oliver Savell is fantastic as teenage diarist Adrian Mole ",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/tv-tonight-oliver-savell-is-fantastic-as-teenage-diarist-adrian-mole",
-        "published_date": "2026-12-22"
-      }
-    },
-    {
-      "id": "5D",
-      "direction": "down",
-      "row": 4,
-      "col": 7,
-      "answer": "LAPID",
-      "clue": "What is the surname of Israel\u2019s foreign minister who described Palestinian suffering in Gaza as a human tragedy?",
-      "topic": "current_affairs",
-      "source": {
-        "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
-        "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
-        "published_date": "2026-12-22"
-      }
-    },
-    {
-      "id": "6A",
-      "direction": "across",
-      "row": 5,
-      "col": 4,
-      "answer": "FARAGE",
-      "clue": "What is the surname of the politician who appears in Reform UK's unapologetically Christian Christmas advert?",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Reform UK Christmas advert filmed in village church despite diocese warning against it",
-        "url": "https://www.theguardian.com/politics/2026/dec/22/peterborough-diocese-reform-uk-christmas-advert-church",
-        "published_date": "2026-12-22"
-      }
-    },
-    {
       "id": "7A",
       "direction": "across",
-      "row": 7,
+      "row": 4,
       "col": 1,
       "answer": "BYRNE",
-      "clue": "What is the surname of the business select committee chair who called Royal Mail bosses in for questioning?",
+      "clue": "What is the surname of the business select committee chair who summoned Royal Mail bosses over late deliveries?",
       "topic": "current_affairs",
       "source": {
         "title": "MPs call in Royal Mail bosses to address \u2018national scandal\u2019 of very late deliveries",
@@ -115,13 +115,13 @@
       "id": "8A",
       "direction": "across",
       "row": 9,
-      "col": 3,
-      "answer": "MOLE",
-      "clue": "What is the surname of Sue Townsend\u2019s fictional 13-and-three-quarter-year-old diarist from Leicester?",
-      "topic": "entertainment",
+      "col": 4,
+      "answer": "DINERS",
+      "clue": "What kind of low-cost community eateries have the Greens proposed to help with the cost of living?",
+      "topic": "current_affairs",
       "source": {
-        "title": "The Secret Diary of Adrian Mole Aged 13 \u00be review \u2013 maybe this TV version should never have happened ",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/the-secret-diary-of-adrian-mole-aged-13-review-bbc",
+        "title": "Greens propose UK network of community diners to tackle cost of living and loneliness",
+        "url": "https://www.theguardian.com/politics/2026/dec/22/greens-community-diners-cost-of-living-loneliness",
         "published_date": "2026-12-22"
       }
     }
@@ -132,117 +132,141 @@
       "attempts": [
         {
           "word": "1A",
-          "guess": "STOKES"
-        },
-        {
-          "word": "3D",
-          "guess": "BARRY"
-        },
-        {
-          "word": "4D",
-          "guess": "SAVELL"
-        },
-        {
-          "word": "8A",
-          "guess": "MOLE"
+          "guess": "MEXICO",
+          "confidence": 0.8
         },
         {
           "word": "2D",
-          "guess": ""
+          "guess": "AHMED",
+          "confidence": 0.9
+        },
+        {
+          "word": "3D",
+          "guess": "ARISTOTLE",
+          "confidence": 1.0
+        },
+        {
+          "word": "4D",
+          "guess": "ADRIAN",
+          "confidence": 1.0
         },
         {
           "word": "5D",
-          "guess": ""
+          "guess": "DUBLIN",
+          "confidence": 1.0
         },
         {
-          "word": "6A",
-          "guess": "FARAGE"
+          "word": "6D",
+          "guess": "BARRY",
+          "confidence": 1.0
         },
         {
           "word": "7A",
-          "guess": "BYRNE"
+          "guess": "BYRNE",
+          "confidence": 0.8
+        },
+        {
+          "word": "8A",
+          "guess": "DINERS",
+          "confidence": 0.9
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 7
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
           "word": "1A",
-          "guess": "STOKES"
+          "guess": "MEXICO",
+          "confidence": 0.9
         },
         {
           "word": "2D",
-          "guess": "WEST"
+          "guess": "AHMED",
+          "confidence": 1.0
         },
         {
           "word": "3D",
-          "guess": "BARRY"
+          "guess": "ARISTOTLE",
+          "confidence": 1.0
         },
         {
           "word": "4D",
-          "guess": "SAVELL"
+          "guess": "ADRIAN",
+          "confidence": 1.0
         },
         {
           "word": "5D",
-          "guess": "COHEN"
+          "guess": "DUBLIN",
+          "confidence": 0.8
         },
         {
-          "word": "6A",
-          "guess": "FARAGE"
+          "word": "6D",
+          "guess": "BARRY",
+          "confidence": 1.0
         },
         {
           "word": "7A",
-          "guess": "BYRNE"
+          "guess": "BYRNE",
+          "confidence": 0.8
         },
         {
           "word": "8A",
-          "guess": "MOLE"
+          "guess": "DINERS",
+          "confidence": 0.9
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 7
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "STOKES"
-        },
-        {
-          "word": "2D",
-          "guess": ""
-        },
-        {
           "word": "3D",
-          "guess": "BARRY"
+          "guess": "ARISTOTLE",
+          "confidence": 1.0
         },
         {
           "word": "4D",
-          "guess": "SAVELL"
-        },
-        {
-          "word": "5D",
-          "guess": "LAPID"
-        },
-        {
-          "word": "6A",
-          "guess": "FARAGE"
+          "guess": "ADRIAN",
+          "confidence": 1.0
         },
         {
           "word": "7A",
-          "guess": "BYRNE"
+          "guess": "BYRNE",
+          "confidence": 1.0
+        },
+        {
+          "word": "6D",
+          "guess": "BARRY",
+          "confidence": 1.0
         },
         {
           "word": "8A",
-          "guess": "MOLE"
+          "guess": "DINERS",
+          "confidence": 0.9
+        },
+        {
+          "word": "1A",
+          "guess": "PANAMA",
+          "confidence": 0.7
+        },
+        {
+          "word": "2D",
+          "guess": "AHMED",
+          "confidence": 0.9
+        },
+        {
+          "word": "5D",
+          "guess": "DUBLIN",
+          "confidence": 0.6
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 8
     }
   ]
 }

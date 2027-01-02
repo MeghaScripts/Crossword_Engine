@@ -2,108 +2,24 @@
   "puzzle_id": "round-3",
   "news_date": "2026-12-24",
   "grid": [
-    "#P######B",
-    "#A####A#E",
-    "#TOMASSON",
-    "#E##N#H##",
-    "#L##N#L##",
-    "###H##E##",
-    "#HEALEY##",
-    "###R#####",
-    "MARTA####"
+    "######H##",
+    "SCIENCE##",
+    "##N###A#F",
+    "##D#A#L#T",
+    "##I#LEEDS",
+    "#HART#Y#E",
+    "####R####",
+    "####I####",
+    "###DARREN"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 2,
-      "answer": "PATEL",
-      "clue": "Who is the new AIFF president facing millions in unpaid friendlies debt?",
-      "topic": "sports",
-      "source": {
-        "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
-        "url": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "2D",
-      "direction": "down",
-      "row": 1,
-      "col": 9,
-      "answer": "BEN",
-      "clue": "What is the first name of the adviser to David Lammy who discussed potential changes to the Commonwealth?",
-      "topic": "current_affairs",
-      "source": {
-        "title": "If the Commonwealth must change to survive, what could it become?",
-        "url": "https://www.theguardian.com/world/2026/dec/24/if-the-commonwealth-must-change-to-survive-what-could-it-become",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "3D",
-      "direction": "down",
-      "row": 2,
       "col": 7,
-      "answer": "ASHLEY",
-      "clue": "What is the first name of the founder of Frasers Group who owns Harvey Nichols?",
-      "topic": "current_affairs",
-      "source": {
-        "title": "\u2018Collective independence\u2019: how one UK department store has bucked the trend to thrive",
-        "url": "https://www.theguardian.com/business/2026/dec/24/jarrolds-norwich-department-store-thriving",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "4A",
-      "direction": "across",
-      "row": 3,
-      "col": 2,
-      "answer": "TOMASSON",
-      "clue": "Who was appointed Norwich head coach for the remainder of the season?",
-      "topic": "sports",
-      "source": {
-        "title": "Norwich appoint Tomasson until end of season after Clement\u2019s cancer diagnosis",
-        "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "5D",
-      "direction": "down",
-      "row": 3,
-      "col": 5,
-      "answer": "ANN",
-      "clue": "What is the first name of the Reform politician whose alleged murderer was charged with acts of terrorism?",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Nigel Farage to be given taxpayer-funded armed security",
-        "url": "https://www.theguardian.com/politics/2026/dec/24/nigel-farage-tax-payer-funded-armed-security",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "6D",
-      "direction": "down",
-      "row": 6,
-      "col": 4,
-      "answer": "HART",
-      "clue": "Who is the host of Celebrity Parlour Games returning after an illness?",
-      "topic": "entertainment",
-      "source": {
-        "title": "Celebrity Parlour Games review \u2013 Miranda Hart is back \u2026 with half an hour of absolute nonsense",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/celebrity-parlour-games-review-miranda-hart-bbc",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "7A",
-      "direction": "across",
-      "row": 7,
-      "col": 2,
       "answer": "HEALEY",
-      "clue": "What is the surname of the chancellor who announced exemptions for brownfield housing sites from biodiversity rules?",
+      "clue": "What is the surname of the chancellor who announced exemptions for brownfield housing sites from nature rules?",
       "topic": "other",
       "source": {
         "title": "Labour faces legal challenge after exempting most brownfield sites from biodiversity rules",
@@ -112,16 +28,100 @@
       }
     },
     {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "SCIENCE",
+      "clue": "In which journal were the findings published regarding AI chatbots abandoning medical advice when pushed back by patients?",
+      "topic": "other",
+      "source": {
+        "title": "Fear among doctors after AI found to abandon medical advice as patients push back ",
+        "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "INDIA",
+      "clue": "Which country hosted Brazil in an October football match before facing financial disputes with the visitors?",
+      "topic": "sports",
+      "source": {
+        "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
+        "url": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "FTSE",
+      "clue": "Which major UK share index rose towards its record high on Christmas Eve due to a Santa rally?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "What is a Santa rally and why does it happen?",
+        "url": "https://www.theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "ALTRIA",
+      "clue": "Which Marlboro cigarette company combined with Japan Tobacco to make a \u00a330.2bn takeover bid for Imperial Brands?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Look through the boardroom fug: Imperial Brands has capitulated too cheaply | Nils Pratley",
+        "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/24/imperial-brands-capitulated-too-cheaply-altria-japan-tobacco",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "LEEDS",
+      "clue": "Which football club shares a battle for Champions League qualification places with Aston Villa?",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League: 10 things to look out for this weekend",
+        "url": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "HART",
+      "clue": "What is the surname of the host of the television programme Celebrity Parlour Games?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Celebrity Parlour Games review \u2013 Miranda Hart is back \u2026 with half an hour of absolute nonsense",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/celebrity-parlour-games-review-miranda-hart-bbc",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
       "id": "8A",
       "direction": "across",
       "row": 9,
-      "col": 1,
-      "answer": "MARTA",
-      "clue": "What was the first name of the film director who died at the age of 95?",
+      "col": 4,
+      "answer": "DARREN",
+      "clue": "What is the first name of the creator of Sex and the City who also created the hit series Emily in Paris?",
       "topic": "entertainment",
       "source": {
-        "title": "M\u00e1rta M\u00e9sz\u00e1ros obituary",
-        "url": "https://www.theguardian.com/film/2026/dec/24/marta-meszaros-obituary",
+        "title": "Emily in Paris final season review \u2013 watching this is an absolute chore",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/emily-in-paris-review-netflix",
         "published_date": "2026-12-24"
       }
     }
@@ -132,113 +132,137 @@
       "attempts": [
         {
           "word": "1D",
-          "guess": "PATEL"
+          "guess": "REEVES",
+          "confidence": 0.8
         },
         {
-          "word": "2D",
-          "guess": "DAN"
+          "word": "2A",
+          "guess": "LANCET",
+          "confidence": 0.7
         },
         {
           "word": "3D",
-          "guess": "MIKEAS"
+          "guess": "INDIA",
+          "confidence": 0.9
         },
         {
-          "word": "4A",
-          "guess": "TOMASSON"
+          "word": "4D",
+          "guess": "FTSE",
+          "confidence": 0.9
         },
         {
           "word": "5D",
-          "guess": "NIG"
+          "guess": "PHILIP",
+          "confidence": 0.6
         },
         {
-          "word": "6D",
-          "guess": "HART"
+          "word": "6A",
+          "guess": "LEEDS",
+          "confidence": 0.9
         },
         {
           "word": "7A",
-          "guess": "STARMER"
+          "guess": "HART",
+          "confidence": 0.9
         },
         {
           "word": "8A",
-          "guess": "MARTA"
+          "guess": "DARREN",
+          "confidence": 0.8
         }
       ],
       "gave_up": false,
-      "words_solved": 4
+      "words_solved": 5
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
           "word": "1D",
-          "guess": "INDIA"
+          "guess": "REEVES",
+          "confidence": 0.9
         },
         {
-          "word": "2D",
-          "guess": "DAN"
+          "word": "2A",
+          "guess": "LANCET",
+          "confidence": 0.7
         },
         {
           "word": "3D",
-          "guess": "MIKEAS"
+          "guess": "INDIA",
+          "confidence": 0.8
         },
         {
-          "word": "4A",
-          "guess": "TOMASSON"
-        },
-        {
-          "word": "6D",
-          "guess": "MIRANDA"
-        },
-        {
-          "word": "8A",
-          "guess": "MARTA"
+          "word": "4D",
+          "guess": "FTSE",
+          "confidence": 0.9
         },
         {
           "word": "5D",
-          "guess": "ASA"
+          "guess": "PHILIP",
+          "confidence": 0.8
+        },
+        {
+          "word": "6A",
+          "guess": "SPURS",
+          "confidence": 0.7
         },
         {
           "word": "7A",
-          "guess": "REEVES"
+          "guess": "HART",
+          "confidence": 1.0
+        },
+        {
+          "word": "8A",
+          "guess": "DARREN",
+          "confidence": 1.0
         }
       ],
       "gave_up": false,
-      "words_solved": 2
+      "words_solved": 4
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
           "word": "1D",
-          "guess": "CHAUB"
+          "guess": "REEVES",
+          "confidence": 0.6
         },
         {
-          "word": "2D",
-          "guess": "BEN"
+          "word": "2A",
+          "guess": "LANCET",
+          "confidence": 0.4
         },
         {
           "word": "3D",
-          "guess": "MIKE"
+          "guess": "INDIA",
+          "confidence": 0.8
         },
         {
-          "word": "4A",
-          "guess": "TOMASSON"
+          "word": "4D",
+          "guess": "FTSE",
+          "confidence": 0.9
         },
         {
           "word": "5D",
-          "guess": "ANN"
+          "guess": "ALTRIA",
+          "confidence": 0.9
         },
         {
-          "word": "6D",
-          "guess": "HART"
+          "word": "6A",
+          "guess": "SPURS",
+          "confidence": 0.8
         },
         {
           "word": "7A",
-          "guess": "RAYNER"
+          "guess": "HART",
+          "confidence": 1.0
         },
         {
           "word": "8A",
-          "guess": "MARTA"
+          "guess": "DARREN",
+          "confidence": 0.9
         }
       ],
       "gave_up": false,

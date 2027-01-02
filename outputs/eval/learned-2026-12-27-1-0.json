@@ -1,0 +1,272 @@
+{
+  "puzzle_id": "eval-learned-2026-12-27-1",
+  "news_date": "2026-12-27",
+  "grid": [
+    "####FRANK",
+    "#######E#",
+    "##F#B##T#",
+    "#PARIS#A#",
+    "##R#S##N#",
+    "##R#H##Y#",
+    "JOE#OURA#",
+    "I#L#P##H#",
+    "M#L####U#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "FRANK",
+      "clue": "What is the surname of the manager whose Crystal Palace side claimed a late draw against Arsenal at the Emirates?",
+      "topic": "sports",
+      "source": {
+        "title": "Mikel Arteta says Arsenal \u2018need to look in the mirror\u2019 after Crystal Palace draw",
+        "url": "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "NETANYAHU",
+      "clue": "Which former Israeli leader urged his supporters to stage protests until the new government falls?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Eisenkot promises \u2018firm action\u2019 after more violent protests by Netanyahu supporters",
+        "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "FARRELL",
+      "clue": "What is the surname of the famous actor who had recently appeared on an Irish daily magazine program?",
+      "topic": "other",
+      "source": {
+        "title": "I walked crotch-first into a bollard. That wasn\u2019t the worst part",
+        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/28/walking-crotch-first-into-a-bollard-wasnt-the-worst-part",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "BISHOP",
+      "clue": "What was the name of the dutiful android played by Lance Henriksen in James Cameron\u2019s Aliens?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Lance Henriksen obituary",
+        "url": "https://www.theguardian.com/film/2026/dec/27/lance-henriksen-obituary",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "PARIS",
+      "clue": "Which European capital is the setting for the opening scenes of A Tale of Two Cities?",
+      "topic": "entertainment",
+      "source": {
+        "title": "A Tale of Two Cities review \u2013 there are no best of times in this dire Dickens adaptation",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/a-tale-of-two-cities-review-bbc-kit-harrington-dickens-adaptation",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "JOE",
+      "clue": "What is the first name of the England batter who scored 46 runs in the second Test?",
+      "topic": "sports",
+      "source": {
+        "title": "Gus Atkinson rescues England with bat in second Test before South Africa dig in ",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/south-africa-england-second-test-day-two-match-report-cricket",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 7,
+      "col": 1,
+      "answer": "JIM",
+      "clue": "What is the first name of the presenter delivering the Royal Institution Christmas Lectures on time?",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Mirren Mack and Kit Harington star in a fiery, thrilling Dickens adaptation",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/tv-tonight-mirren-mack-and-kit-harington-star-in-a-fiery-thrilling-dickens-adaptation",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "OURA",
+      "clue": "What is the brand name of the smart ring that released a new model 40% smaller than before?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MacBook Neo and Oura Ring 5: standout gadgets of 2026, as tested by our consumer tech editor",
+        "url": "https://www.theguardian.com/technology/2026/dec/27/best-gadgets-2026-apple-macbook-neo-oura-ring-5",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "FRANK",
+          "confidence": 0.95
+        },
+        {
+          "word": "2D",
+          "guess": "NETANYAHU",
+          "confidence": 0.9
+        },
+        {
+          "word": "3D",
+          "guess": "UNKNOWN",
+          "confidence": 0
+        },
+        {
+          "word": "4D",
+          "guess": "BISHOP",
+          "confidence": 0.9
+        },
+        {
+          "word": "5A",
+          "guess": "PARIS",
+          "confidence": 0.95
+        },
+        {
+          "word": "6A",
+          "guess": "JOE",
+          "confidence": 0.95
+        },
+        {
+          "word": "6D",
+          "guess": "JOE",
+          "confidence": 0.6
+        },
+        {
+          "word": "7A",
+          "guess": "OURA",
+          "confidence": 0.9
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GLASNER",
+          "confidence": 0.9
+        },
+        {
+          "word": "2D",
+          "guess": "NETANYAHU",
+          "confidence": 0.9
+        },
+        {
+          "word": "3D",
+          "guess": "SKENES",
+          "confidence": 0.9
+        },
+        {
+          "word": "4D",
+          "guess": "BISHOP",
+          "confidence": 1.0
+        },
+        {
+          "word": "5A",
+          "guess": "PARIS",
+          "confidence": 1.0
+        },
+        {
+          "word": "6A",
+          "guess": "GUS",
+          "confidence": 1.0
+        },
+        {
+          "word": "6D",
+          "guess": "JIM",
+          "confidence": 1.0
+        },
+        {
+          "word": "7A",
+          "guess": "OURA",
+          "confidence": 1.0
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GLASNER",
+          "confidence": 0.9
+        },
+        {
+          "word": "2D",
+          "guess": "NETANYAHU",
+          "confidence": 1.0
+        },
+        {
+          "word": "3D",
+          "guess": "HARINGT",
+          "confidence": 0.6
+        },
+        {
+          "word": "4D",
+          "guess": "BISHOP",
+          "confidence": 0.9
+        },
+        {
+          "word": "5A",
+          "guess": "PARIS",
+          "confidence": 1.0
+        },
+        {
+          "word": "6A",
+          "guess": "GUS",
+          "confidence": 1.0
+        },
+        {
+          "word": "6D",
+          "guess": "GUS",
+          "confidence": 0.4
+        },
+        {
+          "word": "7A",
+          "guess": "OURA",
+          "confidence": 1.0
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

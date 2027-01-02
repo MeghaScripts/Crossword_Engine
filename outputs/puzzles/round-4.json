@@ -2,15 +2,15 @@
   "puzzle_id": "round-4",
   "news_date": "2026-12-25",
   "grid": [
-    "##M#RAMS#",
-    "W#A##C###",
-    "H#N##H###",
-    "AINTREE##",
-    "M####S###",
-    "##BABOO##",
-    "##Y##N###",
-    "##R######",
-    "SUDAN####"
+    "##D#####I",
+    "CURTIS##R",
+    "H#O##T##A",
+    "E#N#QUEEN",
+    "L#E##B###",
+    "S####BEES",
+    "E#######A",
+    "A#######L",
+    "########E"
   ],
   "words": [
     {
@@ -18,92 +18,8 @@
       "direction": "down",
       "row": 1,
       "col": 3,
-      "answer": "MANN",
-      "clue": "What is the surname of the feted author of Death in Venice featured in Fatherland?",
-      "topic": "entertainment",
-      "source": {
-        "title": "Fatherland to Obsession: the seven best films to watch on TV this week",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/the-seven-best-films-to-watch-on-tv-this-week",
-        "published_date": "2026-12-25"
-      }
-    },
-    {
-      "id": "2A",
-      "direction": "across",
-      "row": 1,
-      "col": 5,
-      "answer": "RAMS",
-      "clue": "Which NFL team plays the Seahawks in Seattle late on Christmas Day?",
-      "topic": "sports",
-      "source": {
-        "title": "NFL playoff race: Rams put their season on the line in Seattle on Christmas Day",
-        "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-playoff-race-rams-seahawks-broncos-chiefs-dolphins",
-        "published_date": "2026-12-25"
-      }
-    },
-    {
-      "id": "3D",
-      "direction": "down",
-      "row": 1,
-      "col": 6,
-      "answer": "ACHESON",
-      "clue": "What is the surname of the adviser at Utmost who discussed Italy\u2019s exit tax?",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Could an exit tax end Italy\u2019s position as a haven for the super-rich?",
-        "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
-        "published_date": "2026-12-25"
-      }
-    },
-    {
-      "id": "4D",
-      "direction": "down",
-      "row": 2,
-      "col": 1,
-      "answer": "WHAM",
-      "clue": "Which musical duo secured this year\u2019s UK Christmas No 1 with Last Christmas?",
-      "topic": "entertainment",
-      "source": {
-        "title": "Wham!\u2019s Last Christmas becomes UK Christmas No 1 for third time",
-        "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
-        "published_date": "2026-12-25"
-      }
-    },
-    {
-      "id": "5A",
-      "direction": "across",
-      "row": 4,
-      "col": 1,
-      "answer": "AINTREE",
-      "clue": "At which racecourse is Kingofthefrontier running in the Formby Novices\u2019 Hurdle?",
-      "topic": "sports",
-      "source": {
-        "title": "Lowly trainer aims for fairytale Christmas gift with Kingofthefrontier at Aintree",
-        "url": "https://www.theguardian.com/sport/2026/dec/25/lowly-trainer-john-dawson-fairytale-christmas-gift-kingofthefrontier-aintree-horse-racing",
-        "published_date": "2026-12-25"
-      }
-    },
-    {
-      "id": "6A",
-      "direction": "across",
-      "row": 6,
-      "col": 3,
-      "answer": "BABOO",
-      "clue": "What is the surname of the doctor who suggests shaking wine to concentrate volatile compounds?",
-      "topic": "current_affairs",
-      "source": {
-        "title": "OpenAI\u2019s rogue model must do better, just like me | Brief letters",
-        "url": "https://www.theguardian.com/technology/2026/dec/25/openais-rogue-model-must-do-better-just-like-me",
-        "published_date": "2026-12-25"
-      }
-    },
-    {
-      "id": "6D",
-      "direction": "down",
-      "row": 6,
-      "col": 3,
-      "answer": "BYRD",
-      "clue": "What is the surname of the researcher at Caddis Technologies who helped develop a floating UV drone?",
+      "answer": "DRONE",
+      "clue": "What autonomous floating machine uses UV light to destroy harmful lake algal blooms?",
       "topic": "other",
       "source": {
         "title": "Floating drones use UV light to clear US lakes of dangerous algae",
@@ -112,16 +28,100 @@
       }
     },
     {
-      "id": "7A",
-      "direction": "across",
-      "row": 9,
-      "col": 1,
-      "answer": "SUDAN",
-      "clue": "In which country did the pontiff decry the suffering of civilians in a seemingly endless war?",
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "IRAN",
+      "clue": "Which country's war sharply drove up inflation and UK property market interest rates?",
       "topic": "current_affairs",
       "source": {
-        "title": "Pope Leo laments \u2018darkness of wars\u2019 and warns of AI risks in Christmas message",
-        "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+        "title": "Why the UK property market\u2019s \u2018tale of two halves\u2019 is expected to continue in 2027",
+        "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "CURTIS",
+      "clue": "What is the surname of the writer who teamed up with Bill Nighy for the animal documentary Love Naturally?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Love Naturally review \u2013 Richard Curtis\u2019s animal documentary is tawdry and irritating",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/love-naturally-review-richard-curtis-bill-nighy-animal-documentary-bbc",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "CHELSEA",
+      "clue": "Which Premier League football club is located near Stamford Bridge where a famous foggy incident took place in 1937?",
+      "topic": "sports",
+      "source": {
+        "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
+        "url": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "STUBB",
+      "clue": "What is the surname of the president of Finland who spoke about a serious airspace violation?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+        "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "QUEEN",
+      "clue": "Which rock band's Bohemian Rhapsody achievement was surpassed by Wham!?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Wham!\u2019s Last Christmas becomes UK Christmas No 1 for third time",
+        "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "BEES",
+      "clue": "Which insects are on the brink of being granted rights as sentient beings by an Italian town?",
+      "topic": "other",
+      "source": {
+        "title": "Italian town votes on granting rights to bees as sentient beings in European first",
+        "url": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 9,
+      "answer": "SALE",
+      "clue": "What is the first word of the rugby club's name where Alex Sanderson serves as director of rugby?",
+      "topic": "sports",
+      "source": {
+        "title": "\u2018We don\u2019t mind being underdogs up north\u2019: Alex Sanderson smiling again as Sale Sharks bite back",
+        "url": "https://www.theguardian.com/sport/2026/dec/25/rugby-union-prem-sale-gloucester-alex-sanderson",
         "published_date": "2026-12-25"
       }
     }
@@ -132,117 +132,141 @@
       "attempts": [
         {
           "word": "1D",
-          "guess": "MANN"
+          "guess": "DRONE",
+          "confidence": 0.9
         },
         {
-          "word": "2A",
-          "guess": "RAMS"
+          "word": "2D",
+          "guess": "RUSS",
+          "confidence": 0.8
+        },
+        {
+          "word": "3A",
+          "guess": "CURTIS",
+          "confidence": 1.0
         },
         {
           "word": "3D",
-          "guess": "AMBROSI"
+          "guess": "CHELSEA",
+          "confidence": 1.0
         },
         {
           "word": "4D",
-          "guess": "WHAM"
+          "guess": "STUBB",
+          "confidence": 0.6
         },
         {
           "word": "5A",
-          "guess": "AINTREE"
+          "guess": "QUEEN",
+          "confidence": 1.0
         },
         {
           "word": "6A",
-          "guess": "BLANK"
+          "guess": "BEES",
+          "confidence": 1.0
         },
         {
-          "word": "6D",
-          "guess": "BARR"
-        },
-        {
-          "word": "7A",
-          "guess": "ITALY"
+          "word": "7D",
+          "guess": "SALE",
+          "confidence": 1.0
         }
       ],
-      "gave_up": true,
-      "words_solved": 4
+      "gave_up": false,
+      "words_solved": 7
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
           "word": "1D",
-          "guess": "MANN"
+          "guess": "DRONE",
+          "confidence": 0.9
         },
         {
-          "word": "2A",
-          "guess": "RAMS"
+          "word": "2D",
+          "guess": "RUSS",
+          "confidence": 0.7
+        },
+        {
+          "word": "3A",
+          "guess": "CURTIS",
+          "confidence": 1.0
         },
         {
           "word": "3D",
-          "guess": "AMANDLA"
+          "guess": "CHELSEA",
+          "confidence": 1.0
         },
         {
           "word": "4D",
-          "guess": "WHAM"
+          "guess": "STUBB",
+          "confidence": 0.6
         },
         {
           "word": "5A",
-          "guess": "AINTREE"
+          "guess": "QUEEN",
+          "confidence": 1.0
         },
         {
           "word": "6A",
-          "guess": "EMPTY"
+          "guess": "BEES",
+          "confidence": 1.0
         },
         {
-          "word": "6D",
-          "guess": "NONE"
-        },
-        {
-          "word": "7A",
-          "guess": "ITALY"
+          "word": "7D",
+          "guess": "SALE",
+          "confidence": 1.0
         }
       ],
       "gave_up": false,
-      "words_solved": 4
+      "words_solved": 7
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
           "word": "1D",
-          "guess": "MANN"
+          "guess": "DRONE",
+          "confidence": 0.9
         },
         {
-          "word": "2A",
-          "guess": "RAMS"
+          "word": "2D",
+          "guess": "IRAN",
+          "confidence": 1.0
+        },
+        {
+          "word": "3A",
+          "guess": "CURTIS",
+          "confidence": 1.0
         },
         {
           "word": "3D",
-          "guess": "ACHESON"
+          "guess": "CHELSEA",
+          "confidence": 1.0
         },
         {
           "word": "4D",
-          "guess": "WHAM"
+          "guess": "STUBB",
+          "confidence": 1.0
         },
         {
           "word": "5A",
-          "guess": "AINTREE"
+          "guess": "QUEEN",
+          "confidence": 0.9
         },
         {
           "word": "6A",
-          "guess": "BABOO"
+          "guess": "BEES",
+          "confidence": 1.0
         },
         {
-          "word": "6D",
-          "guess": "BART"
-        },
-        {
-          "word": "7A",
-          "guess": "SUDAN"
+          "word": "7D",
+          "guess": "SALE",
+          "confidence": 1.0
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 8
     }
   ]
 }

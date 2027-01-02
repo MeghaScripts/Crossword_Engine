@@ -1,0 +1,272 @@
+{
+  "puzzle_id": "round-5-best",
+  "news_date": "2026-12-26",
+  "grid": [
+    "#K###EGAN",
+    "#ELBA#E##",
+    "#T####S##",
+    "WAITROSE#",
+    "#M####E##",
+    "#I#SYDNEY",
+    "#N###O###",
+    "#E###K###",
+    "##LUQUE##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "KETAMINE",
+      "clue": "Which illegal substance caused Bristol to be named the capital of Europe for its presence in wastewater?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Drugs are a drain on Britain\u2019s economy. Politicians must tackle the issue head on ",
+        "url": "https://www.theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 6,
+      "answer": "EGAN",
+      "clue": "What is the surname of the Hull player who scored a controversial equalising goal against Liverpool?",
+      "topic": "sports",
+      "source": {
+        "title": "Liverpool\u2019s Iraola left fuming as Egan earns Hull point with controversial goal",
+        "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "GESSEN",
+      "clue": "What is the surname of the Pulitzer prize winner who interrogates a family assassination plot in a podcast season?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Chats with strangers, \u2018rise and grind\u2019 AI agents and a \u2018poop knife\u2019: 19 podcasts to get you through long summer drives",
+        "url": "https://www.theguardian.com/media/2026/dec/27/chats-with-strangers-rise-and-grind-ai-agents-and-a-poop-knife-19-podcasts-to-get-you-through-long-summer-drives",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "ELBA",
+      "clue": "What is the surname of the actor who presents the documentary The Trust about the King\u2019s Trust?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Trust review \u2013 longtime friends Idris Elba and King Charles have brilliant chemistry",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-trust-review-netflix-idris-elba-king-charles-brilliant-chemistry",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "WAITROSE",
+      "clue": "Which supermarket chain reported a 130% sales increase for its spiced tomato and pickle juice drink?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
+        "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "SYDNEY",
+      "clue": "In which Australian city is the busy Hurstville aquatic swimming centre located?",
+      "topic": "other",
+      "source": {
+        "title": "Inside one of Australia\u2019s busiest pools: \u2018We have 1.3 million people come through the door\u2019",
+        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/hurstville-aquatic-centre-sydney-pool",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "DOKU",
+      "clue": "Which Manchester City player helped secure a victory against Newcastle at St James' Park?",
+      "topic": "sports",
+      "source": {
+        "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
+        "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "LUQUE",
+      "clue": "What is the surname of Ecuador\u2019s infrastructure minister who discussed machinery deployed to clear landslide-blocked roads?",
+      "topic": "other",
+      "source": {
+        "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+        "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "EGAN",
+          "confidence": 1.0
+        },
+        {
+          "word": "7D",
+          "guess": "DOKU",
+          "confidence": 1.0
+        },
+        {
+          "word": "4A",
+          "guess": "ELBA",
+          "confidence": 0.9
+        },
+        {
+          "word": "5A",
+          "guess": "WAITROSE",
+          "confidence": 0.8
+        },
+        {
+          "word": "6A",
+          "guess": "SYDNEY",
+          "confidence": 0.7
+        },
+        {
+          "word": "1D",
+          "guess": "KETAMINE",
+          "confidence": 0.8
+        },
+        {
+          "word": "3D",
+          "guess": "GOSSEN",
+          "confidence": 0.3
+        },
+        {
+          "word": "8A",
+          "guess": "LUNAS",
+          "confidence": 0.2
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "COCAINE",
+          "confidence": 0.9
+        },
+        {
+          "word": "2A",
+          "guess": "EGAN",
+          "confidence": 1.0
+        },
+        {
+          "word": "3D",
+          "guess": "GESSEN",
+          "confidence": 1.0
+        },
+        {
+          "word": "4A",
+          "guess": "ELBA",
+          "confidence": 1.0
+        },
+        {
+          "word": "5A",
+          "guess": "WAITROSE",
+          "confidence": 0.8
+        },
+        {
+          "word": "6A",
+          "guess": "SYDNEY",
+          "confidence": 0.9
+        },
+        {
+          "word": "7D",
+          "guess": "DOKU",
+          "confidence": 1.0
+        },
+        {
+          "word": "8A",
+          "guess": "LUNAS",
+          "confidence": 0.2
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KETAMINE",
+          "confidence": 1.0
+        },
+        {
+          "word": "2A",
+          "guess": "EGAN",
+          "confidence": 1.0
+        },
+        {
+          "word": "5A",
+          "guess": "WAITROSE",
+          "confidence": 1.0
+        },
+        {
+          "word": "7D",
+          "guess": "DOKU",
+          "confidence": 1.0
+        },
+        {
+          "word": "3D",
+          "guess": "GOSSIP",
+          "confidence": 0.4
+        },
+        {
+          "word": "4A",
+          "guess": "ELBA",
+          "confidence": 0.9
+        },
+        {
+          "word": "6A",
+          "guess": "SYDNEY",
+          "confidence": 0.9
+        },
+        {
+          "word": "8A",
+          "guess": "LUQUE",
+          "confidence": 0.3
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

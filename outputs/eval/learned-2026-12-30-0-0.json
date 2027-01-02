@@ -2,94 +2,24 @@
   "puzzle_id": "eval-learned-2026-12-30-0",
   "news_date": "2026-12-30",
   "grid": [
-    "#F#######",
-    "#RUBIO#W#",
-    "#Y#A###A#",
-    "T##DIJON#",
-    "A##E###G#",
-    "Y##N#####",
-    "L##OATES#",
-    "O##C#####",
-    "RASHFORD#"
+    "##MUSTARD",
+    "#C###R###",
+    "#H#COATES",
+    "#I###I###",
+    "#E###T#C#",
+    "#S#A#O#U#",
+    "TAYLOR#B#",
+    "###D#SNAP",
+    "###I#####"
   ],
   "words": [
     {
-      "id": "1D",
-      "direction": "down",
+      "id": "1A",
+      "direction": "across",
       "row": 1,
-      "col": 2,
-      "answer": "FRY",
-      "clue": "What is the surname of the mathematician and television presenter who asked 'how has this ended up being my job?' while reviewing The Traitors?",
-      "topic": "entertainment",
-      "source": {
-        "title": "The Secret Genius of The Traitors review \u2013 so pointless even Hannah Fry asks \u2018how has this ended up being my job?\u2019",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/the-secret-genius-of-the-traitors-review-so-pointless-even-hannah-fry-asks-how-has-this-ended-up-being-my-job",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "2A",
-      "direction": "across",
-      "row": 2,
-      "col": 2,
-      "answer": "RUBIO",
-      "clue": "What is the surname of the US secretary of state who made a phone call to Ra\u00fal Guillermo Rodr\u00edguez Castro following fighter jet attacks?",
-      "topic": "current_affairs",
-      "source": {
-        "title": "\u2018The focus on the family is intentional\u2019: the Castros who could be key to how Cuba crisis plays out",
-        "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "3D",
-      "direction": "down",
-      "row": 2,
-      "col": 4,
-      "answer": "BADENOCH",
-      "clue": "What is the surname of the Conservative party leader who was criticised alongside Nigel Farage for silence over a US attack?",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
-        "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "4D",
-      "direction": "down",
-      "row": 2,
-      "col": 8,
-      "answer": "WANG",
-      "clue": "What is the surname of Meta's chief AI officer who apologized for using a slur and calling humans 'stupid'?",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Meta AI chief apologizes for saying AI is superior to \u2018stupid\u2019 humans, using slur",
-        "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "5D",
-      "direction": "down",
-      "row": 4,
-      "col": 1,
-      "answer": "TAYLOR",
-      "clue": "Name the darts player whose world title record was targeted by Gary Anderson.",
-      "topic": "sports",
-      "source": {
-        "title": "Gary Anderson\u2019s vintage display sets up blockbuster clash with Ross Smith",
-        "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "6A",
-      "direction": "across",
-      "row": 4,
-      "col": 4,
-      "answer": "DIJON",
-      "clue": "Which type of mustard did an author advise against buying in their supermarket review?",
+      "col": 3,
+      "answer": "MUSTARD",
+      "clue": "Which yellow condiment did an Australian shopper rank and review alongside 268 other supermarket products in 2026?",
       "topic": "other",
       "source": {
         "title": "Buy the cheapest mustard \u2013 except Dijon: my lessons from eating 268 supermarket products in 2026",
@@ -98,30 +28,100 @@
       }
     },
     {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "TRAITORS",
+      "clue": "What is the last word of the reality TV show's title analysed by Prof Hannah Fry in a new BBC special?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Secret Genius of The Traitors review \u2013 so pointless even Hannah Fry asks \u2018how has this ended up being my job?\u2019",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/the-secret-genius-of-the-traitors-review-so-pointless-even-hannah-fry-asks-how-has-this-ended-up-being-my-job",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "CHIESA",
+      "clue": "Which Italian forward scored with his first touch in Liverpool's dramatic five-goal comeback win against Aston Villa?",
+      "topic": "sports",
+      "source": {
+        "title": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
+        "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "COATES",
+      "clue": "What is the surname of the Bet365 billionaire who awarded herself \u00a3276m in pay and dividends?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bet365 boss receives \u00a3276m in pay and dividends, taking lifetime earnings past \u00a33bn",
+        "url": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "CUBA",
+      "clue": "Name the Caribbean island nation targeted by US military strikes on a military base in Havana this Christmas.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
+        "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 4,
+      "answer": "ALDI",
+      "clue": "Name the supermarket chain whose festive takings flatlined in Great Britain despite a record 65m transactions.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Aldi\u2019s takings in run-up to Christmas flatline despite record 65m transactions",
+        "url": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
       "id": "7A",
       "direction": "across",
       "row": 7,
-      "col": 4,
-      "answer": "OATES",
-      "clue": "What is the surname of the novelist who apologised to Seth Rogen's mother after calling the actor 'thoroughly unattractive'?",
-      "topic": "entertainment",
+      "col": 1,
+      "answer": "TAYLOR",
+      "clue": "What is the surname of the darts champion whose record for the oldest world title holder was chased by Gary Anderson?",
+      "topic": "sports",
       "source": {
-        "title": "Joyce Carol Oates apologises to Seth Rogen\u2019s mother after calling actor \u2018thoroughly unattractive\u2019",
-        "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+        "title": "Gary Anderson\u2019s vintage display sets up blockbuster clash with Ross Smith",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
         "published_date": "2026-12-30"
       }
     },
     {
       "id": "8A",
       "direction": "across",
-      "row": 9,
-      "col": 1,
-      "answer": "RASHFORD",
-      "clue": "What is the surname of the Manchester United forward who scored the early opener in their 2-0 win against Sunderland?",
-      "topic": "sports",
+      "row": 8,
+      "col": 6,
+      "answer": "SNAP",
+      "clue": "Name the social media company that agreed to pay up to $500m to settle a child privacy lawsuit.",
+      "topic": "current_affairs",
       "source": {
-        "title": "Rashford \u2018always plays with joy\u2019, Fernandes says after vital win for Manchester United",
-        "url": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
+        "title": "Snapchat owner settles child privacy lawsuit for up to $500m and agrees to add safety features",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement",
         "published_date": "2026-12-30"
       }
     }
@@ -131,114 +131,138 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "FRY"
+          "word": "1A",
+          "guess": "MUSTARD",
+          "confidence": 1.0
         },
         {
-          "word": "8A",
-          "guess": "RASHFORD"
-        },
-        {
-          "word": "7A",
-          "guess": "OATES"
-        },
-        {
-          "word": "5D",
-          "guess": "TAYLOR"
-        },
-        {
-          "word": "4D",
-          "guess": "LECU"
+          "word": "2D",
+          "guess": "TRAITORS",
+          "confidence": 1.0
         },
         {
           "word": "3D",
-          "guess": "BADENOCH"
+          "guess": "CHIESA",
+          "confidence": 1.0
         },
         {
-          "word": "6A",
-          "guess": "DIJON"
+          "word": "4A",
+          "guess": "COATES",
+          "confidence": 1.0
         },
         {
-          "word": "2A",
-          "guess": "RUBIO"
+          "word": "5D",
+          "guess": "CUBA",
+          "confidence": 1.0
+        },
+        {
+          "word": "6D",
+          "guess": "ALDI",
+          "confidence": 1.0
+        },
+        {
+          "word": "7A",
+          "guess": "TAYLOR",
+          "confidence": 1.0
+        },
+        {
+          "word": "8A",
+          "guess": "SNAP",
+          "confidence": 0.9
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MUSTARD",
+          "confidence": 0.9
+        },
+        {
+          "word": "2D",
+          "guess": "TRAITORS",
+          "confidence": 1.0
+        },
+        {
+          "word": "3D",
+          "guess": "GAKPO",
+          "confidence": 0.8
+        },
+        {
+          "word": "4A",
+          "guess": "COATES",
+          "confidence": 0.9
+        },
+        {
+          "word": "5D",
+          "guess": "CUBA",
+          "confidence": 1.0
+        },
+        {
+          "word": "6D",
+          "guess": "ALDI",
+          "confidence": 1.0
+        },
+        {
+          "word": "7A",
+          "guess": "TAYLOR",
+          "confidence": 0.9
+        },
+        {
+          "word": "8A",
+          "guess": "SNAP",
+          "confidence": 0.9
         }
       ],
       "gave_up": false,
       "words_solved": 7
     },
     {
-      "persona": "entertainment_fan",
-      "attempts": [
-        {
-          "word": "1D",
-          "guess": "FRY"
-        },
-        {
-          "word": "2A",
-          "guess": "RUBIO"
-        },
-        {
-          "word": "3D",
-          "guess": "BADENOCH"
-        },
-        {
-          "word": "4D",
-          "guess": "LECU"
-        },
-        {
-          "word": "5D",
-          "guess": "SMITH"
-        },
-        {
-          "word": "6A",
-          "guess": "DIJON"
-        },
-        {
-          "word": "7A",
-          "guess": "OATES"
-        },
-        {
-          "word": "8A",
-          "guess": "RASHFORD"
-        }
-      ],
-      "gave_up": false,
-      "words_solved": 6
-    },
-    {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "FRY"
+          "word": "1A",
+          "guess": "MUSTARD",
+          "confidence": 1.0
         },
         {
-          "word": "2A",
-          "guess": "RUBIO"
+          "word": "2D",
+          "guess": "TRAITORS",
+          "confidence": 1.0
         },
         {
           "word": "3D",
-          "guess": "BADENOCH"
+          "guess": "THIAGO",
+          "confidence": 0.9
         },
         {
-          "word": "4D",
-          "guess": "WANG"
+          "word": "4A",
+          "guess": "COATES",
+          "confidence": 1.0
         },
         {
           "word": "5D",
-          "guess": "SMITH"
+          "guess": "CUBA",
+          "confidence": 1.0
         },
         {
-          "word": "6A",
-          "guess": "DIJON"
+          "word": "6D",
+          "guess": "ALDI",
+          "confidence": 1.0
         },
         {
           "word": "7A",
-          "guess": "OATES"
+          "guess": "TAYLOR",
+          "confidence": 0.9
         },
         {
           "word": "8A",
-          "guess": "RASHFORD"
+          "guess": "SNAP",
+          "confidence": 1.0
         }
       ],
       "gave_up": false,

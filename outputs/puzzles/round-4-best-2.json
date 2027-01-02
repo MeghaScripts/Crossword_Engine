@@ -1,0 +1,272 @@
+{
+  "puzzle_id": "round-4-best-2",
+  "news_date": "2026-12-25",
+  "grid": [
+    "#MOSCOW##",
+    "###T####S",
+    "##RUGBY#E",
+    "###B####A",
+    "###BEES#T",
+    "##W###T#T",
+    "##H###A#L",
+    "##AINTREE",
+    "##M###K##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "MOSCOW",
+      "clue": "Which European capital is the base for the Kremlin spokesperson Dmitry Peskov?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes ",
+        "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "STUBB",
+      "clue": "What is the surname of the Finnish president who confirmed a cruise missile entered his country's airspace?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+        "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "SEATTLE",
+      "clue": "In which city are the LA Rams playing an important NFL game on Christmas Day with their season on the line?",
+      "topic": "sports",
+      "source": {
+        "title": "NFL playoff race: Rams put their season on the line in Seattle on Christmas Day",
+        "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-playoff-race-rams-seahawks-broncos-chiefs-dolphins",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "RUGBY",
+      "clue": "Which sport does Sale Sharks director Alex Sanderson coach?",
+      "topic": "sports",
+      "source": {
+        "title": "\u2018We don\u2019t mind being underdogs up north\u2019: Alex Sanderson smiling again as Sale Sharks bite back",
+        "url": "https://www.theguardian.com/sport/2026/dec/25/rugby-union-prem-sale-gloucester-alex-sanderson",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "BEES",
+      "clue": "Which insects is an Italian town voting on to grant rights as sentient beings?",
+      "topic": "other",
+      "source": {
+        "title": "Italian town votes on granting rights to bees as sentient beings in European first",
+        "url": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "STARK",
+      "clue": "What adjective is used to describe the change of tack in Italy's policy towards wealthy expats?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Could an exit tax end Italy\u2019s position as a haven for the super-rich?",
+        "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 3,
+      "answer": "WHAM",
+      "clue": "Which duo secured the UK Christmas No 1 with their festive classic Last Christmas?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Wham!\u2019s Last Christmas becomes UK Christmas No 1 for third time",
+        "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "AINTREE",
+      "clue": "Which racecourse hosts the Formby Novices\u2019 Hurdle featuring Kingofthefrontier?",
+      "topic": "sports",
+      "source": {
+        "title": "Lowly trainer aims for fairytale Christmas gift with Kingofthefrontier at Aintree",
+        "url": "https://www.theguardian.com/sport/2026/dec/25/lowly-trainer-john-dawson-fairytale-christmas-gift-kingofthefrontier-aintree-horse-racing",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MOSCOW",
+          "confidence": 1.0
+        },
+        {
+          "word": "3D",
+          "guess": "SEATTLE",
+          "confidence": 1.0
+        },
+        {
+          "word": "4A",
+          "guess": "RUGBY",
+          "confidence": 1.0
+        },
+        {
+          "word": "5A",
+          "guess": "BEES",
+          "confidence": 1.0
+        },
+        {
+          "word": "2D",
+          "guess": "STUBB",
+          "confidence": 0.9
+        },
+        {
+          "word": "6D",
+          "guess": "STEEP",
+          "confidence": 0.4
+        },
+        {
+          "word": "7D",
+          "guess": "WHAM",
+          "confidence": 1.0
+        },
+        {
+          "word": "8A",
+          "guess": "AINTREE",
+          "confidence": 1.0
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MOSCOW",
+          "confidence": 1.0
+        },
+        {
+          "word": "2D",
+          "guess": "STUBB",
+          "confidence": 0.9
+        },
+        {
+          "word": "3D",
+          "guess": "SEATTLE",
+          "confidence": 1.0
+        },
+        {
+          "word": "4A",
+          "guess": "RUGBY",
+          "confidence": 1.0
+        },
+        {
+          "word": "5A",
+          "guess": "BEES",
+          "confidence": 1.0
+        },
+        {
+          "word": "6D",
+          "guess": "STEEP",
+          "confidence": 0.4
+        },
+        {
+          "word": "7D",
+          "guess": "WHAM",
+          "confidence": 1.0
+        },
+        {
+          "word": "8A",
+          "guess": "AINTREE",
+          "confidence": 1.0
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MOSCOW",
+          "confidence": 1.0
+        },
+        {
+          "word": "2D",
+          "guess": "STUBB",
+          "confidence": 1.0
+        },
+        {
+          "word": "3D",
+          "guess": "SEATTLE",
+          "confidence": 1.0
+        },
+        {
+          "word": "4A",
+          "guess": "RUGBY",
+          "confidence": 1.0
+        },
+        {
+          "word": "5A",
+          "guess": "BEES",
+          "confidence": 1.0
+        },
+        {
+          "word": "6D",
+          "guess": "STARK",
+          "confidence": 0.9
+        },
+        {
+          "word": "7D",
+          "guess": "WHAM",
+          "confidence": 1.0
+        },
+        {
+          "word": "8A",
+          "guess": "AINTREE",
+          "confidence": 1.0
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

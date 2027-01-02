@@ -2,80 +2,94 @@
   "puzzle_id": "round-3-2",
   "news_date": "2026-12-24",
   "grid": [
-    "#M#######",
-    "HALES#H##",
-    "#I###GUZ#",
-    "#L####L##",
-    "DETRICK##",
-    "###E##S##",
-    "#JUDAH###",
-    "###D#####",
-    "#MOYES###"
+    "#BRIGHTON",
+    "######U##",
+    "EDINBURGH",
+    "#U####K#E",
+    "#B#FTSE#A",
+    "#A####Y#L",
+    "KING####E",
+    "####MINDY",
+    "#########"
   ],
   "words": [
     {
-      "id": "1D",
-      "direction": "down",
+      "id": "1A",
+      "direction": "across",
       "row": 1,
       "col": 2,
-      "answer": "MAILE",
-      "clue": "What is the surname of the Peel Hunt analyst who described the Imperial Brands takeover price as thin gruel?",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Look through the boardroom fug: Imperial Brands has capitulated too cheaply | Nils Pratley",
-        "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/24/imperial-brands-capitulated-too-cheaply-altria-japan-tobacco",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "2A",
-      "direction": "across",
-      "row": 2,
-      "col": 1,
-      "answer": "HALES",
-      "clue": "What is the surname of the former England cricketer whose appeal over the APL block was rejected?",
+      "answer": "BRIGHTON",
+      "clue": "Which English seaside city is planning a landmark women's football stadium next to its main arena?",
       "topic": "sports",
       "source": {
-        "title": "Moeen Ali and Alex Hales lose appeals over ECB block on Afghanistan T20 league",
-        "url": "https://www.theguardian.com/sport/2026/dec/24/moeen-ali-and-alex-hales-lose-appeals-over-ecb-block-on-afghanistan-t20-league",
+        "title": "Moving the Goalposts | Brighton plot landmark women\u2019s stadium with hope that \u2018others follow suit\u2019",
+        "url": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter",
         "published_date": "2026-12-24"
       }
     },
     {
-      "id": "3D",
+      "id": "2D",
       "direction": "down",
-      "row": 2,
+      "row": 1,
       "col": 7,
-      "answer": "HULKS",
-      "clue": "Which characters were featured riding dinosaurs in the premium post-credits scene for Avengers: Doomsday?",
-      "topic": "entertainment",
+      "answer": "TURKEY",
+      "clue": "Which country blocked Index on Censorship alongside Vietnam?",
+      "topic": "current_affairs",
       "source": {
-        "title": "The Avengers: Doomsday post-credits farrago shows that Marvel is taking its fans for granted. Bad idea",
-        "url": "https://www.theguardian.com/film/2026/dec/24/avengers-doomsday-post-credits-marvel-taking-fans-granted",
+        "title": "Index on Censorship blocked by countries named on its \u2018tyrant of the year\u2019 list",
+        "url": "https://www.theguardian.com/world/2026/dec/24/index-on-censorship-blocked-turkey-vietnam-tyrant-of-the-year-list",
         "published_date": "2026-12-24"
       }
     },
     {
-      "id": "4A",
+      "id": "3A",
       "direction": "across",
       "row": 3,
-      "col": 6,
-      "answer": "GUZ",
-      "clue": "What is the first name of the comedian joining Miranda Hart alongside Tom Allen and Katherine Ryan?",
-      "topic": "entertainment",
+      "col": 1,
+      "answer": "EDINBURGH",
+      "clue": "Which Scottish city's Christmas market was featured under the supermoon?",
+      "topic": "other",
       "source": {
-        "title": "Christmas Eve TV: Miranda Hart\u2019s games night is such fun",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/tv-tonight-celebrity-parlour-games-miranda-hart",
+        "title": "Stunning supermoon lights up Christmas Eve sky",
+        "url": "https://www.theguardian.com/science/2026/dec/24/supermoon-cold-moon-christmas-eve-sky-largest-since-2018",
         "published_date": "2026-12-24"
       }
     },
     {
-      "id": "5A",
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "DUBAI",
+      "clue": "In which city did C\u00e9dric Doumb\u00e9 knock out Jake Paul?",
+      "topic": "sports",
+      "source": {
+        "title": "Jake Paul\u2019s boxing career at a crossroads after brutal knockout by C\u00e9dric Doumb\u00e9",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "HEALEY",
+      "clue": "What is the surname of the chancellor who announced exemptions for brownfield housing sites?",
+      "topic": "other",
+      "source": {
+        "title": "Labour faces legal challenge after exempting most brownfield sites from biodiversity rules",
+        "url": "https://www.theguardian.com/environment/2026/dec/24/labour-faces-legal-challenge-after-removing-most-brownfield-sites-from-biodiversity-rules",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6A",
       "direction": "across",
       "row": 5,
-      "col": 1,
-      "answer": "DETRICK",
-      "clue": "What is the surname of the chief market strategist at LPL Financial mentioned regarding the S&P 500?",
+      "col": 4,
+      "answer": "FTSE",
+      "clue": "Which UK stock market share index rose towards its record high on Christmas Eve?",
       "topic": "current_affairs",
       "source": {
         "title": "What is a Santa rally and why does it happen?",
@@ -84,44 +98,30 @@
       }
     },
     {
-      "id": "6D",
-      "direction": "down",
-      "row": 5,
-      "col": 4,
-      "answer": "REDDY",
-      "clue": "What is the surname of the medical student at Weill Cornell Medical College who discussed AI chatbots backing down?",
-      "topic": "other",
-      "source": {
-        "title": "Fear among doctors after AI found to abandon medical advice as patients push back ",
-        "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
       "id": "7A",
       "direction": "across",
       "row": 7,
-      "col": 2,
-      "answer": "JUDAH",
-      "clue": "What is the surname of the adviser to David Lammy who discussed the frequency of Chogm?",
-      "topic": "current_affairs",
+      "col": 1,
+      "answer": "KING",
+      "clue": "What is the title of Shah Rukh Khan\u2019s three-hour Christmas action extravaganza?",
+      "topic": "entertainment",
       "source": {
-        "title": "If the Commonwealth must change to survive, what could it become?",
-        "url": "https://www.theguardian.com/world/2026/dec/24/if-the-commonwealth-must-change-to-survive-what-could-it-become",
+        "title": "King review \u2013 Shah Rukh Khan as funny-charming as ever in glorious festive-season dadsploitation",
+        "url": "https://www.theguardian.com/film/2026/dec/24/king-review-shah-rukh-khan-glorious-dadsploitation-suhana-khan",
         "published_date": "2026-12-24"
       }
     },
     {
       "id": "8A",
       "direction": "across",
-      "row": 9,
-      "col": 2,
-      "answer": "MOYES",
-      "clue": "Which Everton manager expressed frustration with his side's form ahead of the Boxing Day match?",
-      "topic": "sports",
+      "row": 8,
+      "col": 5,
+      "answer": "MINDY",
+      "clue": "What is the first name of the character played by Broadway star Ashley Park in Emily in Paris?",
+      "topic": "entertainment",
       "source": {
-        "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
-        "url": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
+        "title": "Emily in Paris final season review \u2013 watching this is an absolute chore",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/emily-in-paris-review-netflix",
         "published_date": "2026-12-24"
       }
     }
@@ -131,106 +131,142 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "PRATLEY"
+          "word": "1A",
+          "guess": "BRIGHTON",
+          "confidence": 1.0
         },
         {
-          "word": "2A",
-          "guess": "HALES"
+          "word": "2D",
+          "guess": "TURKEY",
+          "confidence": 0.7
         },
         {
-          "word": "3D",
-          "guess": "MUPPET"
+          "word": "3A",
+          "guess": "EDINBURGH",
+          "confidence": 0.6
         },
         {
-          "word": "4A",
-          "guess": "LEE"
+          "word": "4D",
+          "guess": "DUBAI",
+          "confidence": 1.0
         },
         {
-          "word": "5A",
-          "guess": "KROPP"
+          "word": "5D",
+          "guess": "HUNTED",
+          "confidence": 0.2
+        },
+        {
+          "word": "6A",
+          "guess": "FTSE",
+          "confidence": 0.9
+        },
+        {
+          "word": "7A",
+          "guess": "KING",
+          "confidence": 0.95
+        },
+        {
+          "word": "8A",
+          "guess": "EMILY",
+          "confidence": 0.95
         }
       ],
-      "gave_up": true,
-      "words_solved": 1
+      "gave_up": false,
+      "words_solved": 6
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "PRATLEY"
-        },
-        {
-          "word": "2A",
-          "guess": "HALES"
-        },
-        {
-          "word": "3D",
-          "guess": "HULKS"
-        },
-        {
-          "word": "4A",
-          "guess": "GUZ"
-        },
-        {
-          "word": "5A",
-          "guess": "STRATEN"
-        },
-        {
-          "word": "6D",
-          "guess": "SMITH"
+          "word": "1A",
+          "guess": "BRIGHTON",
+          "confidence": 1.0
         },
         {
           "word": "7A",
-          "guess": "JONES"
+          "guess": "KING",
+          "confidence": 1.0
         },
         {
           "word": "8A",
-          "guess": "MOYES"
+          "guess": "MINDY",
+          "confidence": 1.0
+        },
+        {
+          "word": "2D",
+          "guess": "TURKEY",
+          "confidence": 0.7
+        },
+        {
+          "word": "3A",
+          "guess": "EDINBURGH",
+          "confidence": 0.4
+        },
+        {
+          "word": "4D",
+          "guess": "PARIS",
+          "confidence": 0.9
+        },
+        {
+          "word": "5D",
+          "guess": "HARTLY",
+          "confidence": 0.2
+        },
+        {
+          "word": "6A",
+          "guess": "FTSE",
+          "confidence": 0.9
         }
       ],
       "gave_up": false,
-      "words_solved": 4
+      "words_solved": 6
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "MAILE"
+          "word": "1A",
+          "guess": "BRIGHTON",
+          "confidence": 1.0
         },
         {
-          "word": "2A",
-          "guess": "HALES"
+          "word": "2D",
+          "guess": "TURKEY",
+          "confidence": 1.0
         },
         {
-          "word": "3D",
-          "guess": "MUPPET"
+          "word": "3A",
+          "guess": "EDINBURGH",
+          "confidence": 0.8
         },
         {
-          "word": "4A",
-          "guess": "JOE"
+          "word": "4D",
+          "guess": "PARIS",
+          "confidence": 0.9
         },
         {
-          "word": "5A",
-          "guess": "DETRICK"
+          "word": "5D",
+          "guess": "REEVES",
+          "confidence": 0.8
         },
         {
-          "word": "6D",
-          "guess": "ROBEL"
+          "word": "6A",
+          "guess": "FTSE",
+          "confidence": 1.0
         },
         {
           "word": "7A",
-          "guess": "JUDAH"
+          "guess": "KING",
+          "confidence": 0.9
         },
         {
           "word": "8A",
-          "guess": "MOYES"
+          "guess": "MINDY",
+          "confidence": 0.9
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 6
     }
   ]
 }

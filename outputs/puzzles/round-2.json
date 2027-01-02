@@ -2,15 +2,15 @@
   "puzzle_id": "round-2",
   "news_date": "2026-12-23",
   "grid": [
-    "##KERR###",
-    "###G###R#",
-    "###G###A#",
-    "FIDELITY#",
-    "###R#####",
-    "###SORATA",
-    "#D####N##",
-    "#OSWALD##",
-    "#S####Y##"
+    "##LAZIO#L",
+    "##E#####E",
+    "#KERR#J#I",
+    "##D###E#C",
+    "MISTLETOE",
+    "######S#S",
+    "##BRENT#T",
+    "######A#E",
+    "#TUMBLR#R"
   ],
   "words": [
     {
@@ -18,8 +18,50 @@
       "direction": "across",
       "row": 1,
       "col": 3,
+      "answer": "LAZIO",
+      "clue": "Which Italian football club won the Supercoppa after Gennaro Gattuso told them to start pedalling?",
+      "topic": "sports",
+      "source": {
+        "title": " \u2018Shut up and start pedalling\u2019: Gattuso\u2019s Lazio cast-offs ride to Supercoppa glory | Nicky Bandini",
+        "url": "https://www.theguardian.com/football/2026/dec/23/lazio-revival-gennaro-gattuso-supercoppa-italiana-inter",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "LEEDS",
+      "clue": "Which English football club signed James Trafford from Manchester City in August?",
+      "topic": "sports",
+      "source": {
+        "title": "Maresca has no regrets over Trafford sale despite Donnarumma\u2019s \u2018mistakes\u2019",
+        "url": "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "LEICESTER",
+      "clue": "At which English football club did goalkeeper Russell Hoult begin his professional career?",
+      "topic": "sports",
+      "source": {
+        "title": "Russell Hoult, goalkeeper and hero of West Brom\u2019s \u2018great escape\u2019, dies aged 54",
+        "url": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
       "answer": "KERR",
-      "clue": "What is the surname of the Chelsea legend who unexpectedly returned to the club?",
+      "clue": "What is the surname of the star striker who dramatically re-signed for Chelsea ahead of Christmas?",
       "topic": "sports",
       "source": {
         "title": "Chelsea decide the best option to replace Sam Kerr \u2026 is to sign Sam Kerr",
@@ -28,100 +70,58 @@
       }
     },
     {
-      "id": "2D",
+      "id": "4D",
       "direction": "down",
-      "row": 1,
-      "col": 4,
-      "answer": "EGGERS",
-      "clue": "What is the surname of the director behind the folk-horror film Werwulf?",
-      "topic": "entertainment",
-      "source": {
-        "title": "Werwulf review \u2013 Robert Eggers\u2019 muddy, bloody folk-horror rampages through medieval England",
-        "url": "https://www.theguardian.com/film/2026/dec/23/werwulf-movie-review-robert-eggers-aaron-taylor-johnson-lily-rose-depp-willem-dafoe",
-        "published_date": "2026-12-23"
-      }
-    },
-    {
-      "id": "3D",
-      "direction": "down",
-      "row": 2,
-      "col": 8,
-      "answer": "RAY",
-      "clue": "What is the first name of the artist who released the 1949 version of Jolly Old Saint Nicholas?",
-      "topic": "entertainment",
-      "source": {
-        "title": "\u2018Can\u2019t understand why it is ignored\u2019: readers\u2019 favourite lesser-known Christmas songs",
-        "url": "https://www.theguardian.com/music/2026/dec/23/readers-favourite-lesser-known-christmas-songs-rare-obscure-music",
-        "published_date": "2026-12-23"
-      }
-    },
-    {
-      "id": "4A",
-      "direction": "across",
-      "row": 4,
-      "col": 1,
-      "answer": "FIDELITY",
-      "clue": "Which major corporate pension provider reported that customer data was stolen in a cyber-attack?",
+      "row": 3,
+      "col": 7,
+      "answer": "JETSTAR",
+      "clue": "Which airline left a mobility scooter user stranded on a jet bridge due to a staff error?",
       "topic": "current_affairs",
       "source": {
-        "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
-        "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+        "title": "Adam told Jetstar days in advance that he was travelling with a mobility scooter. A staff error left him stranded on a jet bridge",
+        "url": "https://www.theguardian.com/business/2026/dec/24/jetstar-passenger-mobility-scooter-travelling-with-disabilities-australia",
         "published_date": "2026-12-23"
       }
     },
     {
       "id": "5A",
       "direction": "across",
-      "row": 6,
-      "col": 4,
-      "answer": "SORATA",
-      "clue": "What is the name of the Bolivian municipality where miners are trapped after flash floods?",
+      "row": 5,
+      "col": 1,
+      "answer": "MISTLETOE",
+      "clue": "Which hemiparasitic shrub holds the world record for the largest sequenced genome?",
       "topic": "other",
       "source": {
-        "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Ni\u00f1o bites",
-        "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+        "title": "Mistletoe claims world record for largest genome ever assembled",
+        "url": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled",
         "published_date": "2026-12-23"
       }
     },
     {
-      "id": "6D",
-      "direction": "down",
-      "row": 6,
-      "col": 7,
-      "answer": "ANDY",
-      "clue": "What is the first name of the Methodist church minister and vice-chair of Christians on the Left who wrote about the Christmas story?",
-      "topic": "current_affairs",
-      "source": {
-        "title": "The Christmas story is a rebuttal to the hard right | Letter",
-        "url": "https://www.theguardian.com/world/2026/dec/23/the-christmas-story-is-a-rebuttal-to-the-hard-right",
-        "published_date": "2026-12-23"
-      }
-    },
-    {
-      "id": "7D",
-      "direction": "down",
-      "row": 7,
-      "col": 2,
-      "answer": "DOS",
-      "clue": "What is the first word of the 400m hurdles world record-holder's surname?",
-      "topic": "sports",
-      "source": {
-        "title": "Alison dos Santos: \u2018I\u2019m glad I have the scar \u2013 it shows I\u2019ve been fighting since I was a baby\u2019",
-        "url": "https://www.theguardian.com/sport/2026/dec/23/alison-dos-santos-400m-hurdles-athletics-world-record-holder-karsten-warholm-rai-benjamin",
-        "published_date": "2026-12-23"
-      }
-    },
-    {
-      "id": "8A",
+      "id": "6A",
       "direction": "across",
-      "row": 8,
-      "col": 2,
-      "answer": "OSWALD",
-      "clue": "What is the surname of the passenger left stranded on a jet bridge due to a mobility scooter staff error?",
+      "row": 7,
+      "col": 3,
+      "answer": "BRENT",
+      "clue": "Which benchmark oil price slipped by about 3% to $91.01 a barrel?",
       "topic": "current_affairs",
       "source": {
-        "title": "Adam told Jetstar days in advance that he was travelling with a mobility scooter. A staff error left him stranded on a jet bridge",
-        "url": "https://www.theguardian.com/business/2026/dec/24/jetstar-passenger-mobility-scooter-travelling-with-disabilities-australia",
+        "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+        "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "TUMBLR",
+      "clue": "Which website marked the start of 13 data breaches on a user's email address since 2013?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "I tried to delete my online accounts to protect myself from cyber-attacks. Here\u2019s what happened ",
+        "url": "https://www.theguardian.com/technology/2026/dec/24/data-deletion-cyber-breach-protection-australia",
         "published_date": "2026-12-23"
       }
     }
@@ -132,117 +132,141 @@
       "attempts": [
         {
           "word": "1A",
-          "guess": "KERR"
+          "guess": "LAZIO",
+          "confidence": 1.0
+        },
+        {
+          "word": "1D",
+          "guess": "LEEDS",
+          "confidence": 1.0
         },
         {
           "word": "2D",
-          "guess": "EGGERS"
+          "guess": "LEICESTER",
+          "confidence": 1.0
         },
         {
-          "word": "3D",
-          "guess": "NAT"
+          "word": "3A",
+          "guess": "KERR",
+          "confidence": 1.0
         },
         {
-          "word": "4A",
-          "guess": "FIDELITY"
+          "word": "4D",
+          "guess": "JETSTAR",
+          "confidence": 1.0
         },
         {
           "word": "5A",
-          "guess": "SORATA"
+          "guess": "MISTLETOE",
+          "confidence": 1.0
         },
         {
-          "word": "6D",
-          "guess": "ADAM"
+          "word": "6A",
+          "guess": "BRENT",
+          "confidence": 0.8
         },
         {
-          "word": "7D",
-          "guess": "DOS"
-        },
-        {
-          "word": "8A",
-          "guess": "ADAM"
+          "word": "7A",
+          "guess": "FIDELITY",
+          "confidence": 0.9
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 7
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
           "word": "1A",
-          "guess": "KERR"
+          "guess": "LAZIO",
+          "confidence": 1.0
+        },
+        {
+          "word": "1D",
+          "guess": "LUTON",
+          "confidence": 0.6
         },
         {
           "word": "2D",
-          "guess": "EGGERS"
+          "guess": "BLACKBURN",
+          "confidence": 0.7
         },
         {
-          "word": "3D",
-          "guess": "RAY"
+          "word": "3A",
+          "guess": "KERR",
+          "confidence": 1.0
         },
         {
-          "word": "4A",
-          "guess": "FIDELITY"
+          "word": "4D",
+          "guess": "JETSTAR",
+          "confidence": 1.0
         },
         {
           "word": "5A",
-          "guess": "SORATA"
+          "guess": "MISTLETOE",
+          "confidence": 1.0
         },
         {
-          "word": "6D",
-          "guess": "ADAM"
+          "word": "6A",
+          "guess": "BRENT",
+          "confidence": 0.8
         },
         {
-          "word": "7D",
-          "guess": "DOS"
-        },
-        {
-          "word": "8A",
-          "guess": "ADAM"
+          "word": "7A",
+          "guess": "FIDELITY",
+          "confidence": 0.9
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 5
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
           "word": "1A",
-          "guess": "KERR"
+          "guess": "LAZIO",
+          "confidence": 1.0
         },
         {
-          "word": "2D",
-          "guess": "EGGERS"
+          "word": "3A",
+          "guess": "KERR",
+          "confidence": 1.0
         },
         {
-          "word": "3D",
-          "guess": "NAT"
-        },
-        {
-          "word": "4A",
-          "guess": "FIDELITY"
+          "word": "4D",
+          "guess": "JETSTAR",
+          "confidence": 1.0
         },
         {
           "word": "5A",
-          "guess": "SORATA"
+          "guess": "MISTLETOE",
+          "confidence": 1.0
         },
         {
-          "word": "6D",
-          "guess": "ANDY"
+          "word": "6A",
+          "guess": "BRENT",
+          "confidence": 1.0
         },
         {
-          "word": "7D",
-          "guess": "DOS"
+          "word": "7A",
+          "guess": "TUMBLR",
+          "confidence": 1.0
         },
         {
-          "word": "8A",
-          "guess": "OSWALD"
+          "word": "1D",
+          "guess": "LEEDS",
+          "confidence": 0.8
+        },
+        {
+          "word": "2D",
+          "guess": "LEICESTER",
+          "confidence": 0.6
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 8
     }
   ]
 }

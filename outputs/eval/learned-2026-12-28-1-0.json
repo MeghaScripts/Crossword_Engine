@@ -1,0 +1,272 @@
+{
+  "puzzle_id": "eval-learned-2026-12-28-1",
+  "news_date": "2026-12-28",
+  "grid": [
+    "#AXIOS###",
+    "#####E##C",
+    "M###BAYER",
+    "A##B#T##O",
+    "D##R#T##S",
+    "U##A#L##B",
+    "RIZZLE##Y",
+    "O##I#####",
+    "#FULHAM##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "AXIOS",
+      "clue": "Which news site was told by US sources in May that Cuba had acquired more than 300 drones from Russia and Iran?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
+        "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "SEATTLE",
+      "clue": "In which city's Pioneer Square did Alexander Abnos watch England v Mexico during the 2026 World Cup?",
+      "topic": "sports",
+      "source": {
+        "title": " In the US, the 2026 World Cup already feels like little more than a moment in time | Alexander Abnos",
+        "url": "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "CROSBY",
+      "clue": "What is the surname of the legendary singer who topped the US album chart nearly 69 years after his previous No 1?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record",
+        "url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "MADURO",
+      "clue": "What is the surname of the authoritarian leader whose government in Venezuela was captured by the US?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Brazil leads leftwing Latin America in denouncing Trump\u2019s Cuba attack",
+        "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "BAYER",
+      "clue": "Which German drug company resumed its free early access scheme for cancer drugs after a VAT rule change?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bayer to resume scheme giving UK patients early access to cancer drugs ",
+        "url": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "BRAZIL",
+      "clue": "Which country, as Latin America's largest democracy, strongly denounced the US military attack on Cuba?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Brazil leads leftwing Latin America in denouncing Trump\u2019s Cuba attack",
+        "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "RIZZLE",
+      "clue": "What is the first word of the UK music duo name associated with podcast host Jordan Stephens?",
+      "topic": "entertainment",
+      "source": {
+        "title": "In bed with Michelle de Swarte and Jordan Stephens: best podcasts of the week",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/in-bed-with-michelle-de-swarte-and-jordan-stephens-best-podcasts-of-the-week",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "FULHAM",
+      "clue": "Which football club considered V\u00edtor Pereira as a replacement for under-fire manager \u00c1lvaro Arbeloa?",
+      "topic": "sports",
+      "source": {
+        "title": "Fulham eye V\u00edtor Pereira as replacement for under-fire Arbeloa",
+        "url": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "AXIOS",
+          "confidence": 0.9
+        },
+        {
+          "word": "2D",
+          "guess": "SEATTLE",
+          "confidence": 1.0
+        },
+        {
+          "word": "3D",
+          "guess": "CROSBY",
+          "confidence": 1.0
+        },
+        {
+          "word": "4D",
+          "guess": "MADURO",
+          "confidence": 0.8
+        },
+        {
+          "word": "5A",
+          "guess": "BAYER",
+          "confidence": 1.0
+        },
+        {
+          "word": "6D",
+          "guess": "BRAZIL",
+          "confidence": 1.0
+        },
+        {
+          "word": "7A",
+          "guess": "RIZZLE",
+          "confidence": 0.9
+        },
+        {
+          "word": "8A",
+          "guess": "FULHAM",
+          "confidence": 1.0
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "AXIOS",
+          "confidence": 0.9
+        },
+        {
+          "word": "2D",
+          "guess": "SEATTLE",
+          "confidence": 0.8
+        },
+        {
+          "word": "3D",
+          "guess": "CROSBY",
+          "confidence": 1.0
+        },
+        {
+          "word": "4D",
+          "guess": "MADURO",
+          "confidence": 0.7
+        },
+        {
+          "word": "5A",
+          "guess": "BAYER",
+          "confidence": 1.0
+        },
+        {
+          "word": "6D",
+          "guess": "BRAZIL",
+          "confidence": 1.0
+        },
+        {
+          "word": "7A",
+          "guess": "RIZZLE",
+          "confidence": 1.0
+        },
+        {
+          "word": "8A",
+          "guess": "FULHAM",
+          "confidence": 1.0
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "AXIOS",
+          "confidence": 1.0
+        },
+        {
+          "word": "3D",
+          "guess": "CROSBY",
+          "confidence": 1.0
+        },
+        {
+          "word": "4D",
+          "guess": "MADURO",
+          "confidence": 1.0
+        },
+        {
+          "word": "5A",
+          "guess": "BAYER",
+          "confidence": 1.0
+        },
+        {
+          "word": "6D",
+          "guess": "BRAZIL",
+          "confidence": 1.0
+        },
+        {
+          "word": "8A",
+          "guess": "FULHAM",
+          "confidence": 1.0
+        },
+        {
+          "word": "2D",
+          "guess": "SEATTLE",
+          "confidence": 0.8
+        },
+        {
+          "word": "7A",
+          "guess": "RIZZLE",
+          "confidence": 0.7
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

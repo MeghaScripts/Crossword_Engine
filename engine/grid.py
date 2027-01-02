@@ -1,8 +1,13 @@
 """Places 8 words on a 9x9 grid by randomised backtracking search."""
 import random
 from collections import Counter
+from functools import lru_cache
+
+from engine.candidates import PART_LABEL
+from engine.util import words_in
 
 SIZE, COUNT = 9, 8
+MAX_NAME_CLUES = 4  # so a puzzle is not a list of surnames
 STEP = {"across": (0, 1), "down": (1, 0)}
 
 
@@ -47,6 +52,58 @@ def strategy_fit(placed: list[dict], strategy: dict) -> float:
     return -round(penalty + abs(length - strategy["target_length"]), 3)
 
 
+def crossings(placed: list[dict]) -> int:
+    """Number of squares shared by two words."""
+    letters = sum(len(p["answer"]) for p in placed)
+    cells = {(p["row"] + STEP[p["direction"]][0] * i, p["col"] + STEP[p["direction"]][1] * i)
+             for p in placed for i in range(len(p["answer"]))}
+    return letters - len(cells)
+
+
+def weak_words(placed: list[dict]) -> int:
+    """Words that hang on a single crossing."""
+    def squares(p):
+        dr, dc = STEP[p["direction"]]
+        return {(p["row"] + dr * i, p["col"] + dc * i) for i in range(len(p["answer"]))}
+    all_squares = [squares(p) for p in placed]
+    return sum(sum(len(s & t) for j, t in enumerate(all_squares) if j != i) < 2
+               for i, s in enumerate(all_squares))
+
+
+@lru_cache(maxsize=4096)
+def _clue_facts(clue: str) -> tuple[frozenset, bool]:
+    """Words in a clue and whether it asks for part of a name. Cached: the search asks often."""
+    return frozenset(words_in(clue)), bool(PART_LABEL.search(clue))
+
+
+def clashes(cand: dict, placed: list[dict]) -> bool:
+    """True if this word would make an awkward or giveaway combination."""
+    word = cand["answer"]
+    for p in placed:
+        other = p["answer"]
+        if word in other or other in word or (len(word) >= 5 and word[:5] == other[:5]):
+            return True
+        if (word in _clue_facts(p.get("clue", ""))[0]
+                or other in _clue_facts(cand.get("clue", ""))[0]):
+            return True  # one clue would hand over the other answer
+    if (_clue_facts(cand.get("clue", ""))[1] and sum(
+            _clue_facts(p.get("clue", ""))[1] for p in placed) >= MAX_NAME_CLUES):
+        return True
+    for p in placed:  # two parts of one name, such as IDRIS and ELBA
+        other = p["answer"]
+        for source in (cand, p):
+            text = f" {' '.join(words_in(source.get('title', '') + ' . ' + source.get('evidence', '')))} "
+            if f" {word} {other} " in text or f" {other} {word} " in text:
+                return True
+    article = cand.get("article")  # at most two words from one story
+    return article is not None and sum(p.get("article") == article for p in placed) >= 2
+
+
+def dullness(placed: list[dict]) -> tuple:
+    """Lower is better: more interesting clues, then sturdier crossings."""
+    return (-sum(p.get("interest", 2) for p in placed), weak_words(placed), -crossings(placed))
+
+
 def _spots(cells: dict, word: str) -> list[tuple[int, int, str]]:
     """Every position where `word` crosses the words already placed."""
     spots = set()
@@ -66,8 +123,7 @@ def _attempt(pool: list[dict], strategy: dict, rng: random.Random,
         nonlocal budget
         if len(placed) == COUNT:
             return placed
-        order = [c for c in pool if not any(
-            c["answer"] in p["answer"] or p["answer"] in c["answer"] for p in placed)]
+        order = [c for c in pool if not clashes(c, placed)]
         rng.shuffle(order)
         order.sort(key=lambda c: wanted.get(c["topic"], 0) <= 0)  # needed topics first
         tried = 0
@@ -114,7 +170,9 @@ def build(candidates: list[dict], strategy: dict, seed: int = 1,
             fit = strategy_fit(placed, strategy)
             if fit > best_fit:
                 best, best_fit, stale = placed, fit, 0
-        if best and (best_fit == 0 or stale >= 25):
+            elif fit == best_fit and dullness(placed) < dullness(best):
+                best = placed
+        if best and stale >= 25:
             break  # perfect, or no longer improving
     return best
 

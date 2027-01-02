@@ -34,3 +34,5 @@ def setup_logging() -> None:
         level=logging.INFO, format="%(asctime)s %(name)s: %(message)s",
         handlers=[logging.StreamHandler(),
                   logging.FileHandler(ROOT / "outputs" / "run.log", encoding="utf-8")])
+    from engine import activity  # here, because activity imports modules that import util
+    activity.install()

@@ -9,7 +9,7 @@ from engine.util import ROOT, read_json, write_json
 
 log = logging.getLogger("pipeline")
 GOOD_FIT = -4.0  # about two words away from the requested mix
-USUAL_BATCHES, MAX_BATCHES = 3, 6  # extra batches only while there is no grid
+USUAL_BATCHES, MAX_BATCHES = 3, 8  # extra batches only while there is no grid
 
 
 def make_puzzle(day: str, strategy: dict, puzzle_id: str, salt: str = "") -> dict:

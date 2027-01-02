@@ -1,0 +1,272 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2027-01-01",
+  "grid": [
+    "##S#LEEDS",
+    "##T#####H",
+    "#FARAGE#E",
+    "##T#####P",
+    "#RICE###H",
+    "##O#GEMMA",
+    "##N#Y###R",
+    "####P###D",
+    "#HINTON##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "STATION",
+      "clue": "What kind of facility is Llynfi, where a privately funded micro nuclear energy plant could be built?",
+      "topic": "other",
+      "source": {
+        "title": "Nuclear plant could be built in south Wales without UK government signoff",
+        "url": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "LEEDS",
+      "clue": "Which English club moved up to fourth in the Premier League after a statement victory?",
+      "topic": "sports",
+      "source": {
+        "title": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
+        "url": "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "SHEPHARD",
+      "clue": "What is the surname of Ben, whose nipples are apparently stalking people around the supermarket?",
+      "topic": "other",
+      "source": {
+        "title": "What\u2019s behind the rise of the ROM (ripped older man)?",
+        "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/rise-of-ripped-older-man-get-fit-later-life",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "FARAGE",
+      "clue": "What is the surname of the Reform UK leader who married Laure Ferrari on New Year's Eve?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
+        "url": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "RICE",
+      "clue": "Which player is described by manager Mikel Arteta as being the team\u2019s thermostat?",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League news: Maresca to make late keeper call, Arteta says Rice is \u2018thermostat\u2019",
+        "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "EGYPT",
+      "clue": "Which holiday destination has nearly doubled its share of bookings according to TravelSupermarket?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "\u2018Sunshine Saturday\u2019: Britons\u2019 holiday plans clouded by Iran war, AI and climate crisis",
+        "url": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "GEMMA",
+      "clue": "What is the first name of the doctor played by Suranne Jones in Mike Bartlett\u2019s drama Doctor Foster?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Doctor Foster review \u2013 a weirdly soothing overdose of stupidity and sex",
+        "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/doctor-foster-review-a-weirdly-soothing-overdose-of-stupidity-and-sex",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "HINTON",
+      "clue": "What is the surname of the pioneer of neural nets who is devoting his retirement to warning about superintelligence?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Books to look out for in 2027 \u2013 nonfiction",
+        "url": "https://www.theguardian.com/culture/2027/jan/01/books-to-look-out-for-in-2027-nonfiction",
+        "published_date": "2027-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "NUCLEAR",
+          "confidence": 0.8
+        },
+        {
+          "word": "2A",
+          "guess": "LEEDS",
+          "confidence": 1.0
+        },
+        {
+          "word": "3D",
+          "guess": "STALKING",
+          "confidence": 0.4
+        },
+        {
+          "word": "4A",
+          "guess": "FARAGE",
+          "confidence": 1.0
+        },
+        {
+          "word": "5A",
+          "guess": "RICE",
+          "confidence": 1.0
+        },
+        {
+          "word": "6D",
+          "guess": "EGYPT",
+          "confidence": 0.7
+        },
+        {
+          "word": "7A",
+          "guess": "GEMMA",
+          "confidence": 0.9
+        },
+        {
+          "word": "8A",
+          "guess": "HINTON",
+          "confidence": 0.6
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "NUCLEAR",
+          "confidence": 0.9
+        },
+        {
+          "word": "2A",
+          "guess": "LEEDS",
+          "confidence": 1.0
+        },
+        {
+          "word": "3D",
+          "guess": "STATHAM",
+          "confidence": 0.8
+        },
+        {
+          "word": "4A",
+          "guess": "FARAGE",
+          "confidence": 1.0
+        },
+        {
+          "word": "5A",
+          "guess": "RICE",
+          "confidence": 1.0
+        },
+        {
+          "word": "6D",
+          "guess": "EGYPT",
+          "confidence": 0.7
+        },
+        {
+          "word": "7A",
+          "guess": "GEMMA",
+          "confidence": 1.0
+        },
+        {
+          "word": "8A",
+          "guess": "HINTON",
+          "confidence": 1.0
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "NUCLEAR",
+          "confidence": 0.8
+        },
+        {
+          "word": "2A",
+          "guess": "LEEDS",
+          "confidence": 1.0
+        },
+        {
+          "word": "3D",
+          "guess": "DELO",
+          "confidence": 0.8
+        },
+        {
+          "word": "4A",
+          "guess": "FARAGE",
+          "confidence": 1.0
+        },
+        {
+          "word": "5A",
+          "guess": "RICE",
+          "confidence": 1.0
+        },
+        {
+          "word": "6D",
+          "guess": "EGYPT",
+          "confidence": 0.9
+        },
+        {
+          "word": "7A",
+          "guess": "GEMMA",
+          "confidence": 0.9
+        },
+        {
+          "word": "8A",
+          "guess": "HINTON",
+          "confidence": 0.6
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

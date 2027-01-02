@@ -2,28 +2,42 @@
   "puzzle_id": "eval-baseline-2026-12-29-1",
   "news_date": "2026-12-29",
   "grid": [
-    "#P###D###",
-    "ARTETA#R#",
-    "#I#I#V#U#",
-    "#C#S#I#L#",
-    "#E#E#SOL#",
-    "###N###I#",
-    "HOSKINS##",
-    "###O#####",
-    "WALTZ####"
+    "WOMBAT###",
+    "E##L#####",
+    "Y#BURNHAM",
+    "#H#N###U#",
+    "#A#T#GUS#",
+    "#V#####T#",
+    "#A#####R#",
+    "ANTHROPIC",
+    "#A#####A#"
   ],
   "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "WOMBAT",
+      "clue": "What type of baby marsupial was collected by Colin MacKenzie in 1924 for the National Museum of Australia?",
+      "topic": "entertainment",
+      "source": {
+        "title": "A book bound in human skin and a dog that convicted a killer: tell us about Australia\u2019s strangest museum exhibits",
+        "url": "https://www.theguardian.com/culture/2026/dec/30/a-book-bound-in-human-skin-and-a-dog-that-convicted-a-killer-tell-us-about-australias-strangest-museum-exhibits",
+        "published_date": "2026-12-29"
+      }
+    },
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 2,
-      "answer": "PRICE",
-      "clue": "Which legendary soprano became the first Black singer to perform a leading opera role on US television?",
-      "topic": "entertainment",
+      "col": 1,
+      "answer": "WEY",
+      "clue": "Along which Hampshire and Surrey river has a water vole reintroduction scheme brought Ratty back?",
+      "topic": "other",
       "source": {
-        "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
-        "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+        "title": "A \u2018plop\u2019 and tiny footprints: water vole scheme brings Ratty back to the Wey ",
+        "url": "https://www.theguardian.com/environment/2026/dec/29/water-vole-scheme-brings-ratty-back-river-wey",
         "published_date": "2026-12-29"
       }
     },
@@ -31,55 +45,55 @@
       "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 6,
-      "answer": "DAVIS",
-      "clue": "Which 10-time NBA All-Star player was traded to the Golden State Warriors?",
-      "topic": "sports",
+      "col": 4,
+      "answer": "BLUNT",
+      "clue": "What is the surname of the singer who responded to Richard E Grant on The Celebrity Traitors?",
+      "topic": "entertainment",
       "source": {
-        "title": "Warriors reportedly agree to trade Draymond Green to Wizards for Anthony Davis in blockbuster deal",
-        "url": "https://www.theguardian.com/sport/2026/dec/29/warriors-reportedly-agree-to-trade-draymond-green-to-wizards-for-anthony-davis-in-blockbuster-deal",
+        "title": "Low-budget vagina! Richard E Grant\u2019s gaffe! It\u2019s the most jaw-dropping TV moments of 2026",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/best-shocking-tv-moments-2026",
         "published_date": "2026-12-29"
       }
     },
     {
       "id": "3A",
       "direction": "across",
-      "row": 2,
-      "col": 1,
-      "answer": "ARTETA",
-      "clue": "Which Arsenal manager predicted that talented teenager Max Dowman would flourish if given more opportunities?",
-      "topic": "sports",
+      "row": 3,
+      "col": 3,
+      "answer": "BURNHAM",
+      "clue": "What is the surname of the UK prime minister who reposted Ed Miliband's statement on US strikes on Cuba?",
+      "topic": "current_affairs",
       "source": {
-        "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
-        "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+        "title": "Burnham avoids risk of retaliation by pulling punches over Trump\u2019s Cuba strikes ",
+        "url": "https://www.theguardian.com/politics/2026/dec/29/andy-burnham-avoids-risk-of-retaliation-by-pulling-punches-over-trumps-cuba-strikes-",
         "published_date": "2026-12-29"
       }
     },
     {
       "id": "4D",
       "direction": "down",
-      "row": 2,
-      "col": 4,
-      "answer": "EISENKOT",
-      "clue": "Who took power as Israel\u2019s new prime minister in December?",
-      "topic": "current_affairs",
+      "row": 3,
+      "col": 8,
+      "answer": "AUSTRIA",
+      "clue": "In which country did Robin Dixon and Tony Nash win Olympic bobsleigh gold in 1964?",
+      "topic": "sports",
       "source": {
-        "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
-        "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+        "title": "Robin Dixon obituary",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/robin-dixon-obituary-lord-glentoran-obituary",
         "published_date": "2026-12-29"
       }
     },
     {
       "id": "5D",
       "direction": "down",
-      "row": 2,
-      "col": 8,
-      "answer": "RULLI",
-      "clue": "Which goalkeeper made a decisive contribution for Everton against Manchester City after replacing Gianluigi Donnarumma?",
-      "topic": "sports",
+      "row": 4,
+      "col": 2,
+      "answer": "HAVANA",
+      "clue": "Which Cuban capital city was targeted in missile attacks launched by Washington?",
+      "topic": "current_affairs",
       "source": {
-        "title": "Manchester City drop Donnarumma then two points at improved Everton",
-        "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+        "title": "Burnham says UK \u2018can\u2019t support\u2019 Trump\u2019s strikes on Cuba as ministers urge de-escalation",
+        "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
         "published_date": "2026-12-29"
       }
     },
@@ -88,40 +102,26 @@
       "direction": "across",
       "row": 5,
       "col": 6,
-      "answer": "SOL",
-      "clue": "Who was the author's childhood best mate with whom he roamed the streets of New Farm?",
-      "topic": "other",
+      "answer": "GUS",
+      "clue": "What is the first name of the English cricketer who top-scored with 48 in the second Test defeat against South Africa?",
+      "topic": "sports",
       "source": {
-        "title": "The best money I ever spent was on a mulberry sapling. Homegrown fruit tastes like gaming the system",
-        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/30/the-best-money-i-ever-spent-was-on-a-mulberry-sapling-homegrown-fruit-tastes-like-gaming-the-system",
+        "title": "\u2018We\u2019re better than that\u2019: Stephen Fleming \u2018annoyed\u2019 by England\u2019s batting in Test defeat",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/were-better-than-that-stephen-fleming-annoyed-by-englands-batting-in-test-defeat",
         "published_date": "2026-12-29"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 7,
+      "row": 8,
       "col": 1,
-      "answer": "HOSKINS",
-      "clue": "Which actor lamented the 1993 Super Mario Bros movie disaster by saying he used to play King Lear?",
-      "topic": "entertainment",
-      "source": {
-        "title": "Why 2026 was the best year for gamer cinema yet",
-        "url": "https://www.theguardian.com/film/2026/dec/29/why-2026-was-the-best-year-for-gamer-cinema-yet",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
-      "id": "8A",
-      "direction": "across",
-      "row": 9,
-      "col": 1,
-      "answer": "WALTZ",
-      "clue": "Which US ambassador to the UN held up a poster showing the distance between Florida and Cuba?",
+      "answer": "ANTHROPIC",
+      "clue": "Which AI company turned off a fraud-prevention test called Umber Finch after privacy concerns?",
       "topic": "current_affairs",
       "source": {
-        "title": "\u2018Very basic and pretty old\u2019: images of alleged Cuban drones leave experts sceptical over threat to US ",
-        "url": "https://www.theguardian.com/world/2026/dec/29/images-alleged-cuban-drones-experts-sceptical-threat-us",
+        "title": "Anthropic turns off cybersecurity test after AI scanned users\u2019 desktops",
+        "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
         "published_date": "2026-12-29"
       }
     }
@@ -131,118 +131,142 @@
       "persona": "sports_fan",
       "attempts": [
         {
+          "word": "1A",
+          "guess": "WOMBAT",
+          "confidence": 0.9
+        },
+        {
           "word": "1D",
-          "guess": "PRICE"
+          "guess": "WEY",
+          "confidence": 1.0
         },
         {
           "word": "2D",
-          "guess": "DAVIS"
+          "guess": "BLAKE",
+          "confidence": 0.6
         },
         {
           "word": "3A",
-          "guess": "ARTETA"
-        },
-        {
-          "word": "5D",
-          "guess": "RULLI"
+          "guess": "BURNHAM",
+          "confidence": 0.9
         },
         {
           "word": "4D",
-          "guess": "BENNETT"
+          "guess": "AUSTRIA",
+          "confidence": 0.9
+        },
+        {
+          "word": "5D",
+          "guess": "HAVANA",
+          "confidence": 0.8
         },
         {
           "word": "6A",
-          "guess": "SAL"
+          "guess": "GUS",
+          "confidence": 0.9
         },
         {
           "word": "7A",
-          "guess": "HOSKINS"
-        },
-        {
-          "word": "8A",
-          "guess": "HALEY"
+          "guess": "ANTHROPIC",
+          "confidence": 0.9
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 7
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
+          "word": "1A",
+          "guess": "WOMBAT",
+          "confidence": 1.0
+        },
+        {
           "word": "1D",
-          "guess": "PRICE"
+          "guess": "WEY",
+          "confidence": 1.0
         },
         {
           "word": "2D",
-          "guess": "DAVIS"
+          "guess": "BLUNT",
+          "confidence": 1.0
         },
         {
           "word": "3A",
-          "guess": "ARTETA"
+          "guess": "BURNHAM",
+          "confidence": 0.9
         },
         {
           "word": "4D",
-          "guess": "ELALAMEIN"
+          "guess": "AUSTRIA",
+          "confidence": 0.9
         },
         {
           "word": "5D",
-          "guess": "PICKFORD"
+          "guess": "HAVANA",
+          "confidence": 1.0
         },
         {
           "word": "6A",
-          "guess": "SAM"
+          "guess": "LES",
+          "confidence": 0.8
         },
         {
           "word": "7A",
-          "guess": "HOSKINS"
-        },
-        {
-          "word": "8A",
-          "guess": "BURNH"
+          "guess": "ANTHROPIC",
+          "confidence": 0.9
         }
       ],
       "gave_up": false,
-      "words_solved": 4
+      "words_solved": 7
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "PRICE"
-        },
-        {
-          "word": "2D",
-          "guess": "DAVIS"
-        },
-        {
           "word": "3A",
-          "guess": "ARTETA"
-        },
-        {
-          "word": "4D",
-          "guess": "EISENKOT"
+          "guess": "BURNHAM",
+          "confidence": 1.0
         },
         {
           "word": "5D",
-          "guess": "PICKF"
+          "guess": "HAVANA",
+          "confidence": 1.0
         },
         {
-          "word": "6A",
-          "guess": "SAM"
+          "word": "1D",
+          "guess": "WEY",
+          "confidence": 1.0
         },
         {
           "word": "7A",
-          "guess": "BOBHOSK"
+          "guess": "ANTHROPIC",
+          "confidence": 1.0
         },
         {
-          "word": "8A",
-          "guess": "WALTZ"
+          "word": "4D",
+          "guess": "AUSTRIA",
+          "confidence": 0.9
+        },
+        {
+          "word": "1A",
+          "guess": "WOMBAT",
+          "confidence": 0.9
+        },
+        {
+          "word": "2D",
+          "guess": "BURNS",
+          "confidence": 0.4
+        },
+        {
+          "word": "6A",
+          "guess": "GUS",
+          "confidence": 0.2
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 7
     }
   ]
 }

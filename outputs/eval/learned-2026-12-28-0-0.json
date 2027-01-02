@@ -1,0 +1,272 @@
+{
+  "puzzle_id": "eval-learned-2026-12-28-0",
+  "news_date": "2026-12-28",
+  "grid": [
+    "##BITCOIN",
+    "#####O###",
+    "#####R#L#",
+    "#S##BAYER",
+    "KIKI#L#S#",
+    "#E#####T#",
+    "#SHANAHAN",
+    "#T#####T#",
+    "MACRON###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "BITCOIN",
+      "clue": "What prominent cryptocurrency lost almost half of its value in dollar terms during 2026?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+        "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "CORAL",
+      "clue": "What marine organisms did Stanford researchers find a way to reverse bleaching in?",
+      "topic": "other",
+      "source": {
+        "title": "Seven pieces of good US environment news that defied Trump\u2019s rollbacks",
+        "url": "https://www.theguardian.com/environment/2026/dec/28/good-environment-news-trump-rollbacks",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "LESTAT",
+      "clue": "Which vampire character became a glam-rock star in the third season of Anne Rice's adapted series?",
+      "topic": "entertainment",
+      "source": {
+        "title": "\u2018I carry with me an immortal erection!\u2019 The best TV you never watched in 2026",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/the-best-tv-you-never-watched-in-2026",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "SIESTA",
+      "clue": "What afternoon nap tradition does a working parent praise as self-care?",
+      "topic": "other",
+      "source": {
+        "title": "Tiny joys: As a working parent, an afternoon nap is not simply catching up on sleep \u2013 it\u2019s an act of self-care",
+        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/29/tiny-joys-working-parent-afternoon-nap-sleep-self-care",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "BAYER",
+      "clue": "Which drug company announced it would resume free early access schemes for cancer patients?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bayer to resume scheme giving UK patients early access to cancer drugs ",
+        "url": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "KIKI",
+      "clue": "What is the first name of the 13-year-old witch in the 1989 Studio Ghibli film set in Koriko?",
+      "topic": "entertainment",
+      "source": {
+        "title": "\u2018Whenever I feel like I\u2019ve lost my direction\u2019: why Kiki\u2019s Delivery Service is my feelgood movie",
+        "url": "https://www.theguardian.com/film/2026/dec/28/kikis-delivery-service-hayao-miyazaki-feelgood-movie",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "SHANAHAN",
+      "clue": "What is the surname of the 49ers head coach who has a 0-6 record against Andy Reid\u2019s Chiefs?",
+      "topic": "sports",
+      "source": {
+        "title": "The Chiefs remain Kyle Shanahan and the 49ers\u2019 dreaded white whale",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/kyle-shanahan-san-francisco-49ers-kansas-city-chiefs",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "MACRON",
+      "clue": "What is the surname of the French leader who accused the US of violating international law over Cuba?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK expresses \u2018concern\u2019 over US strike on Cuba without condemning Trump\u2019s actions",
+        "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BITCOIN",
+          "confidence": 1.0
+        },
+        {
+          "word": "2D",
+          "guess": "CORAL",
+          "confidence": 1.0
+        },
+        {
+          "word": "3D",
+          "guess": "LESTAT",
+          "confidence": 0.9
+        },
+        {
+          "word": "4D",
+          "guess": "SIESTA",
+          "confidence": 0.9
+        },
+        {
+          "word": "5A",
+          "guess": "BAYER",
+          "confidence": 1.0
+        },
+        {
+          "word": "6A",
+          "guess": "KIKI",
+          "confidence": 1.0
+        },
+        {
+          "word": "7A",
+          "guess": "SHANAHAN",
+          "confidence": 1.0
+        },
+        {
+          "word": "8A",
+          "guess": "MACRON",
+          "confidence": 0.7
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BITCOIN",
+          "confidence": 1.0
+        },
+        {
+          "word": "2D",
+          "guess": "CORAL",
+          "confidence": 0.9
+        },
+        {
+          "word": "3D",
+          "guess": "LESTAT",
+          "confidence": 1.0
+        },
+        {
+          "word": "4D",
+          "guess": "SIESTA",
+          "confidence": 0.8
+        },
+        {
+          "word": "5A",
+          "guess": "BAYER",
+          "confidence": 1.0
+        },
+        {
+          "word": "6A",
+          "guess": "KIKI",
+          "confidence": 1.0
+        },
+        {
+          "word": "7A",
+          "guess": "SHANAHAN",
+          "confidence": 1.0
+        },
+        {
+          "word": "8A",
+          "guess": "MACRON",
+          "confidence": 0.7
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BITCOIN",
+          "confidence": 1.0
+        },
+        {
+          "word": "5A",
+          "guess": "BAYER",
+          "confidence": 1.0
+        },
+        {
+          "word": "6A",
+          "guess": "KIKI",
+          "confidence": 1.0
+        },
+        {
+          "word": "7A",
+          "guess": "SHANAHAN",
+          "confidence": 1.0
+        },
+        {
+          "word": "8A",
+          "guess": "MACRON",
+          "confidence": 1.0
+        },
+        {
+          "word": "2D",
+          "guess": "CORAL",
+          "confidence": 0.9
+        },
+        {
+          "word": "3D",
+          "guess": "LESTAT",
+          "confidence": 0.9
+        },
+        {
+          "word": "4D",
+          "guess": "SIESTA",
+          "confidence": 0.9
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

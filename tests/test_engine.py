@@ -44,7 +44,10 @@ def fake_llm(role, system, prompt, temperature=0.0, salt="", tries=3, expect="")
             answers.append({"id": word_id, "guess": flat[number] if number % 4 else ""})
         return {"answers": answers}
     if "review" in system:
-        return {"reject": []}
+        flat = [w for words in FAKE.values() for w in words]
+        return {"reviews": [{"index": int(i), "your_answer": flat[int(n)],
+                             **dict.fromkeys(candidates.QUALITIES, True)}
+                            for i, n in re.findall(r"^(\d+)\. article .*item (\d+)$", prompt, re.M)]}
     out = []
     for i, block in enumerate(prompt.split("\n\n[")[0:]):
         match = re.search(r"Officials discussed the (\w+) on Tuesday", block)
@@ -70,7 +73,9 @@ class CandidateTests(unittest.TestCase):
     def test_rules(self):
         self.assertEqual(self.reason(), "")
         self.assertIn("gives away", self.reason(clue="A wicket-keeper's prize"))
-        self.assertIn("evidence", self.reason(evidence="A wicket fell."))
+        self.assertEqual(self.reason(evidence="A wicket fell."), "")  # repaired from the article
+        self.assertIn("evidence", self.reason(answer="ZEBRA", evidence="A zebra fell."))
+        self.assertEqual(self.reason(article="sports story 0 today"), "")
         self.assertIn("whole word", self.reason(answer="WICK"))
         self.assertIn("3-9", self.reason(answer="AB"))
 
@@ -83,9 +88,62 @@ class CandidateTests(unittest.TestCase):
         self.assertFalse(gives("ARTETA", "What is the surname of the Arsenal manager?",
                                "The Arsenal manager, Arteta, spoke."))
 
+    def test_unfair_clues_are_rejected(self):
+        for clue in ("Item found after his death", "Where did a strike kill seven?",
+                     "Surname of the late Aliens star", "Where was the fatal emergency?"):
+            self.assertIn("death", self.reason(clue=clue), clue)
+        self.assertEqual(self.reason(clue="It fell late on Friday"), "")
+        self.assertIn("vague", self.reason(clue="Player named in the cricket article"))
+        self.assertIn("more than one", self.reason(clue="Name one of two items"))
+        articles = fake_articles(self.day)
+        articles[0]["title"] = "A view from a reader | Letter"
+        self.assertIn("letter", candidates.check(self.raw(), articles, self.day, set())[1])
+        articles[0]["title"] = "Flow at Christmas | Brief letters"
+        self.assertIn("letter", candidates.check(self.raw(), articles, self.day, set())[1])
+        self.assertEqual(self.reason(article="[0]"), "")
+        self.assertEqual(self.reason(article="[0] (sports) Some headline"), "")
+
+    def test_diagnosis_and_crossings(self):
+        yes = {"solved": True}
+        no = {"solved": False}
+        results = {"sports_fan": no, "entertainment_fan": yes, "current_affairs_fan": yes}
+        self.assertIn("clue problem", learner.diagnose("sports", results)["diagnosis"])
+        self.assertEqual(learner.diagnose("other", dict.fromkeys(results, yes))
+                         ["observed_difficulty"], "easy")
+        placed = [{"answer": "CAT", "row": 0, "col": 0, "direction": "across"},
+                  {"answer": "COW", "row": 0, "col": 0, "direction": "down"}]
+        self.assertEqual(grid.crossings(placed), 1)
+
+    def test_grounded_player_only_uses_shown_words(self):
+        words = [{"id": "1A", "answer": "WICKET", "clue": "x", "row": 1, "col": 1,
+                  "direction": "across"}]
+        reply = {"answers": [{"id": "1A", "guess": "WICKET"}]}
+        shown = [{"title": "Rain stops play", "body": "", "topic": "sports"}]
+        reply["answers"][0]["evidence"] = "Rain stops play"
+        with mock.patch.object(llm, "ask_json", return_value=reply):
+            self.assertEqual(player.play("sports_fan", words, shown)["words_solved"], 1)
+            self.assertEqual(player.play("sports_fan", words, shown,
+                                         grounded=True)["words_solved"], 0)
+
+    def test_name_parts_and_vague_clues(self):
+        self.assertTrue(candidates.in_longer_name("REAL", "He will join Real Madrid."))
+        self.assertFalse(candidates.in_longer_name("SPAIN", "Prices stayed low in Spain."))
+        self.assertIn("vague", self.reason(clue="It opened the series"))
+
+    def test_article_only_needs_a_real_quote(self):
+        seen = " RAIN STOPS PLAY AT THE WICKET "
+        self.assertTrue(player._supported("WICKET", "Rain stops play at the wicket", seen))
+        self.assertFalse(player._supported("WICKET", "The wicket fell", seen))
+
     def test_wrong_date(self):
         self.assertIn("date", candidates.check(
             self.raw(), fake_articles("2026-11-01"), self.day, set())[1])
+
+    def test_old_stories_are_dropped(self):
+        base = fake_articles(self.day)[0]
+        old = dict(base, url="https://x/culture/2026/nov/27/a")
+        next_day = dict(base, url="https://x/media/2026/dec/02/b", title="other")
+        self.assertEqual(news.clean([old, next_day], self.day), [next_day])
 
     def test_news_dedupe_and_date(self):
         items = fake_articles(self.day)
@@ -93,7 +151,53 @@ class CandidateTests(unittest.TestCase):
         self.assertEqual(len(news.clean(items + [items[0], stale], self.day)), len(items))
 
 
+class ReviewTests(unittest.TestCase):
+    good = [{"answer": "WICKET", "clue": "c", "article": 0,
+             "evidence": "Officials discussed the wicket on Tuesday."}]
+
+    def verdict(self, **change):
+        base = {"index": 0, "your_answer": "wicket", **dict.fromkeys(candidates.QUALITIES, True)}
+        with mock.patch.object(llm, "ask_json",
+                               return_value={"reviews": [{**base, **change}]}) as model:
+            bad = candidates.review(self.good, fake_articles("2026-12-01"), "")
+        self.assertNotIn("WICKET", model.call_args.args[2].split("CLUES")[1])
+        return bad
+
+    def test_blind_review(self):
+        self.assertEqual(self.verdict(), {})
+        self.assertIn("solved blind", self.verdict(your_answer="MEDAL")[0])
+        self.assertIn("supported", self.verdict(supported=False)[0])
+        self.assertIn("fun", self.verdict(fun="yes")[0])
+        self.assertIn("no verdict", self.verdict(index=5)[0])
+        self.assertEqual(self.verdict(index="0"), {})
+        self.assertEqual(self.verdict(index=None), {})  # a complete list, read in order
+
+
+class FunTests(unittest.TestCase):
+    def test_headline_copies_and_too_many_names(self):
+        title = "Town votes to give bees legal rights today"
+        self.assertTrue(candidates.copies_headline("Which town votes to give bees legal rights?", title))
+        self.assertFalse(candidates.copies_headline("Which insects may soon win rights?", title))
+        named = [{"answer": w, "clue": "What is the surname?"} for w in ("AAA", "BBB", "CCC", "DDD")]
+        self.assertTrue(grid.clashes({"answer": "EEE", "clue": "Their surname?"}, named))
+        self.assertFalse(grid.clashes({"answer": "EEE", "clue": "Which insect?"}, named))
+
+
+class SameNameTests(unittest.TestCase):
+    def test_first_and_surname_are_not_both_used(self):
+        idris = {"answer": "IDRIS", "clue": "First name?", "title": "Friends Idris Elba and the King"}
+        self.assertTrue(grid.clashes({"answer": "ELBA", "clue": "Surname?"}, [idris]))
+        self.assertFalse(grid.clashes({"answer": "KING", "clue": "Who?"}, [idris]))
+
+
 class GridTests(unittest.TestCase):
+    def test_giveaway_and_same_story_words_are_not_combined(self):
+        hull = {"answer": "HULL", "clue": "Where did Egan score?", "article": 1}
+        egan = {"answer": "EGAN", "clue": "Who scored?", "article": 2}
+        self.assertTrue(grid.clashes(egan, [hull]))
+        self.assertTrue(grid.clashes({"answer": "C", "article": 1}, [hull, hull]))
+        self.assertFalse(grid.clashes({"answer": "TAX", "clue": "x", "article": 3}, [hull]))
+
     def test_grid_passes_official_checker(self):
         sample = read_json(ROOT / "sample_puzzle.json")
         cands = [{"answer": w["answer"], "clue": w["clue"], "topic": w["topic"],
@@ -166,6 +270,15 @@ class RegressionTests(unittest.TestCase):
         strategy = read_json(ROOT / "config" / "strategy.json")
         bad = [{"param": ["x"]}, {"param": "topic_mix", "from": [], "to": {}}, 5]
         self.assertEqual(learner.apply(strategy, bad), (strategy, []))
+
+
+class DiagnosisTests(unittest.TestCase):
+    def test_missed_clues_lead_to_a_rule(self):
+        row = {"diagnosis": "possible clue problem: x", "clue": "q", "mentions": 3}
+        strategy = read_json(ROOT / "config" / "strategy.json")
+        new, applied = learner.apply(strategy, learner.diagnosis_changes([row, row]))
+        self.assertEqual(applied[0]["param"], "add_rule")
+        self.assertEqual(learner.diagnosis_changes([row]), [])
 
 
 class LearnerTests(unittest.TestCase):

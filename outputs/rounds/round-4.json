@@ -10,165 +10,157 @@
   "puzzle_scores": [
     {
       "solved": {
-        "sports_fan": 4,
-        "entertainment_fan": 4,
-        "current_affairs_fan": 7
+        "sports_fan": 7,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 8
       },
-      "mean_deviation": 1.5,
-      "worst_deviation": 1.5,
+      "mean_deviation": 1.833,
+      "worst_deviation": 2.5,
       "in_target": 0,
-      "loss": 2.25
+      "loss": 3.083
     },
     {
       "solved": {
         "sports_fan": 6,
-        "entertainment_fan": 6,
-        "current_affairs_fan": 5
+        "entertainment_fan": 8,
+        "current_affairs_fan": 6
       },
-      "mean_deviation": 0.5,
-      "worst_deviation": 0.5,
-      "in_target": 3,
-      "loss": 0.75
+      "mean_deviation": 1.167,
+      "worst_deviation": 2.5,
+      "in_target": 2,
+      "loss": 2.417
     }
   ],
   "articles": 39,
   "batches": 5,
-  "valid_candidates": 56,
+  "valid_candidates": 35,
   "rejected": [
     {
-      "answer": "Leeds",
-      "reason": "clue gives the other part of the name"
-    },
-    {
-      "answer": "Berlin",
+      "answer": "Huskies",
       "reason": "answer is not a whole word in the evidence"
     },
     {
-      "answer": "Bees",
-      "reason": "duplicate answer"
-    },
-    {
-      "answer": "ZELLER",
+      "answer": "France",
       "reason": "answer is not a whole word in the evidence"
     },
     {
-      "answer": "TRENT",
-      "reason": "answer is not a whole word in the evidence"
-    },
-    {
-      "answer": "SLOANE",
-      "reason": "answer is not a whole word in the evidence"
-    },
-    {
-      "answer": "PAWLOWSKI",
-      "reason": "answer is not a whole word in the evidence"
-    },
-    {
-      "answer": "BARROW",
-      "reason": "answer is not a whole word in the evidence"
-    },
-    {
-      "answer": "AUSTIN",
-      "reason": "answer is not a whole word in the evidence"
-    },
-    {
-      "answer": "SAINSBURY",
-      "reason": "answer is not a whole word in the evidence"
-    },
-    {
-      "answer": "HURON",
-      "reason": "clue gives away the answer"
-    },
-    {
-      "answer": "GLOUCESTER",
+      "answer": "Hydromatic",
       "reason": "answer must be 3-9 letters A-Z"
     },
     {
-      "answer": "ROWLAND",
-      "reason": "evidence not found in article"
+      "answer": "Starliner",
+      "reason": "clue does not say which part of the name"
     },
     {
-      "answer": "ELSTREE",
+      "answer": "Switzerland",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "Alaska",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Austria",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Caddis",
+      "reason": "clue does not say which part of the name"
+    },
+    {
+      "answer": "Spotify",
       "reason": "clue gives the other part of the name"
     },
     {
-      "answer": "ROWLING",
+      "answer": "Queen",
+      "reason": "clue gives away the answer"
+    },
+    {
+      "answer": "Studiocanal",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "Elstree",
+      "reason": "clue gives the other part of the name"
+    },
+    {
+      "answer": "Rowling",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Gloucester",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "Salford",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "Spurs",
+      "reason": "clue is too vague"
+    },
+    {
+      "answer": "Oxford",
+      "reason": "clue does not say which part of the name"
+    },
+    {
+      "answer": "Teletskoye",
+      "reason": "answer must be 3-9 letters A-Z"
+    },
+    {
+      "answer": "Palestine",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "ROWLAND",
+      "reason": "reviewer: not familiar: The clue is supported, but the name of a lion from 1937 is not generally familiar."
+    },
+    {
+      "answer": "BYRD",
+      "reason": "reviewer: not familiar: The researcher is not a familiar person to a general reader."
+    },
+    {
+      "answer": "STUBB",
+      "reason": "reviewer: not familiar: The president of Finland is not a familiar name to general readers."
+    },
+    {
+      "answer": "HURON",
+      "reason": "clue gives the other part of the name"
+    },
+    {
+      "answer": "AMANDA",
+      "reason": "clue gives away the answer"
+    },
+    {
+      "answer": "FINLAND",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "RAMS",
+      "reason": "clue does not say which part of the name"
+    },
+    {
+      "answer": "SHARKS",
+      "reason": "clue gives the other part of the name"
+    },
+    {
+      "answer": "OZONE",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "SANT",
       "reason": "answer is not a whole word in the evidence"
     },
     {
       "answer": "MOG",
+      "reason": "clue does not say which part of the name"
+    },
+    {
+      "answer": "TOKYO",
       "reason": "answer is not a whole word in the evidence"
     },
     {
-      "answer": "TAYLOR",
-      "reason": "answer is not a whole word in the evidence"
-    },
-    {
-      "answer": "ABAZA",
-      "reason": "answer is not a whole word in the evidence"
-    },
-    {
-      "answer": "Lausanne",
-      "reason": "answer is not a whole word in the evidence"
-    },
-    {
-      "answer": "Amanda",
-      "reason": "clue gives away the answer"
-    },
-    {
-      "answer": "Abaza",
-      "reason": "answer is not a whole word in the evidence"
-    },
-    {
-      "answer": "SALE",
-      "reason": "answer is not a whole word in the evidence"
-    },
-    {
-      "answer": "LIVERPOOL",
-      "reason": "answer is not a whole word in the evidence"
-    },
-    {
-      "answer": "OPRAH",
-      "reason": "answer is not a whole word in the evidence"
-    },
-    {
-      "answer": "OPELL",
-      "reason": "answer is not a whole word in the evidence"
-    },
-    {
-      "answer": "ABAZA",
-      "reason": "answer is not a whole word in the evidence"
-    },
-    {
-      "answer": "QUEEN",
-      "reason": "answer is not a whole word in the evidence"
-    },
-    {
-      "answer": "MAAN",
-      "reason": "answer is not a whole word in the evidence"
-    },
-    {
-      "answer": "SUDAN",
-      "reason": "evidence not found in article"
-    },
-    {
-      "answer": "ROME",
-      "reason": "answer is not a whole word in the evidence"
-    },
-    {
-      "answer": "HURON",
-      "reason": "clue gives the other part of the name"
-    },
-    {
-      "answer": "HUNT",
-      "reason": "answer is not a whole word in the evidence"
-    },
-    {
-      "answer": "BUSH",
-      "reason": "answer is not a whole word in the evidence"
-    },
-    {
-      "answer": "RODGERS",
+      "answer": "GLASGOW",
       "reason": "answer is not a whole word in the evidence"
     },
     {
@@ -176,94 +168,190 @@
       "reason": "answer must be 3-9 letters A-Z"
     },
     {
-      "answer": "PAVLOV",
+      "answer": "KAREN",
       "reason": "answer is not a whole word in the evidence"
     },
     {
-      "answer": "MIND",
+      "answer": "KIEV",
       "reason": "answer is not a whole word in the evidence"
     },
     {
-      "answer": "BARK",
+      "answer": "RADIO",
       "reason": "answer is not a whole word in the evidence"
     },
     {
-      "answer": "GAZA",
-      "reason": "evidence not found in article"
+      "answer": "LEO",
+      "reason": "clue does not say which part of the name"
     },
     {
-      "answer": "TRENTO",
+      "answer": "BOXING",
+      "reason": "clue gives the other part of the name"
+    },
+    {
+      "answer": "MUMBAI",
       "reason": "answer is not a whole word in the evidence"
     },
     {
-      "answer": "MERCURY",
+      "answer": "BOXING",
       "reason": "answer is not a whole word in the evidence"
     },
     {
-      "answer": "AUSTIN",
+      "answer": "ELSTREE",
+      "reason": "clue gives the other part of the name"
+    },
+    {
+      "answer": "BRYAN",
       "reason": "answer is not a whole word in the evidence"
     },
     {
-      "answer": "BOHR",
+      "answer": "MARS",
       "reason": "answer is not a whole word in the evidence"
     },
     {
-      "answer": "KNOB",
+      "answer": "OPERA",
       "reason": "answer is not a whole word in the evidence"
     },
     {
-      "answer": "PARMA",
+      "answer": "ABAZA",
+      "reason": "reviewer: not familiar: Unfamiliar Siberian town, but answers the clue precisely."
+    },
+    {
+      "answer": "ROWLAND",
+      "reason": "reviewer: not familiar: Delightful and surprising historical fact from the article."
+    },
+    {
+      "answer": "Rams",
+      "reason": "clue does not say which part of the name"
+    },
+    {
+      "answer": "Caddis",
+      "reason": "clue does not say which part of the name"
+    },
+    {
+      "answer": "HURON",
+      "reason": "clue gives away the answer"
+    },
+    {
+      "answer": "FINLAND",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "BEES",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "BLOQUEEN",
+      "reason": "clue does not say which part of the name"
+    },
+    {
+      "answer": "STABLER",
       "reason": "answer is not a whole word in the evidence"
     },
     {
-      "answer": "ALEXANDRA",
+      "answer": "RIDGELEY",
+      "reason": "reviewer: solved blind as MICHAEL, so unclear or wrong"
+    },
+    {
+      "answer": "ABAZA",
+      "reason": "reviewer: not familiar: The town name is mentioned in the text, but it is not familiar to a general reader."
+    },
+    {
+      "answer": "SAIL",
+      "reason": "clue gives away the answer"
+    },
+    {
+      "answer": "SHARKS",
+      "reason": "clue gives the other part of the name"
+    },
+    {
+      "answer": "STARK",
       "reason": "answer is not a whole word in the evidence"
     },
     {
-      "answer": "JODL",
+      "answer": "TOTE",
       "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "RIDGE",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "MOG",
+      "reason": "clue does not say which part of the name"
+    },
+    {
+      "answer": "HAGEN",
+      "reason": "answer is not a whole word in the evidence"
+    },
+    {
+      "answer": "DISC",
+      "reason": "article is a reader's letter"
+    },
+    {
+      "answer": "FINLAND",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "BEES",
+      "reason": "duplicate answer"
+    },
+    {
+      "answer": "BYRD",
+      "reason": "clue gives the other part of the name"
+    },
+    {
+      "answer": "DEBT",
+      "reason": "reviewer: not one_answer, familiar: The answer to the question is a large number (27bn), but the clue asks for a 4 letter word which does not fit."
+    },
+    {
+      "answer": "BEAR",
+      "reason": "reviewer: not fun: The clue touches on bear attacks, but it is clear, supported and has one answer."
+    },
+    {
+      "answer": "STUBB",
+      "reason": "reviewer: not familiar: The clue is fully supported by the article and meets all criteria."
     }
   ],
-  "strategy_fit": -2.562,
+  "strategy_fit": -3.625,
   "creator_models": [
     "gemini:gemini-3.5-flash-lite"
   ],
   "answers": [
-    "MANN",
-    "RAMS",
-    "ACHESON",
-    "WHAM",
-    "AINTREE",
-    "BABOO",
-    "BYRD",
-    "SUDAN",
-    "WHAM",
-    "LUCY",
-    "PESKOV",
-    "RUTTE",
-    "TRIBE",
-    "RAMSEY",
+    "DRONE",
+    "IRAN",
+    "CURTIS",
+    "CHELSEA",
     "STUBB",
-    "BYRD"
+    "QUEEN",
+    "BEES",
+    "SALE",
+    "WHAM",
+    "FINLAND",
+    "CHELSEA",
+    "HMRC",
+    "RAMSEY",
+    "PUNCH",
+    "MOON",
+    "DRONE"
   ],
   "solved": {
-    "sports_fan": 5.0,
-    "entertainment_fan": 5.0,
-    "current_affairs_fan": 6.0
+    "sports_fan": 6.5,
+    "entertainment_fan": 7.5,
+    "current_affairs_fan": 7.0
   },
   "strategy_before": {
     "topic_mix": {
       "sports": 2,
       "entertainment": 2,
-      "current_affairs": 3,
-      "other": 1
+      "current_affairs": 2,
+      "other": 2
     },
     "difficulty": {
       "easy": 3,
       "medium": 4,
       "hard": 1
     },
-    "headline_words": 5,
+    "headline_words": 3,
     "target_length": 5,
     "clue_rules": [
       "Write one clear sentence of at most 15 words.",
@@ -273,87 +361,94 @@
   },
   "score": {
     "solved": {
-      "sports_fan": 5.0,
-      "entertainment_fan": 5.0,
-      "current_affairs_fan": 6.0
+      "sports_fan": 6.5,
+      "entertainment_fan": 7.5,
+      "current_affairs_fan": 7.0
     },
-    "mean_deviation": 1.0,
-    "worst_deviation": 1.0,
+    "mean_deviation": 1.5,
+    "worst_deviation": 2.5,
     "in_target": 0,
-    "loss": 1.5
+    "loss": 2.75
   },
   "champion_score": {
     "solved": {
-      "sports_fan": 5.0,
-      "entertainment_fan": 5.0,
-      "current_affairs_fan": 6.0
+      "sports_fan": 7.5,
+      "entertainment_fan": 7.0,
+      "current_affairs_fan": 7.5
     },
-    "mean_deviation": 1.0,
-    "worst_deviation": 1.0,
+    "mean_deviation": 1.833,
+    "worst_deviation": 2.5,
     "in_target": 0,
-    "loss": 1.5
+    "loss": 3.083
   },
   "strategy_verdict": "kept",
   "analysis": {
     "sports_fan": {
+      "other": "4/4",
+      "body": "6/9",
+      "medium": "3/4",
+      "current_affairs": "3/4",
+      "easy": "9/10",
       "entertainment": "3/4",
-      "body": "5/11",
-      "medium": "5/8",
-      "sports": "4/4",
-      "headline": "5/5",
-      "easy": "5/6",
-      "current_affairs": "3/6",
-      "hard": "0/2",
-      "other": "0/2"
+      "sports": "3/4",
+      "hard": "1/2",
+      "headline": "7/7"
     },
     "entertainment_fan": {
+      "other": "4/4",
+      "body": "8/9",
+      "medium": "4/4",
+      "current_affairs": "3/4",
+      "easy": "9/10",
       "entertainment": "4/4",
-      "body": "5/11",
-      "medium": "4/8",
-      "sports": "3/4",
-      "headline": "5/5",
-      "easy": "6/6",
-      "current_affairs": "3/6",
-      "hard": "0/2",
-      "other": "0/2"
+      "sports": "4/4",
+      "hard": "2/2",
+      "headline": "7/7"
     },
     "current_affairs_fan": {
+      "other": "4/4",
+      "body": "7/9",
+      "medium": "3/4",
+      "current_affairs": "4/4",
+      "easy": "10/10",
       "entertainment": "3/4",
-      "body": "7/11",
-      "medium": "6/8",
       "sports": "3/4",
-      "headline": "5/5",
-      "easy": "5/6",
-      "current_affairs": "6/6",
       "hard": "1/2",
-      "other": "0/2"
+      "headline": "7/7"
     }
   },
   "observations": [
-    "Current affairs fan performed best (6/8), while sports and entertainment fans each solved 5/8.",
-    "Body clues caused almost all failures (e.g., 'What is the surname of the researcher working on autonomous algae-cleaning drones at Caddis Technologies?'), which were missed by all three players.",
-    "Headline visibility clues were solved 100% across the board (5/5 for all players)."
+    "Many clues are marked as 'every persona solved it: possibly too easy' or give away the answer through headline visibility.",
+    "Clue for the London football club puzzle 2: 'Name the London football club associated with the legendary 1937 Christmas Day fog match.' resulted in a possible clue problem where the sports fan missed it.",
+    "Headline words are currently set to 3, which may be leaking too much information and making things too easy."
   ],
   "weaknesses": [
-    "Body clues with specific names or obscure researcher details are too difficult when players rely only on headlines for non-topic areas.",
-    "The 'other' topic category resulted in 0/2 overall because it falls outside the players' core reading topics."
+    "Too many clues are rated 'easy' with 100% solve rates across all personas.",
+    "Headline clues are too easily guessed without reading articles."
   ],
-  "expected_outcome": "Increasing headline words will shift more clues into the high-success headline visibility tier, raising overall solved counts and reducing loss.",
-  "changes": [],
-  "change_source": "rules",
+  "expected_outcome": "Reducing headline words and increasing overall difficulty mix will decrease the number of overly easy clues, while the new rule will prevent direct date-matching cheats.",
+  "changes": [
+    {
+      "param": "headline_words",
+      "delta": -1,
+      "reason": "headlines gave answers away",
+      "evidence": "Which insects are on the brink of being granted rights as sentient beings by an Italian town? | What is the first word of the rugby club's name where Alex Sanderson serves as director of rugby?"
+    }
+  ],
+  "change_source": "diagnosis",
   "strategy_after": {
     "topic_mix": {
       "sports": 2,
       "entertainment": 2,
-      "current_affairs": 3,
-      "other": 1
+      "current_affairs": 2,
+      "other": 2
     },
     "difficulty": {
       "easy": 3,
       "medium": 4,
       "hard": 1
     },
-    "headline_words": 5,
+    "headline_words": 2,
     "target_length": 5,
     "clue_rules": [
       "Write one clear sentence of at most 15 words.",
@@ -363,20 +458,20 @@
   },
   "next_strategy_tested": true,
   "best_so_far": {
-    "round": 2,
+    "round": 4,
     "strategy": {
       "topic_mix": {
         "sports": 2,
         "entertainment": 2,
-        "current_affairs": 3,
-        "other": 1
+        "current_affairs": 2,
+        "other": 2
       },
       "difficulty": {
         "easy": 3,
         "medium": 4,
         "hard": 1
       },
-      "headline_words": 5,
+      "headline_words": 3,
       "target_length": 5,
       "clue_rules": [
         "Write one clear sentence of at most 15 words.",
@@ -386,14 +481,14 @@
     },
     "score": {
       "solved": {
-        "sports_fan": 5.0,
-        "entertainment_fan": 5.0,
-        "current_affairs_fan": 6.0
+        "sports_fan": 6.5,
+        "entertainment_fan": 7.5,
+        "current_affairs_fan": 7.0
       },
-      "mean_deviation": 1.0,
-      "worst_deviation": 1.0,
+      "mean_deviation": 1.5,
+      "worst_deviation": 2.5,
       "in_target": 0,
-      "loss": 1.5
+      "loss": 2.75
     }
   }
 }

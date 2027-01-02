@@ -1,0 +1,272 @@
+{
+  "puzzle_id": "eval-baseline-2026-12-28-0",
+  "news_date": "2026-12-28",
+  "grid": [
+    "##FULHAM#",
+    "#####A###",
+    "##B##V###",
+    "BURNHAM#W",
+    "L#A##N##A",
+    "O#Z#BAYER",
+    "N#I#####S",
+    "D#LEEDS#A",
+    "E#######W"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "FULHAM",
+      "clue": "Which Premier League football club considered appointing V\u00edtor Pereira as manager?",
+      "topic": "sports",
+      "source": {
+        "title": "Fulham eye V\u00edtor Pereira as replacement for under-fire Arbeloa",
+        "url": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "HAVANA",
+      "clue": "Which Cuban port city was targeted in a series of US bomb blasts?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Flashbacks to 1962: Havana raid stirs memories of Cuban missile crisis",
+        "url": "https://www.theguardian.com/world/2026/dec/28/from-blockade-to-bombing-how-the-us-returned-to-combat-in-cuba",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "BRAZIL",
+      "clue": "Which largest democracy in Latin America denounced the US military strikes on Cuba?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Brazil leads leftwing Latin America in denouncing Trump\u2019s Cuba attack",
+        "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "BURNHAM",
+      "clue": "What is the surname of the UK prime minister who announced a 10-year plan called Hope for Britain?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "\u2018Just give him a chance\u2019: Andy Burnham\u2019s constituents on his first months in office",
+        "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "BLONDE",
+      "clue": "What is the title of Frank Ocean\u2019s previous studio album released a decade ago?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Frank Ocean\u2019s first song in six years stunningly evokes Christmas heartache \u2013 and new year\u2019s resolve",
+        "url": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "WARSAW",
+      "clue": "In which European capital city does Charli xcx wander unnoticed in the micro-budget film Erupcja?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The best films of 2026 \u2026 you might not have seen",
+        "url": "https://www.theguardian.com/culture/2026/dec/28/best-films-2026-you-might-not-have-seen",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "BAYER",
+      "clue": "Which pharmaceutical company resumed its free early access scheme for cancer drugs after a VAT change?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bayer to resume scheme giving UK patients early access to cancer drugs ",
+        "url": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "LEEDS",
+      "clue": "Which football club did Carlos Corber\u00e1n work for as a coach under Marcelo Bielsa?",
+      "topic": "sports",
+      "source": {
+        "title": "Ipswich in advanced talks with Carlos Corber\u00e1n over becoming head coach",
+        "url": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "FULHAM",
+          "confidence": 1.0
+        },
+        {
+          "word": "2D",
+          "guess": "HAVANA",
+          "confidence": 0.9
+        },
+        {
+          "word": "3D",
+          "guess": "BRAZIL",
+          "confidence": 1.0
+        },
+        {
+          "word": "4A",
+          "guess": "BURNHAM",
+          "confidence": 0.8
+        },
+        {
+          "word": "6A",
+          "guess": "BAYER",
+          "confidence": 1.0
+        },
+        {
+          "word": "7A",
+          "guess": "LEEDS",
+          "confidence": 1.0
+        },
+        {
+          "word": "4D",
+          "guess": "BLONDE",
+          "confidence": 0.9
+        },
+        {
+          "word": "5D",
+          "guess": "BERLIN",
+          "confidence": 0.4
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "FULHAM",
+          "confidence": 1.0
+        },
+        {
+          "word": "2D",
+          "guess": "HAVANA",
+          "confidence": 1.0
+        },
+        {
+          "word": "3D",
+          "guess": "BRAZIL",
+          "confidence": 1.0
+        },
+        {
+          "word": "4A",
+          "guess": "BURNHAM",
+          "confidence": 0.8
+        },
+        {
+          "word": "4D",
+          "guess": "BLONDE",
+          "confidence": 1.0
+        },
+        {
+          "word": "5D",
+          "guess": "WARSAW",
+          "confidence": 1.0
+        },
+        {
+          "word": "6A",
+          "guess": "BAYER",
+          "confidence": 1.0
+        },
+        {
+          "word": "7A",
+          "guess": "LEEDS",
+          "confidence": 0.9
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "FULHAM",
+          "confidence": 1.0
+        },
+        {
+          "word": "2D",
+          "guess": "HAVANA",
+          "confidence": 1.0
+        },
+        {
+          "word": "3D",
+          "guess": "BRAZIL",
+          "confidence": 1.0
+        },
+        {
+          "word": "4A",
+          "guess": "BURNHAM",
+          "confidence": 1.0
+        },
+        {
+          "word": "6A",
+          "guess": "BAYER",
+          "confidence": 1.0
+        },
+        {
+          "word": "7A",
+          "guess": "LEEDS",
+          "confidence": 0.9
+        },
+        {
+          "word": "4D",
+          "guess": "BLONDE",
+          "confidence": 0.9
+        },
+        {
+          "word": "5D",
+          "guess": "PRAGUE",
+          "confidence": 0.4
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

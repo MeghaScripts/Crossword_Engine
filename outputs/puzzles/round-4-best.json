@@ -1,0 +1,272 @@
+{
+  "puzzle_id": "round-4-best",
+  "news_date": "2026-12-25",
+  "grid": [
+    "MOSCOW###",
+    "#####I##F",
+    "#W###L##I",
+    "#H#R#L##N",
+    "GAZA#I##L",
+    "#M#M#A##A",
+    "###S#MANN",
+    "##BEES##D",
+    "###Y#####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "MOSCOW",
+      "clue": "Which Russian city's spokesperson Dmitry Peskov stated that the holiday truce in Ukraine was still working?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes ",
+        "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "WILLIAMS",
+      "clue": "What is the surname of the former Wales international who held talks for the Swansea City and Bristol City roles?",
+      "topic": "sports",
+      "source": {
+        "title": "Aaron Ramsey is Bristol City\u2019s top target after impressive start to managerial career",
+        "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "FINLAND",
+      "clue": "Which country's air force intercepted a suspected Russian cruise missile violating its airspace?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+        "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "WHAM",
+      "clue": "Which music duo secured the UK Christmas No 1 with their festive classic Last Christmas?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Wham!\u2019s Last Christmas becomes UK Christmas No 1 for third time",
+        "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "RAMSEY",
+      "clue": "What is the surname of Oxford United's manager who emerged as Bristol City's top target for their vacancy?",
+      "topic": "sports",
+      "source": {
+        "title": "Aaron Ramsey is Bristol City\u2019s top target after impressive start to managerial career",
+        "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "GAZA",
+      "clue": "In what Middle Eastern territory did Pope Leo decry the suffering of civilians receiving insufficient aid during his Christmas message?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pope Leo laments \u2018darkness of wars\u2019 and warns of AI risks in Christmas message",
+        "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 6,
+      "answer": "MANN",
+      "clue": "What is the surname of the feted German author featured in Pawe\u0142 Pawlikowski\u2019s film Fatherland?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Fatherland to Obsession: the seven best films to watch on TV this week",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/the-seven-best-films-to-watch-on-tv-this-week",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "BEES",
+      "clue": "Which insects are the focus of an Italian town's historic vote granting them rights as sentient beings?",
+      "topic": "other",
+      "source": {
+        "title": "Italian town votes on granting rights to bees as sentient beings in European first",
+        "url": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MOSCOW",
+          "confidence": 0.8
+        },
+        {
+          "word": "2D",
+          "guess": "WILLIAMS",
+          "confidence": 0.9
+        },
+        {
+          "word": "3D",
+          "guess": "FINLAND",
+          "confidence": 0.9
+        },
+        {
+          "word": "4D",
+          "guess": "WHAM",
+          "confidence": 1.0
+        },
+        {
+          "word": "5D",
+          "guess": "RAMSEY",
+          "confidence": 0.9
+        },
+        {
+          "word": "6A",
+          "guess": "GAZA",
+          "confidence": 0.7
+        },
+        {
+          "word": "7A",
+          "guess": "MANN",
+          "confidence": 0.9
+        },
+        {
+          "word": "8A",
+          "guess": "BEES",
+          "confidence": 1.0
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MOSCOW",
+          "confidence": 0.9
+        },
+        {
+          "word": "2D",
+          "guess": "RAMSEY",
+          "confidence": 0.9
+        },
+        {
+          "word": "3D",
+          "guess": "FINLAND",
+          "confidence": 1.0
+        },
+        {
+          "word": "4D",
+          "guess": "WHAM",
+          "confidence": 1.0
+        },
+        {
+          "word": "5D",
+          "guess": "RAMSEY",
+          "confidence": 0.8
+        },
+        {
+          "word": "6A",
+          "guess": "GAZA",
+          "confidence": 0.7
+        },
+        {
+          "word": "7A",
+          "guess": "MANN",
+          "confidence": 1.0
+        },
+        {
+          "word": "8A",
+          "guess": "BEES",
+          "confidence": 1.0
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MOSCOW",
+          "confidence": 1.0
+        },
+        {
+          "word": "2D",
+          "guess": "RAMSEY",
+          "confidence": 0.9
+        },
+        {
+          "word": "3D",
+          "guess": "FINLAND",
+          "confidence": 1.0
+        },
+        {
+          "word": "4D",
+          "guess": "WHAM",
+          "confidence": 1.0
+        },
+        {
+          "word": "5D",
+          "guess": "RAMSEY",
+          "confidence": 0.8
+        },
+        {
+          "word": "6A",
+          "guess": "GAZA",
+          "confidence": 1.0
+        },
+        {
+          "word": "7A",
+          "guess": "MANN",
+          "confidence": 0.8
+        },
+        {
+          "word": "8A",
+          "guess": "BEES",
+          "confidence": 1.0
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

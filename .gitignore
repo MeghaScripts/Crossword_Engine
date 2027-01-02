@@ -4,6 +4,7 @@ __pycache__/
 data/cache/
 data/news/
 outputs/run.log
+outputs/activity.jsonl
 data/retries/
 outputs/ui/
 .venv/

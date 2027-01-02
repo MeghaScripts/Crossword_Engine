@@ -2,28 +2,28 @@
   "puzzle_id": "round-2-best",
   "news_date": "2026-12-23",
   "grid": [
-    "EISENKOT#",
-    "##O####U#",
-    "##D####M#",
-    "##A##S#B#",
-    "####BELL#",
-    "#L###L#R#",
-    "QUENTIN##",
-    "#P###G###",
-    "KERR#####"
+    "####H#B##",
+    "####U#O#L",
+    "MISTLETOE",
+    "####L#S#E",
+    "#H#S##W#D",
+    "LUPE##A#S",
+    "#A#LEONE#",
+    "#N#I##A##",
+    "#G#G#####"
   ],
   "words": [
     {
-      "id": "1A",
-      "direction": "across",
+      "id": "1D",
+      "direction": "down",
       "row": 1,
-      "col": 1,
-      "answer": "EISENKOT",
-      "clue": "What is the surname of the new Israeli prime minister who visited Mar-a-Lago?",
-      "topic": "current_affairs",
+      "col": 5,
+      "answer": "HULL",
+      "clue": "Against which football club did Gianluigi Donnarumma commit a goal-causing error for Manchester City?",
+      "topic": "sports",
       "source": {
-        "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-        "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+        "title": "Maresca has no regrets over Trafford sale despite Donnarumma\u2019s \u2018mistakes\u2019",
+        "url": "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma",
         "published_date": "2026-12-23"
       }
     },
@@ -31,37 +31,65 @@
       "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 3,
-      "answer": "SODA",
-      "clue": "What is the second part of the stage name of Australian artist Brae Luafalealo?",
-      "topic": "entertainment",
+      "col": 7,
+      "answer": "BOTSWANA",
+      "clue": "In which country is the 3.7bn-year-old craton where geologists found an ancient fault reawakening?",
+      "topic": "other",
       "source": {
-        "title": "\u2018I feel like a walking miracle\u2019: from Terrigal to Tokyo, Boy Soda closes out the year on a high",
-        "url": "https://www.theguardian.com/music/2026/dec/24/i-feel-like-a-walking-miracle-from-terrigal-to-tokyo-boy-soda-closes-out-the-year-on-a-high",
+        "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+        "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
         "published_date": "2026-12-23"
       }
     },
     {
       "id": "3D",
       "direction": "down",
-      "row": 1,
-      "col": 8,
-      "answer": "TUMBLR",
-      "clue": "Which blogging website was the first to leak the author's email address since 2013?",
-      "topic": "current_affairs",
+      "row": 2,
+      "col": 9,
+      "answer": "LEEDS",
+      "clue": "Which football club bought James Trafford for \u00a345m from Manchester City in August?",
+      "topic": "sports",
       "source": {
-        "title": "I tried to delete my online accounts to protect myself from cyber-attacks. Here\u2019s what happened ",
-        "url": "https://www.theguardian.com/technology/2026/dec/24/data-deletion-cyber-breach-protection-australia",
+        "title": "Maresca has no regrets over Trafford sale despite Donnarumma\u2019s \u2018mistakes\u2019",
+        "url": "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma",
         "published_date": "2026-12-23"
       }
     },
     {
-      "id": "4D",
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "MISTLETOE",
+      "clue": "Which festive parasitic plant broke the world record for the largest assembled genome?",
+      "topic": "other",
+      "source": {
+        "title": "Mistletoe claims world record for largest genome ever assembled",
+        "url": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5D",
       "direction": "down",
-      "row": 4,
-      "col": 6,
+      "row": 5,
+      "col": 2,
+      "answer": "HUANG",
+      "clue": "What is the surname of the Nvidia CEO whose personal life led to US export controls disrupting the AI chip market?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+        "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
       "answer": "SELIG",
-      "clue": "What was the surname of baseball's interim commissioner who admired Pete Rozelle?",
+      "clue": "What was the surname of the interim baseball commissioner who admired Pete Rozelle and owned the Milwaukee Brewers?",
       "topic": "sports",
       "source": {
         "title": "Baseball wants to be the NFL. It should be careful what it wishes for | Howard Bryant",
@@ -70,26 +98,12 @@
       }
     },
     {
-      "id": "5A",
+      "id": "7A",
       "direction": "across",
-      "row": 5,
-      "col": 5,
-      "answer": "BELL",
-      "clue": "What is the surname of the author who wrote about facing the first Christmas without a loved one?",
-      "topic": "other",
-      "source": {
-        "title": "Grief experienced as a child bereaved at this time of year can cast a long shadow | Letter",
-        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/23/grief-experienced-as-a-child-bereaved-at-this-time-of-year-can-cast-a-long-shadow",
-        "published_date": "2026-12-23"
-      }
-    },
-    {
-      "id": "6D",
-      "direction": "down",
       "row": 6,
-      "col": 2,
+      "col": 1,
       "answer": "LUPE",
-      "clue": "What is the surname of the star of Nobody Wants This who is expecting her second child?",
+      "clue": "What is the surname of the actor starring in Nobody Wants This who shared pregnancy news alongside wedding stories?",
       "topic": "entertainment",
       "source": {
         "title": "\u2018I was proud of growing bigger on camera\u2019: Justine Lupe on pregnancy, sex anthems and TV\u2019s kiss of the year",
@@ -98,30 +112,16 @@
       }
     },
     {
-      "id": "7A",
-      "direction": "across",
-      "row": 7,
-      "col": 1,
-      "answer": "QUENTIN",
-      "clue": "What is the surname of the presenter kicking off a Dickensian Christmas on BBC Four with Oliver Twist?",
-      "topic": "entertainment",
-      "source": {
-        "title": "TV tonight: Caroline Quentin kicks off a Dickensian Christmas ",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/23/tv-tonight-caroline-quentin-kicks-off-a-dickensian-christmas",
-        "published_date": "2026-12-23"
-      }
-    },
-    {
       "id": "8A",
       "direction": "across",
-      "row": 9,
-      "col": 1,
-      "answer": "KERR",
-      "clue": "What is the surname of the Chelsea legend who returned to the club after a spell at Gotham FC?",
-      "topic": "sports",
+      "row": 7,
+      "col": 4,
+      "answer": "LEONE",
+      "clue": "What was the surname of the director who teamed up with Clint Eastwood to create the \"Man With No Name\" spaghetti westerns?",
+      "topic": "entertainment",
       "source": {
-        "title": "Chelsea decide the best option to replace Sam Kerr \u2026 is to sign Sam Kerr",
-        "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
+        "title": "A new kind of hero: Clint Eastwood\u2019s reinvention of the western was his finest achievement",
+        "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-westerns-modern-age-christopher-frayling",
         "published_date": "2026-12-23"
       }
     }
@@ -131,118 +131,142 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "NETANYAHU"
+          "word": "1D",
+          "guess": "HULL",
+          "confidence": 1.0
         },
         {
           "word": "2D",
-          "guess": "SODA"
+          "guess": "BOTSWANA",
+          "confidence": 1.0
         },
         {
           "word": "3D",
-          "guess": "MEDIUM"
+          "guess": "LEEDS",
+          "confidence": 1.0
         },
         {
-          "word": "4D",
-          "guess": "SELIG"
+          "word": "4A",
+          "guess": "MISTLETOE",
+          "confidence": 1.0
         },
         {
-          "word": "5A",
-          "guess": "WEST"
+          "word": "5D",
+          "guess": "HUANG",
+          "confidence": 0.8
         },
         {
           "word": "6D",
-          "guess": "LUPE"
+          "guess": "SELIG",
+          "confidence": 1.0
         },
         {
           "word": "7A",
-          "guess": "QUENTIN"
+          "guess": "LUPE",
+          "confidence": 0.9
         },
         {
           "word": "8A",
-          "guess": "KERR"
+          "guess": "LEONE",
+          "confidence": 0.9
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 8
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": ""
+          "word": "1D",
+          "guess": "LENS",
+          "confidence": 0.4
         },
         {
           "word": "2D",
-          "guess": "SODA"
+          "guess": "BOTSWANA",
+          "confidence": 0.9
         },
         {
           "word": "3D",
-          "guess": ""
+          "guess": "BURNL",
+          "confidence": 0.6
         },
         {
-          "word": "4D",
-          "guess": ""
+          "word": "4A",
+          "guess": "MISTLETOE",
+          "confidence": 1.0
         },
         {
-          "word": "5A",
-          "guess": "SMITH"
+          "word": "5D",
+          "guess": "HUANG",
+          "confidence": 0.5
         },
         {
           "word": "6D",
-          "guess": "LUPE"
+          "guess": "SELIG",
+          "confidence": 0.4
         },
         {
           "word": "7A",
-          "guess": "QUENTIN"
+          "guess": "LUPE",
+          "confidence": 1.0
         },
         {
           "word": "8A",
-          "guess": "KERR"
+          "guess": "LEONE",
+          "confidence": 1.0
         }
       ],
       "gave_up": false,
-      "words_solved": 4
+      "words_solved": 6
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "EISENKOT"
+          "word": "4A",
+          "guess": "MISTLETOE",
+          "confidence": 1.0
+        },
+        {
+          "word": "5D",
+          "guess": "HUANG",
+          "confidence": 1.0
         },
         {
           "word": "2D",
-          "guess": "SODA"
+          "guess": "BOTSWANA",
+          "confidence": 0.9
+        },
+        {
+          "word": "1D",
+          "guess": "ALEX",
+          "confidence": 0.4
         },
         {
           "word": "3D",
-          "guess": "TUMBLR"
-        },
-        {
-          "word": "7A",
-          "guess": "QUENTIN"
-        },
-        {
-          "word": "8A",
-          "guess": "KERR"
+          "guess": "LEEDS",
+          "confidence": 0.3
         },
         {
           "word": "6D",
-          "guess": "LUPE"
+          "guess": "SELIG",
+          "confidence": 0.9
         },
         {
-          "word": "4D",
-          "guess": "SELIG"
+          "word": "7A",
+          "guess": "LUPE",
+          "confidence": 0.9
         },
         {
-          "word": "5A",
-          "guess": "BELL"
+          "word": "8A",
+          "guess": "LEONE",
+          "confidence": 0.9
         }
       ],
       "gave_up": false,
-      "words_solved": 8
+      "words_solved": 7
     }
   ]
 }

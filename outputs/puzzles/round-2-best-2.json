@@ -2,28 +2,42 @@
   "puzzle_id": "round-2-best-2",
   "news_date": "2026-12-23",
   "grid": [
-    "#HARKIN##",
-    "###A####J",
-    "###H####E",
-    "##QUENTIN",
-    "###L##U#S",
-    "##S###M#E",
-    "LEONE#B#N",
-    "##D###L##",
-    "TRAFFORD#"
+    "MELBOURNE",
+    "I##O#####",
+    "S##R##J##",
+    "T#SANTOS#",
+    "L#####N#H",
+    "E##C##E#U",
+    "T#CHELSEA",
+    "O##O####N",
+    "E##P####G"
   ],
   "words": [
     {
       "id": "1A",
       "direction": "across",
       "row": 1,
-      "col": 2,
-      "answer": "HARKIN",
-      "clue": "What is the surname of the former senator leading the US Health and Education Trust?",
+      "col": 1,
+      "answer": "MELBOURNE",
+      "clue": "From which Australian city did Adam Oswald depart on his disrupted flight to Brisbane?",
       "topic": "current_affairs",
       "source": {
-        "title": "Top UAE official offloads 49% stake in Trump family\u2019s World Liberty Financial",
-        "url": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
+        "title": "Adam told Jetstar days in advance that he was travelling with a mobility scooter. A staff error left him stranded on a jet bridge",
+        "url": "https://www.theguardian.com/business/2026/dec/24/jetstar-passenger-mobility-scooter-travelling-with-disabilities-australia",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "MISTLETOE",
+      "clue": "What parasitic Christmas plant broke the world record for the largest genome?",
+      "topic": "other",
+      "source": {
+        "title": "Mistletoe claims world record for largest genome ever assembled",
+        "url": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled",
         "published_date": "2026-12-23"
       }
     },
@@ -32,26 +46,26 @@
       "direction": "down",
       "row": 1,
       "col": 4,
-      "answer": "RAHUL",
-      "clue": "What is the surname of the Indian player who made 458 runs at an average of 76 in Test cricket?",
-      "topic": "sports",
+      "answer": "BORA",
+      "clue": "What is the first word of the South Pacific island group where Justine Lupe was proposed to?",
+      "topic": "entertainment",
       "source": {
-        "title": "The Spin | The men\u2019s Test cricket team of the year: from KL Rahul to Mohammad Abbas",
-        "url": "https://www.theguardian.com/sport/2026/dec/23/mens-test-cricket-team-of-the-year-2026",
+        "title": "\u2018I was proud of growing bigger on camera\u2019: Justine Lupe on pregnancy, sex anthems and TV\u2019s kiss of the year",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/23/justine-lupe-pregnancy-sex-anthems-nobody-wants-this",
         "published_date": "2026-12-23"
       }
     },
     {
       "id": "3D",
       "direction": "down",
-      "row": 2,
-      "col": 9,
-      "answer": "JENSEN",
-      "clue": "What is the first name of Nvidia's CEO who admitted to an affair with an alleged Chinese spy?",
+      "row": 3,
+      "col": 7,
+      "answer": "JONES",
+      "clue": "What is the surname of the Green peer with a high attendance record in the House of Lords?",
       "topic": "current_affairs",
       "source": {
-        "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
-        "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+        "title": "More than 80 peers attended fewer than 10% of Lords sittings this year and eight none at all",
+        "url": "https://www.theguardian.com/politics/2026/dec/23/house-of-lords-peers-sittings-attendance-burnham-elected-senate",
         "published_date": "2026-12-23"
       }
     },
@@ -60,8 +74,36 @@
       "direction": "across",
       "row": 4,
       "col": 3,
-      "answer": "QUENTIN",
-      "clue": "What is the surname of the presenter kicking off a Dickensian Christmas on BBC Four with an intimate reading of Oliver Twist?",
+      "answer": "SANTOS",
+      "clue": "What is the surname of the hurdler glad to have a facial scar from a hot oil accident?",
+      "topic": "sports",
+      "source": {
+        "title": "Alison dos Santos: \u2018I\u2019m glad I have the scar \u2013 it shows I\u2019ve been fighting since I was a baby\u2019",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/alison-dos-santos-400m-hurdles-athletics-world-record-holder-karsten-warholm-rai-benjamin",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "HUANG",
+      "clue": "What is the surname of the CEO of Nvidia who admitted to an affair with an alleged Chinese spy?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+        "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 4,
+      "answer": "CHOP",
+      "clue": "What fate did the BBC announce earlier this year for Live at the Apollo?",
       "topic": "entertainment",
       "source": {
         "title": "TV tonight: Caroline Quentin kicks off a Dickensian Christmas ",
@@ -70,58 +112,16 @@
       }
     },
     {
-      "id": "5D",
-      "direction": "down",
-      "row": 4,
-      "col": 7,
-      "answer": "TUMBLR",
-      "clue": "What is the name of the website where an author's email leak history began in 2013 according to Have I Been Pwned?",
-      "topic": "current_affairs",
-      "source": {
-        "title": "I tried to delete my online accounts to protect myself from cyber-attacks. Here\u2019s what happened ",
-        "url": "https://www.theguardian.com/technology/2026/dec/24/data-deletion-cyber-breach-protection-australia",
-        "published_date": "2026-12-23"
-      }
-    },
-    {
-      "id": "6D",
-      "direction": "down",
-      "row": 6,
-      "col": 3,
-      "answer": "SODA",
-      "clue": "What is the second part of the stage name of Australian artist Brae Luafalealo, who closed out the year on a high?",
-      "topic": "entertainment",
-      "source": {
-        "title": "\u2018I feel like a walking miracle\u2019: from Terrigal to Tokyo, Boy Soda closes out the year on a high",
-        "url": "https://www.theguardian.com/music/2026/dec/24/i-feel-like-a-walking-miracle-from-terrigal-to-tokyo-boy-soda-closes-out-the-year-on-a-high",
-        "published_date": "2026-12-23"
-      }
-    },
-    {
       "id": "7A",
       "direction": "across",
       "row": 7,
-      "col": 1,
-      "answer": "LEONE",
-      "clue": "What is the surname of the director who teamed up with Clint Eastwood to reboot the western for 1960s audiences?",
-      "topic": "entertainment",
-      "source": {
-        "title": "A new kind of hero: Clint Eastwood\u2019s reinvention of the western was his finest achievement",
-        "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-westerns-modern-age-christopher-frayling",
-        "published_date": "2026-12-23"
-      }
-    },
-    {
-      "id": "8A",
-      "direction": "across",
-      "row": 9,
-      "col": 1,
-      "answer": "TRAFFORD",
-      "clue": "What is the surname of the goalkeeper Enzo Maresca sold to Leeds in the summer?",
+      "col": 3,
+      "answer": "CHELSEA",
+      "clue": "Which Women\u2019s Super League club welcomed back Sam Kerr on a three-and-a-half-year contract?",
       "topic": "sports",
       "source": {
-        "title": "Maresca has no regrets over Trafford sale despite Donnarumma\u2019s \u2018mistakes\u2019",
-        "url": "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma",
+        "title": "Chelsea decide the best option to replace Sam Kerr \u2026 is to sign Sam Kerr",
+        "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
         "published_date": "2026-12-23"
       }
     }
@@ -131,118 +131,142 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "2D",
-          "guess": "RAHUL"
-        },
-        {
-          "word": "6D",
-          "guess": "SODA"
-        },
-        {
-          "word": "4A",
-          "guess": "QUENTIN"
-        },
-        {
-          "word": "8A",
-          "guess": "TRAFFORD"
-        },
-        {
           "word": "1A",
-          "guess": "BRIGGS"
+          "guess": "TERRIGAL",
+          "confidence": 0.9
+        },
+        {
+          "word": "1D",
+          "guess": "MISTLETOE",
+          "confidence": 1.0
+        },
+        {
+          "word": "2D",
+          "guess": "FIJI",
+          "confidence": 0.4
         },
         {
           "word": "3D",
-          "guess": "JENSEN"
+          "guess": "JONES",
+          "confidence": 0.3
+        },
+        {
+          "word": "4A",
+          "guess": "SANTOS",
+          "confidence": 1.0
         },
         {
           "word": "5D",
-          "guess": "TWITTER"
+          "guess": "",
+          "confidence": 0
+        },
+        {
+          "word": "6D",
+          "guess": "",
+          "confidence": 0
         },
         {
           "word": "7A",
-          "guess": "LEONE"
+          "guess": "CHELSEA",
+          "confidence": 1
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 4
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
           "word": "1A",
-          "guess": ""
+          "guess": "TERRIGAL",
+          "confidence": 0.9
+        },
+        {
+          "word": "1D",
+          "guess": "MISTLETOE",
+          "confidence": 1.0
         },
         {
           "word": "2D",
-          "guess": "RAHUL"
+          "guess": "BORA",
+          "confidence": 1.0
         },
         {
           "word": "3D",
-          "guess": "JENSEN"
+          "guess": "",
+          "confidence": 0
         },
         {
           "word": "4A",
-          "guess": "QUENTIN"
+          "guess": "SANTOS",
+          "confidence": 0.9
         },
         {
           "word": "5D",
-          "guess": "TUMBLR"
+          "guess": "HUANG",
+          "confidence": 0.9
         },
         {
           "word": "6D",
-          "guess": "SODA"
+          "guess": "CHOP",
+          "confidence": 0.9
         },
         {
           "word": "7A",
-          "guess": "LEONE"
-        },
-        {
-          "word": "8A",
-          "guess": "TRAFFORD"
+          "guess": "CHELSEA",
+          "confidence": 1.0
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 6
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
           "word": "1A",
-          "guess": "HARKIN"
+          "guess": "MELBOURNE",
+          "confidence": 1.0
         },
         {
-          "word": "2D",
-          "guess": "RAHUL"
-        },
-        {
-          "word": "3D",
-          "guess": "JENSEN"
+          "word": "1D",
+          "guess": "MISTLETOE",
+          "confidence": 1.0
         },
         {
           "word": "4A",
-          "guess": "QUENTIN"
+          "guess": "SANTOS",
+          "confidence": 1.0
         },
         {
           "word": "5D",
-          "guess": "TUMBLR"
-        },
-        {
-          "word": "6D",
-          "guess": "SODA"
-        },
-        {
-          "word": "8A",
-          "guess": "TRAFFORD"
+          "guess": "HUANG",
+          "confidence": 1.0
         },
         {
           "word": "7A",
-          "guess": "LEONE"
+          "guess": "CHELSEA",
+          "confidence": 1.0
+        },
+        {
+          "word": "3D",
+          "guess": "JONES",
+          "confidence": 0.9
+        },
+        {
+          "word": "2D",
+          "guess": "BORA",
+          "confidence": 0.4
+        },
+        {
+          "word": "6D",
+          "guess": "SHOW",
+          "confidence": 0.3
         }
       ],
       "gave_up": false,
-      "words_solved": 8
+      "words_solved": 7
     }
   ]
 }

@@ -2,126 +2,126 @@
   "puzzle_id": "round-5-2",
   "news_date": "2026-12-26",
   "grid": [
-    "##BIRD###",
-    "E#R######",
-    "TAIZ###C#",
-    "H#S##ROOT",
-    "A#T####L#",
-    "N#O####O#",
-    "##LUDWIG#",
-    "#######N#",
-    "####LAKE#"
+    "#H###S###",
+    "#U#A#A###",
+    "#LULAMBA#",
+    "#L#C####N",
+    "##DAVID#V",
+    "###R####I",
+    "ISLAMABAD",
+    "###Z####I",
+    "#####ELBA"
   ],
   "words": [
-    {
-      "id": "1A",
-      "direction": "across",
-      "row": 1,
-      "col": 3,
-      "answer": "BIRD",
-      "clue": "What animal does 21-year-old Christian in The Trust want to be?",
-      "topic": "entertainment",
-      "source": {
-        "title": "The Trust review \u2013 longtime friends Idris Elba and King Charles have brilliant chemistry",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-trust-review-netflix-idris-elba-king-charles-brilliant-chemistry",
-        "published_date": "2026-12-26"
-      }
-    },
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 3,
-      "answer": "BRISTOL",
-      "clue": "Which city was named as the ketamine capital of Europe according to wastewater analysis?",
-      "topic": "current_affairs",
+      "col": 2,
+      "answer": "HULL",
+      "clue": "Which football club played a home draw against Liverpool at the MKM Stadium with an equaliser from John Egan?",
+      "topic": "sports",
       "source": {
-        "title": "Drugs are a drain on Britain\u2019s economy. Politicians must tackle the issue head on ",
-        "url": "https://www.theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
+        "title": "Liverpool\u2019s Iraola left fuming as Egan earns Hull point with controversial goal",
+        "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
         "published_date": "2026-12-26"
       }
     },
     {
       "id": "2D",
       "direction": "down",
-      "row": 2,
-      "col": 1,
-      "answer": "ETHAN",
-      "clue": "What is the first name of the actor who anchors the new show The Lowdown?",
-      "topic": "entertainment",
-      "source": {
-        "title": "The Lowdown review \u2013 can someone please shower Ethan Hawke with all the awards?",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-awards",
-        "published_date": "2026-12-26"
-      }
-    },
-    {
-      "id": "3A",
-      "direction": "across",
-      "row": 3,
-      "col": 1,
-      "answer": "TAIZ",
-      "clue": "In which Yemeni city did a Houthi drone strike kill seven civilians and wound 60 others at a school?",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-        "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-        "published_date": "2026-12-26"
-      }
-    },
-    {
-      "id": "4D",
-      "direction": "down",
-      "row": 3,
-      "col": 8,
-      "answer": "COLOGNE",
-      "clue": "Which German city will see the end of a century of Ford vehicle production?",
-      "topic": "current_affairs",
-      "source": {
-        "title": "\u2018Into the unknown\u2019: Cologne closure to end 100 years of Ford making cars in Germany",
-        "url": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
-        "published_date": "2026-12-26"
-      }
-    },
-    {
-      "id": "5A",
-      "direction": "across",
-      "row": 4,
+      "row": 1,
       "col": 6,
-      "answer": "ROOT",
-      "clue": "Which England cricket captain was taken to hospital after falling on a boundary stake?",
+      "answer": "SAM",
+      "clue": "What is the first name of the OpenAI executive whose 2023 firing and rehiring is the subject of Luca Guadagnino's film Artificial?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cash for cachet: tech bros are buying their way into fashion and film",
+        "url": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "ALCARAZ",
+      "clue": "What is the surname of the Wimbledon tennis champion who has been spotted drinking pickle juice during matches?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
+        "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "LULAMBA",
+      "clue": "Which racehorse secured an outstanding 13-length victory in the King George VI Chase on Saturday?",
       "topic": "sports",
       "source": {
-        "title": "Ground staff remove boundary stakes after injury to England captain Joe Root",
-        "url": "https://www.theguardian.com/sport/2026/dec/26/ground-staff-remove-boundary-stakes-injury-england-captain-joe-root-south-africa-cricket-second-test",
+        "title": "Lulamba makes serious Gold Cup statement with outstanding King George win",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/lulamba-serious-gold-cup-statement-outstanding-king-george-vi-chase-win-horse-racing-tips",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "NVIDIA",
+      "clue": "Which tech company's CEO, Jensen Huang, spoke at the World Economic Forum about infrastructure buildout?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The year the big tech backlash got real",
+        "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
         "published_date": "2026-12-26"
       }
     },
     {
       "id": "6A",
       "direction": "across",
-      "row": 7,
+      "row": 5,
       "col": 3,
-      "answer": "LUDWIG",
-      "clue": "Which BBC cosy-crime comedy drama features a puzzle-book author solving crimes alongside his sister-in-law?",
+      "answer": "DAVID",
+      "clue": "What is the first name of the veteran actor starring alongside Anna Maxwell Martin in the Ludwig Christmas special?",
       "topic": "entertainment",
       "source": {
-        "title": "Ludwig Christmas special review \u2013 not even David Suchet can save this weak, will-this-do festive aside",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/ludwig-christmas-special-review-not-even-david-suchet-can-save-it",
+        "title": "Boxing Day TV: David Suchet stars in the fun Ludwig Christmas special",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/boxing-day-tv-david-suchet-stars-in-the-fun-ludwig-christmas-special",
         "published_date": "2026-12-26"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 9,
-      "col": 5,
-      "answer": "LAKE",
-      "clue": "What body of water reappeared in Death Valley due to heavy downpours?",
-      "topic": "other",
+      "row": 7,
+      "col": 1,
+      "answer": "ISLAMABAD",
+      "clue": "In which Pakistani city did authorities shut down the local bureau of Al Jazeera?",
+      "topic": "current_affairs",
       "source": {
-        "title": "Effects of \u2018Godzilla\u2019 El Ni\u00f1o could revive US interest in climate crisis, experts say",
-        "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
+        "title": "Pakistan bans Al Jazeera from operating in country in move that \u2018undermines press freedom\u2019",
+        "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 6,
+      "answer": "ELBA",
+      "clue": "What is the surname of the actor who presents the documentary The Trust about the King\u2019s Trust?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Trust review \u2013 longtime friends Idris Elba and King Charles have brilliant chemistry",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-trust-review-netflix-idris-elba-king-charles-brilliant-chemistry",
         "published_date": "2026-12-26"
       }
     }
@@ -131,75 +131,91 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "WOLF"
-        },
-        {
           "word": "1D",
-          "guess": "BRUSSELS"
+          "guess": "HULL",
+          "confidence": 1.0
         },
         {
-          "word": "2D",
-          "guess": "ETHAN"
-        },
-        {
-          "word": "3A",
-          "guess": "TAIZ"
-        },
-        {
-          "word": "4D",
-          "guess": "COLOGNE"
-        },
-        {
-          "word": "5A",
-          "guess": "ROOT"
+          "word": "4A",
+          "guess": "LULAMBA",
+          "confidence": 1.0
         },
         {
           "word": "6A",
-          "guess": "LUDWIG"
+          "guess": "DAVID",
+          "confidence": 1.0
+        },
+        {
+          "word": "8A",
+          "guess": "ELBA",
+          "confidence": 1.0
+        },
+        {
+          "word": "2D",
+          "guess": "SAM",
+          "confidence": 0.6
+        },
+        {
+          "word": "3D",
+          "guess": "ALCARAZ",
+          "confidence": 0.5
+        },
+        {
+          "word": "5D",
+          "guess": "NVIDIA",
+          "confidence": 0.4
         },
         {
           "word": "7A",
-          "guess": "LAKE"
+          "guess": "ISLAMABAD",
+          "confidence": 0.3
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 8
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "BIRD"
+          "word": "1D",
+          "guess": "HULL",
+          "confidence": 1.0
         },
         {
           "word": "2D",
-          "guess": "ETHAN"
+          "guess": "SAM",
+          "confidence": 0.9
         },
         {
-          "word": "3A",
-          "guess": "TAIZ"
+          "word": "3D",
+          "guess": "ALCARAZ",
+          "confidence": 0.8
         },
         {
-          "word": "4D",
-          "guess": "COLOGNE"
+          "word": "4A",
+          "guess": "LULAMBA",
+          "confidence": 1.0
         },
         {
-          "word": "5A",
-          "guess": "ROOT"
+          "word": "5D",
+          "guess": "NVIDIA",
+          "confidence": 0.7
         },
         {
           "word": "6A",
-          "guess": "LUDWIG"
-        },
-        {
-          "word": "1D",
-          "guess": "BRISTOL"
+          "guess": "DAVID",
+          "confidence": 1.0
         },
         {
           "word": "7A",
-          "guess": "LAKE"
+          "guess": "ISLAMABAD",
+          "confidence": 0.6
+        },
+        {
+          "word": "8A",
+          "guess": "ELBA",
+          "confidence": 1.0
         }
       ],
       "gave_up": false,
@@ -209,40 +225,48 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "LION"
-        },
-        {
           "word": "1D",
-          "guess": "BRISTOL"
+          "guess": "HULL",
+          "confidence": 1.0
         },
         {
           "word": "2D",
-          "guess": "ETHAN"
+          "guess": "SAM",
+          "confidence": 1.0
         },
         {
-          "word": "3A",
-          "guess": "TAIZ"
+          "word": "3D",
+          "guess": "ALCARAZ",
+          "confidence": 1.0
         },
         {
-          "word": "4D",
-          "guess": "COLOGNE"
+          "word": "4A",
+          "guess": "LULAMBA",
+          "confidence": 1.0
         },
         {
-          "word": "5A",
-          "guess": "ROOT"
+          "word": "5D",
+          "guess": "NVIDIA",
+          "confidence": 1.0
         },
         {
           "word": "6A",
-          "guess": "LUDWIG"
+          "guess": "DAVID",
+          "confidence": 1.0
         },
         {
           "word": "7A",
-          "guess": "LAKE"
+          "guess": "ISLAMABAD",
+          "confidence": 1.0
+        },
+        {
+          "word": "8A",
+          "guess": "ELBA",
+          "confidence": 1.0
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 8
     }
   ]
 }

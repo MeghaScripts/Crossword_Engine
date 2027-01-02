@@ -1,0 +1,272 @@
+{
+  "puzzle_id": "eval-learned-2026-12-27-0",
+  "news_date": "2026-12-27",
+  "grid": [
+    "G###D####",
+    "I###I#L##",
+    "A###S#E##",
+    "N#C#A#B#E",
+    "T#A#S#A#X",
+    "SERBIAN#E",
+    "##T###O#T",
+    "##O#DUNNE",
+    "KING####R"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "GIANTS",
+      "clue": "What is the second word of the award-winning architectural concept by Choi+Shine that reimagines electricity pylons?",
+      "topic": "other",
+      "source": {
+        "title": "Australia\u2019s electricity pylons are unpopular. Could a radical redesign change that?",
+        "url": "https://www.theguardian.com/environment/2026/dec/28/australias-electricity-pylons-are-unpopular-could-a-radical-redesign-change-that",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "DISASI",
+      "clue": "What is the surname of the Crystal Palace player whose header secured a draw against Arsenal?",
+      "topic": "sports",
+      "source": {
+        "title": "Mikel Arteta says Arsenal \u2018need to look in the mirror\u2019 after Crystal Palace draw",
+        "url": "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "LEBANON",
+      "clue": "In which country did Israel launch a wave of airstrikes targeting the Bekaa region and Hezbollah facilities?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+        "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "CARTON",
+      "clue": "What is the surname of the debauched lawyer played by Kit Harington in a BBC adaptation of A Tale of Two Cities?",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Mirren Mack and Kit Harington star in a fiery, thrilling Dickens adaptation",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/tv-tonight-mirren-mack-and-kit-harington-star-in-a-fiery-thrilling-dickens-adaptation",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "EXETER",
+      "clue": "Which rugby club won nine of their past 10 home fixtures against Saracens after a tense festive match?",
+      "topic": "sports",
+      "source": {
+        "title": "Slade delivers another Christmas hit for Exeter with tense win against Saracens",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/exeter-saracens-prem-rugby-union-match-report",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "SERBIAN",
+      "clue": "What nationality is the political newcomer Radomir Sai\u010di\u0107, who declared victory in the presidential election?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Political newcomer Sai\u010di\u0107 declares victory in Serbia\u2019s presidential election",
+        "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "DUNNE",
+      "clue": "What is the surname of the former LSU gymnast who announced her engagement to MLB pitcher Paul Skenes?",
+      "topic": "sports",
+      "source": {
+        "title": "LSU to \u2018I do\u2019: Livvy Dunne and MLB star Paul Skenes announce engagement",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/livvy-dunne-paul-skenes-engagement",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "KING",
+      "clue": "What is the title of the Bollywood blockbuster edited after nationalist protests?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+        "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "DISASI",
+          "confidence": 1.0
+        },
+        {
+          "word": "5D",
+          "guess": "EXETER",
+          "confidence": 1.0
+        },
+        {
+          "word": "7A",
+          "guess": "DUNNE",
+          "confidence": 1.0
+        },
+        {
+          "word": "3D",
+          "guess": "LEBANON",
+          "confidence": 0.9
+        },
+        {
+          "word": "6A",
+          "guess": "SERBIAN",
+          "confidence": 0.9
+        },
+        {
+          "word": "1D",
+          "guess": "GIANTS",
+          "confidence": 0.8
+        },
+        {
+          "word": "4D",
+          "guess": "CARTON",
+          "confidence": 0.7
+        },
+        {
+          "word": "8A",
+          "guess": "NONE",
+          "confidence": 0.1
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "GIANTS",
+          "confidence": 0.8
+        },
+        {
+          "word": "2D",
+          "guess": "DISASI",
+          "confidence": 1.0
+        },
+        {
+          "word": "3D",
+          "guess": "LEBANON",
+          "confidence": 1.0
+        },
+        {
+          "word": "4D",
+          "guess": "CARTON",
+          "confidence": 1.0
+        },
+        {
+          "word": "5D",
+          "guess": "EXETER",
+          "confidence": 1.0
+        },
+        {
+          "word": "6A",
+          "guess": "SERBIAN",
+          "confidence": 1.0
+        },
+        {
+          "word": "7A",
+          "guess": "DUNNE",
+          "confidence": 1.0
+        },
+        {
+          "word": "8A",
+          "guess": "KING",
+          "confidence": 1.0
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "GIANTS",
+          "confidence": 0.9
+        },
+        {
+          "word": "2D",
+          "guess": "DISASI",
+          "confidence": 1.0
+        },
+        {
+          "word": "3D",
+          "guess": "LEBANON",
+          "confidence": 1.0
+        },
+        {
+          "word": "4D",
+          "guess": "CARTON",
+          "confidence": 0.8
+        },
+        {
+          "word": "5D",
+          "guess": "EXETER",
+          "confidence": 1.0
+        },
+        {
+          "word": "6A",
+          "guess": "SERBIAN",
+          "confidence": 1.0
+        },
+        {
+          "word": "7A",
+          "guess": "DUNNE",
+          "confidence": 1.0
+        },
+        {
+          "word": "8A",
+          "guess": "NONE",
+          "confidence": 0.0
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

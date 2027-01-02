@@ -2,24 +2,24 @@
   "puzzle_id": "round-4-2",
   "news_date": "2026-12-25",
   "grid": [
-    "##W##L##P",
-    "##H#RUTTE",
-    "T#A##C##S",
-    "RAMSEY##K",
-    "I##T####O",
-    "B##U####V",
-    "E##BYRD##",
-    "###B#####",
-    "#########"
+    "###W#####",
+    "F#CHELSEA",
+    "I##A#####",
+    "N#HMRC#P#",
+    "L###A##U#",
+    "A###MOON#",
+    "N###S##C#",
+    "DRONE##H#",
+    "####Y####"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 3,
+      "col": 4,
       "answer": "WHAM",
-      "clue": "Which pop duo secured the UK Christmas No 1 with their festive classic?",
+      "clue": "Which pop duo secured this year\u2019s UK Christmas No 1 with their festive classic Last Christmas?",
       "topic": "entertainment",
       "source": {
         "title": "Wham!\u2019s Last Christmas becomes UK Christmas No 1 for third time",
@@ -30,38 +30,10 @@
     {
       "id": "2D",
       "direction": "down",
-      "row": 1,
-      "col": 6,
-      "answer": "LUCY",
-      "clue": "What is the first name of the actress playing Amanda in the comedy Amandaland?",
-      "topic": "entertainment",
-      "source": {
-        "title": "Amandaland: The Ghost of Christmas Past review \u2013 a perfectly curled ribbon of festive ridiculousness",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/amandaland-the-ghost-of-christmas-past-review-a-perfectly-curled-ribbon-of-festive-ridiculousness",
-        "published_date": "2026-12-25"
-      }
-    },
-    {
-      "id": "3D",
-      "direction": "down",
-      "row": 1,
-      "col": 9,
-      "answer": "PESKOV",
-      "clue": "What is the surname of the Kremlin spokesperson who said the Ukraine truce was still working?",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes ",
-        "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-        "published_date": "2026-12-25"
-      }
-    },
-    {
-      "id": "4A",
-      "direction": "across",
       "row": 2,
-      "col": 5,
-      "answer": "RUTTE",
-      "clue": "What is the surname of Nato\u2019s secretary general commenting on Finland's intercepted threat?",
+      "col": 1,
+      "answer": "FINLAND",
+      "clue": "Which European country reported an airspace violation likely to have been a Russian cruise missile?",
       "topic": "current_affairs",
       "source": {
         "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
@@ -70,26 +42,40 @@
       }
     },
     {
-      "id": "5D",
-      "direction": "down",
-      "row": 3,
-      "col": 1,
-      "answer": "TRIBE",
-      "clue": "What is the surname of the England cricketer who fell ill before the Test series?",
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "CHELSEA",
+      "clue": "Name the London football club associated with the legendary 1937 Christmas Day fog match.",
       "topic": "sports",
       "source": {
-        "title": "Joe Root asks for England to be \u2018fluid\u2019 as South Africa eye Centurion fightback",
-        "url": "https://www.theguardian.com/sport/2026/dec/25/joe-root-asks-for-england-to-be-fluid-as-south-africa-eye-centurion-fightback",
+        "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
+        "url": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
         "published_date": "2026-12-25"
       }
     },
     {
-      "id": "6A",
+      "id": "4A",
       "direction": "across",
       "row": 4,
-      "col": 1,
+      "col": 3,
+      "answer": "HMRC",
+      "clue": "Which tax authority was owed \u00a327bn in overdue payments this autumn amid an economic squeeze?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "HMRC was owed \u00a327bn in overdue tax this autumn amid economic squeeze ",
+        "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
       "answer": "RAMSEY",
-      "clue": "What is the surname of the former Arsenal midfielder linked with the Bristol City job?",
+      "clue": "What is the surname of the Oxford United manager who has emerged as Bristol City's top coaching target?",
       "topic": "sports",
       "source": {
         "title": "Aaron Ramsey is Bristol City\u2019s top target after impressive start to managerial career",
@@ -98,26 +84,40 @@
       }
     },
     {
-      "id": "7D",
+      "id": "6D",
       "direction": "down",
       "row": 4,
-      "col": 4,
-      "answer": "STUBB",
-      "clue": "What is the surname of the president of Finland discussing the suspected Russian missile?",
-      "topic": "current_affairs",
+      "col": 8,
+      "answer": "PUNCH",
+      "clue": "What is the surname of the actress playing Amanda who drives her mother to the airport in Amandaland?",
+      "topic": "entertainment",
       "source": {
-        "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
-        "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+        "title": "Amandaland: The Ghost of Christmas Past review \u2013 a perfectly curled ribbon of festive ridiculousness",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/amandaland-the-ghost-of-christmas-past-review-a-perfectly-curled-ribbon-of-festive-ridiculousness",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "MOON",
+      "clue": "What celestial body is the destination for the next-generation landers highlighted in Nasa's 2027 exploration plans?",
+      "topic": "other",
+      "source": {
+        "title": "Problematic capsules to next-gen moon landers: Nasa looks to bigger horizons in 2027",
+        "url": "https://www.theguardian.com/science/2026/dec/25/nasa-2027-plans",
         "published_date": "2026-12-25"
       }
     },
     {
       "id": "8A",
       "direction": "across",
-      "row": 7,
-      "col": 4,
-      "answer": "BYRD",
-      "clue": "What is the surname of the researcher working on autonomous algae-cleaning drones at Caddis Technologies?",
+      "row": 8,
+      "col": 1,
+      "answer": "DRONE",
+      "clue": "What autonomous floating technology is used by Caddis Technologies to clear lake water in Ohio of dangerous algae?",
       "topic": "other",
       "source": {
         "title": "Floating drones use UV light to clear US lakes of dangerous algae",
@@ -132,35 +132,43 @@
       "attempts": [
         {
           "word": "1D",
-          "guess": "WHAM"
-        },
-        {
-          "word": "6A",
-          "guess": "RAMSEY"
-        },
-        {
-          "word": "5D",
-          "guess": "TRIBE"
+          "guess": "WHAM",
+          "confidence": 1.0
         },
         {
           "word": "2D",
-          "guess": "AMY"
+          "guess": "FINLAND",
+          "confidence": 1.0
         },
         {
-          "word": "3D",
-          "guess": "PESKOV"
+          "word": "3A",
+          "guess": "CHARLTON",
+          "confidence": 1.0
         },
         {
           "word": "4A",
-          "guess": "RUTTE"
+          "guess": "HMRC",
+          "confidence": 1.0
         },
         {
-          "word": "7D",
-          "guess": "STUBB"
+          "word": "5D",
+          "guess": "RAMSEY",
+          "confidence": 1.0
+        },
+        {
+          "word": "6D",
+          "guess": "BLAKE",
+          "confidence": 0.7
+        },
+        {
+          "word": "7A",
+          "guess": "MOON",
+          "confidence": 1.0
         },
         {
           "word": "8A",
-          "guess": "BASS"
+          "guess": "DRONE",
+          "confidence": 0.9
         }
       ],
       "gave_up": false,
@@ -171,78 +179,94 @@
       "attempts": [
         {
           "word": "1D",
-          "guess": "WHAM"
+          "guess": "WHAM",
+          "confidence": 1.0
         },
         {
           "word": "2D",
-          "guess": "LUCY"
+          "guess": "FINLAND",
+          "confidence": 1.0
         },
         {
-          "word": "3D",
-          "guess": "PESKOV"
+          "word": "3A",
+          "guess": "CHELSEA",
+          "confidence": 1.0
         },
         {
           "word": "4A",
-          "guess": "RUTTE"
+          "guess": "HMRC",
+          "confidence": 1.0
         },
         {
           "word": "5D",
-          "guess": "ROOT"
+          "guess": "RAMSEY",
+          "confidence": 1.0
         },
         {
-          "word": "6A",
-          "guess": "RAMSEY"
+          "word": "6D",
+          "guess": "PUNCH",
+          "confidence": 1.0
         },
         {
-          "word": "7D",
-          "guess": "STUBB"
+          "word": "7A",
+          "guess": "MOON",
+          "confidence": 1.0
         },
         {
           "word": "8A",
-          "guess": "BART"
+          "guess": "DRONE",
+          "confidence": 1.0
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 8
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
           "word": "1D",
-          "guess": "WHAM"
+          "guess": "WHAM",
+          "confidence": 1.0
         },
         {
           "word": "2D",
-          "guess": "AMANDA"
+          "guess": "FINLAND",
+          "confidence": 1.0
         },
         {
-          "word": "3D",
-          "guess": "PESKOV"
+          "word": "3A",
+          "guess": "CHARLTON",
+          "confidence": 1.0
         },
         {
           "word": "4A",
-          "guess": "RUTTE"
+          "guess": "HMRC",
+          "confidence": 1.0
+        },
+        {
+          "word": "7A",
+          "guess": "MOON",
+          "confidence": 1.0
         },
         {
           "word": "5D",
-          "guess": "ROOT"
-        },
-        {
-          "word": "6A",
-          "guess": "RAMSEY"
-        },
-        {
-          "word": "7D",
-          "guess": "STUBB"
+          "guess": "RAMSEY",
+          "confidence": 0.9
         },
         {
           "word": "8A",
-          "guess": "BELL"
+          "guess": "DRONE",
+          "confidence": 0.8
+        },
+        {
+          "word": "6D",
+          "guess": "ABING",
+          "confidence": 0.2
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 6
     }
   ]
 }

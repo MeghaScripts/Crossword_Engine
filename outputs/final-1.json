@@ -1,0 +1,272 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-21",
+  "grid": [
+    "##M##GAZA",
+    "##O##R###",
+    "PYRENEES#",
+    "##P##A##G",
+    "##H##S##U",
+    "####DERBY",
+    "####U###A",
+    "#FIONA##N",
+    "####E###A"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "MORPH",
+      "clue": "What is the name of the little terracotta clay figure that lived on Tony Hart\u2019s desk?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Cracking Job Gromit: Aardman at 50 review \u2013 this magical journey into stop-motion will make you weep",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/cracking-job-gromit-aardman-at-50-review-bbc-documentary",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 6,
+      "answer": "GAZA",
+      "clue": "In which post-conflict area was FIFA's ambitious $75m stadium and mini-pitch project intended to begin?",
+      "topic": "sports",
+      "source": {
+        "title": "Gianni Infantino sidelined Fifa council when pledging to spearhead $75m investment in Trump\u2019s Board of Peace",
+        "url": "https://www.theguardian.com/football/2026/dec/21/gianni-infantino-sidelined-fifa-council-pledging-donald-trump-board-of-peace",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "GREASE",
+      "clue": "What is the title of the 1978 film for which Frankie Valli sang the title song?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Frankie Valli obituary",
+        "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-obituary",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "PYRENEES",
+      "clue": "In which European mountain range is the ski resort of Vall de N\u00faria located?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "How a common mineral could help Europe\u2019s ski resorts hold off climate crisis",
+        "url": "https://www.theguardian.com/world/2026/dec/21/how-common-mineral-could-save-europe-ski-resorts-climate-crisis",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "GUYANA",
+      "clue": "Which country is interim UN secretary general Catherine Pollard originally from?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
+        "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "DERBY",
+      "clue": "What is the traditional name of the famous race meeting discussed in relation to its historical midweek slot?",
+      "topic": "sports",
+      "source": {
+        "title": "Clamour for switching Derby back to midweek slot is seriously misplaced ",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/clamour-switching-derby-wednesday-slot-seriously-misplaced-horse-racing",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "answer": "DUNE",
+      "clue": "Which science-fiction epic partnered with Avengers: Doomsday to break box office records?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
+        "url": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "FIONA",
+      "clue": "What is the first name of Emmy Rossum's character in the US version of Shameless?",
+      "topic": "entertainment",
+      "source": {
+        "title": "\u2018I clearly blacked out \u2013 because I threw a grenade!\u2019 Emmy Rossum on rage, refusing to be nice and her smash-hit TV thriller",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/emmy-rossum-furious-smash-hit-tv-thriller",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MORPH",
+          "confidence": 0.9
+        },
+        {
+          "word": "2A",
+          "guess": "GAZA",
+          "confidence": 1.0
+        },
+        {
+          "word": "2D",
+          "guess": "GREASE",
+          "confidence": 1.0
+        },
+        {
+          "word": "3A",
+          "guess": "PYRENEES",
+          "confidence": 0.8
+        },
+        {
+          "word": "4D",
+          "guess": "GUYANA",
+          "confidence": 0.6
+        },
+        {
+          "word": "5A",
+          "guess": "DERBY",
+          "confidence": 1.0
+        },
+        {
+          "word": "5D",
+          "guess": "DUNE",
+          "confidence": 1.0
+        },
+        {
+          "word": "6A",
+          "guess": "FIONA",
+          "confidence": 1.0
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MORPH",
+          "confidence": 1.0
+        },
+        {
+          "word": "2A",
+          "guess": "GAZA",
+          "confidence": 0.8
+        },
+        {
+          "word": "2D",
+          "guess": "GREASE",
+          "confidence": 1.0
+        },
+        {
+          "word": "3A",
+          "guess": "PYRENEES",
+          "confidence": 0.6
+        },
+        {
+          "word": "4D",
+          "guess": "GUYANA",
+          "confidence": 0.4
+        },
+        {
+          "word": "5A",
+          "guess": "DERBY",
+          "confidence": 1.0
+        },
+        {
+          "word": "5D",
+          "guess": "DUNE",
+          "confidence": 1.0
+        },
+        {
+          "word": "6A",
+          "guess": "FIONA",
+          "confidence": 1.0
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MORPH",
+          "confidence": 0.95
+        },
+        {
+          "word": "3A",
+          "guess": "PYRENEES",
+          "confidence": 0.95
+        },
+        {
+          "word": "4D",
+          "guess": "GUYANA",
+          "confidence": 0.95
+        },
+        {
+          "word": "5D",
+          "guess": "DUNE",
+          "confidence": 0.95
+        },
+        {
+          "word": "2D",
+          "guess": "GREASE",
+          "confidence": 0.9
+        },
+        {
+          "word": "5A",
+          "guess": "DERBY",
+          "confidence": 0.9
+        },
+        {
+          "word": "6A",
+          "guess": "FIONA",
+          "confidence": 0.8
+        },
+        {
+          "word": "2A",
+          "guess": "GAZA",
+          "confidence": 0.6
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

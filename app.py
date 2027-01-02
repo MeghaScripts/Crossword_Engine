@@ -12,6 +12,7 @@ import llm
 import redesign
 import report
 from ui import data_loader as data
+from ui import live as live_view
 from ui import process_manager as jobs
 from redesign import overview, watch
 from ui.components import card, crossword, pill
@@ -426,11 +427,15 @@ def configuration() -> None:
         right.info(NA)
 
 
-pages = [("Overview", overview, "🏠"), ("Run training", training, "🤖"),
+def live() -> None:
+    live_view.page(data.OUT / "activity.jsonl")
+
+
+pages = [("Live agents", live, "📡"), ("Overview", overview, "🏠"), ("Run training", training, "🤖"),
          ("Learning progress", learning, "📊"), ("Learning story", story, "✨"),
          ("Watch agent solve", watch, "👾"),
          ("Player performance", players, "🏆"),
          ("Evaluation", evaluation, "⚖️"), ("Final puzzles", finals, "🧩"),
          ("Execution logs", logs, "💻"), ("Configuration", configuration, "⚙️")]
 st.navigation([st.Page(fn, title=title, icon=icon, url_path=fn.__name__,
-                       default=fn is overview) for title, fn, icon in pages]).run()
+                       default=fn is live) for title, fn, icon in pages]).run()

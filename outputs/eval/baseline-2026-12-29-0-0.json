@@ -2,28 +2,42 @@
   "puzzle_id": "eval-baseline-2026-12-29-0",
   "news_date": "2026-12-29",
   "grid": [
-    "####INEOS",
-    "######I##",
-    "#GRAVES#P",
-    "######E#R",
-    "#DOWMAN#I",
-    "#A#A##K#C",
-    "#V#L#VOLE",
-    "#I#T##T##",
-    "#S#Z#####"
+    "LAMBRINI#",
+    "O####F###",
+    "N####A#D#",
+    "D#BURNHAM",
+    "O####S#V#",
+    "N#D####I#",
+    "#HOSKINS#",
+    "##O######",
+    "GEMINI###"
   ],
   "words": [
     {
       "id": "1A",
       "direction": "across",
       "row": 1,
-      "col": 5,
-      "answer": "INEOS",
-      "clue": "Which petrochemical company was identified alongside Dow and BASF as producing massive toxic chemical pollution?",
+      "col": 1,
+      "answer": "LAMBRINI",
+      "clue": "What was the brand of cheap drink mixed into the \u201ccocktail of dreams\u201d at a 23rd birthday party?",
       "topic": "other",
       "source": {
-        "title": "Three petrochemical companies produce \u2018staggering concentration of toxic pollution\u2019",
-        "url": "https://www.theguardian.com/environment/2026/dec/29/petrochemical-companies-toxic-pollution-ineos-dow-basf-analysis",
+        "title": "The party that went wrong: I turned 23 \u2013 and vodka jelly dripped down my parents\u2019 windows",
+        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/29/the-party-that-went-wrong-i-turned-23-and-vodka-jelly-dripped-down-my-parents-windows",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "LONDON",
+      "clue": "Which capital city has experienced the largest exodus of residents among industrialised nations since 2006?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "London has had biggest exodus of residents among global capitals, says OECD",
+        "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
         "published_date": "2026-12-29"
       }
     },
@@ -31,97 +45,83 @@
       "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 7,
-      "answer": "EISENKOT",
-      "clue": "Who took power as Israel's new prime minister on 10 December?",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
-        "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
-      "id": "3A",
-      "direction": "across",
-      "row": 3,
-      "col": 2,
-      "answer": "GRAVES",
-      "clue": "Which Australian writer was accused of winning literary prizes using generative AI?",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
-        "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
-      "id": "4D",
-      "direction": "down",
-      "row": 3,
-      "col": 9,
-      "answer": "PRICE",
-      "clue": "Which celebrated soprano is turning 100 in February 2027?",
+      "col": 6,
+      "answer": "IFANS",
+      "clue": "What is the surname of the actor starring opposite Laura Linney in the TV movie Onwards and Sideways?",
       "topic": "entertainment",
       "source": {
-        "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
-        "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+        "title": "Onwards and Sideways review \u2013 Rhys Ifans and Laura Linney have a real spark in this Parkinson\u2019s romcom",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/onwards-and-sideways-review-rhys-ifans-laura-linney-parkinsons-romcom",
         "published_date": "2026-12-29"
       }
     },
     {
-      "id": "5A",
-      "direction": "across",
-      "row": 5,
-      "col": 2,
-      "answer": "DOWMAN",
-      "clue": "Which talented teenager celebrated his 17th birthday on New Year's Eve?",
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "DAVIS",
+      "clue": "What is the surname of the basketball star traded to the Golden State Warriors?",
       "topic": "sports",
       "source": {
-        "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
-        "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+        "title": "Warriors reportedly agree to trade Draymond Green to Wizards for Anthony Davis in blockbuster deal",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/warriors-reportedly-agree-to-trade-draymond-green-to-wizards-for-anthony-davis-in-blockbuster-deal",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "BURNHAM",
+      "clue": "What is the surname of the UK prime minister who stated that the country cannot support US strikes on Cuba?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham says UK \u2018can\u2019t support\u2019 Trump\u2019s strikes on Cuba as ministers urge de-escalation",
+        "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
         "published_date": "2026-12-29"
       }
     },
     {
       "id": "5D",
       "direction": "down",
-      "row": 5,
-      "col": 2,
-      "answer": "DAVIS",
-      "clue": "Which star player's trade from the Washington Wizards to the Golden State Warriors made headlines?",
-      "topic": "sports",
+      "row": 6,
+      "col": 3,
+      "answer": "DOOM",
+      "clue": "Which 2005 Dwayne Johnson-starring film is mentioned as an ill-fated video game adaptation?",
+      "topic": "entertainment",
       "source": {
-        "title": "Can Anthony Davis give Steph Curry and the Warriors one last shot at an NBA title?",
-        "url": "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis",
+        "title": "Why 2026 was the best year for gamer cinema yet",
+        "url": "https://www.theguardian.com/film/2026/dec/29/why-2026-was-the-best-year-for-gamer-cinema-yet",
         "published_date": "2026-12-29"
       }
     },
     {
-      "id": "6D",
-      "direction": "down",
-      "row": 5,
-      "col": 4,
-      "answer": "WALTZ",
-      "clue": "Which US ambassador to the UN held up a poster showing the distance between Florida and Cuba?",
-      "topic": "current_affairs",
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "HOSKINS",
+      "clue": "What is the surname of the star of the 1993 film Super Mario Bros who lamented playing King Lear?",
+      "topic": "entertainment",
       "source": {
-        "title": "\u2018Very basic and pretty old\u2019: images of alleged Cuban drones leave experts sceptical over threat to US ",
-        "url": "https://www.theguardian.com/world/2026/dec/29/images-alleged-cuban-drones-experts-sceptical-threat-us",
+        "title": "Why 2026 was the best year for gamer cinema yet",
+        "url": "https://www.theguardian.com/film/2026/dec/29/why-2026-was-the-best-year-for-gamer-cinema-yet",
         "published_date": "2026-12-29"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 7,
-      "col": 6,
-      "answer": "VOLE",
-      "clue": "What semi-aquatic rodent known as Ratty has been successfully reintroduced to the River Wey?",
-      "topic": "other",
+      "row": 9,
+      "col": 1,
+      "answer": "GEMINI",
+      "clue": "Which AI models had their code stolen during a Christmas Eve cyber-attack on Google?",
+      "topic": "current_affairs",
       "source": {
-        "title": "A \u2018plop\u2019 and tiny footprints: water vole scheme brings Ratty back to the Wey ",
-        "url": "https://www.theguardian.com/environment/2026/dec/29/water-vole-scheme-brings-ratty-back-river-wey",
+        "title": "Cyber-attackers steal code linked to Google\u2019s Gemini AI models ",
+        "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
         "published_date": "2026-12-29"
       }
     }
@@ -132,93 +132,137 @@
       "attempts": [
         {
           "word": "1A",
-          "guess": "BASF"
+          "guess": "VODKAJEL",
+          "confidence": 0.6
+        },
+        {
+          "word": "1D",
+          "guess": "LONDON",
+          "confidence": 1.0
         },
         {
           "word": "2D",
-          "guess": "BENNETT"
+          "guess": "IFANS",
+          "confidence": 1.0
         },
         {
-          "word": "3A",
-          "guess": "KANE"
+          "word": "3D",
+          "guess": "DAVIS",
+          "confidence": 1.0
+        },
+        {
+          "word": "4A",
+          "guess": "BURNHAM",
+          "confidence": 1.0
+        },
+        {
+          "word": "5D",
+          "guess": "DOOM",
+          "confidence": 0.8
+        },
+        {
+          "word": "6A",
+          "guess": "HOSKINS",
+          "confidence": 0.9
+        },
+        {
+          "word": "7A",
+          "guess": "GEMINI",
+          "confidence": 1.0
         }
       ],
-      "gave_up": true,
-      "words_solved": 0
+      "gave_up": false,
+      "words_solved": 7
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
           "word": "1A",
-          "guess": "BASF"
+          "guess": "VODKA",
+          "confidence": 1.0
+        },
+        {
+          "word": "1D",
+          "guess": "LONDON",
+          "confidence": 1.0
         },
         {
           "word": "2D",
-          "guess": ""
+          "guess": "IFANS",
+          "confidence": 1.0
         },
         {
-          "word": "3A",
-          "guess": ""
+          "word": "3D",
+          "guess": "DAVIS",
+          "confidence": 1.0
         },
         {
-          "word": "4D",
-          "guess": "PRICE"
-        },
-        {
-          "word": "5A",
-          "guess": "DOWMAN"
+          "word": "4A",
+          "guess": "BURNHAM",
+          "confidence": 1.0
         },
         {
           "word": "5D",
-          "guess": "DAVIS"
+          "guess": "DOOM",
+          "confidence": 1.0
         },
         {
-          "word": "6D",
-          "guess": "WOLFE"
+          "word": "6A",
+          "guess": "HOSKINS",
+          "confidence": 1.0
         },
         {
           "word": "7A",
-          "guess": "VOLE"
+          "guess": "GEMINI",
+          "confidence": 1.0
         }
       ],
       "gave_up": false,
-      "words_solved": 4
+      "words_solved": 7
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "BASF"
+          "word": "4A",
+          "guess": "BURNHAM",
+          "confidence": 1.0
+        },
+        {
+          "word": "1D",
+          "guess": "LONDON",
+          "confidence": 1.0
         },
         {
           "word": "2D",
-          "guess": "EISENKOT"
+          "guess": "IFANS",
+          "confidence": 1.0
         },
         {
-          "word": "3A",
-          "guess": "GRAVES"
-        },
-        {
-          "word": "4D",
-          "guess": "PRICE"
-        },
-        {
-          "word": "5A",
-          "guess": "DOWMAN"
-        },
-        {
-          "word": "5D",
-          "guess": "DAVIS"
-        },
-        {
-          "word": "6D",
-          "guess": "WALTZ"
+          "word": "3D",
+          "guess": "DAVIS",
+          "confidence": 1.0
         },
         {
           "word": "7A",
-          "guess": "VOLE"
+          "guess": "GEMINI",
+          "confidence": 1.0
+        },
+        {
+          "word": "6A",
+          "guess": "HOSKINS",
+          "confidence": 0.9
+        },
+        {
+          "word": "1A",
+          "guess": "VODKAJEL",
+          "confidence": 0.6
+        },
+        {
+          "word": "5D",
+          "guess": "DOOM",
+          "confidence": 0.9
         }
       ],
       "gave_up": false,

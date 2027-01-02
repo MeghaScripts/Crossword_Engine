@@ -2,52 +2,94 @@
   "puzzle_id": "round-3-best-2",
   "news_date": "2026-12-24",
   "grid": [
-    "#########",
-    "##Z####F#",
-    "##I#HART#",
-    "A#L#A##S#",
-    "L#L#L##E#",
-    "TRIBE####",
-    "R###SMITH",
-    "I########",
-    "ANTHROPIC"
+    "##S######",
+    "#SHELTER#",
+    "##A######",
+    "NORWICH##",
+    "##D###O#M",
+    "###H##L#A",
+    "DUBAI#M#M",
+    "###R##E#M",
+    "BATTERSEA"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
-      "row": 2,
+      "row": 1,
       "col": 3,
-      "answer": "ZILLI",
-      "clue": "Give the surname of the chef joining Sabrina Ghayour and Seema Pankhania as a contestant on MasterChef Christmas.",
-      "topic": "entertainment",
+      "answer": "SHARD",
+      "clue": "Which famous London skyscraper was photographed with the glowing supermoon looming brightly behind it on Christmas Eve?",
+      "topic": "other",
       "source": {
-        "title": "Christmas Eve TV: Miranda Hart\u2019s games night is such fun",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/tv-tonight-celebrity-parlour-games-miranda-hart",
+        "title": "Stunning supermoon lights up Christmas Eve sky",
+        "url": "https://www.theguardian.com/science/2026/dec/24/supermoon-cold-moon-christmas-eve-sky-largest-since-2018",
         "published_date": "2026-12-24"
       }
     },
     {
-      "id": "2D",
-      "direction": "down",
+      "id": "2A",
+      "direction": "across",
       "row": 2,
-      "col": 8,
-      "answer": "FTSE",
-      "clue": "What is the four-letter name of the share index tracking the biggest listed companies in the UK?",
+      "col": 2,
+      "answer": "SHELTER",
+      "clue": "Which housing charity appeared on Reform UK's list of organizations to shun?",
       "topic": "current_affairs",
       "source": {
-        "title": "What is a Santa rally and why does it happen?",
-        "url": "https://www.theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets",
+        "title": "Reform includes children\u2019s commissioner and Shelter on \u2018anti-party\u2019 blocklist",
+        "url": "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist",
         "published_date": "2026-12-24"
       }
     },
     {
       "id": "3A",
       "direction": "across",
-      "row": 3,
-      "col": 5,
+      "row": 4,
+      "col": 1,
+      "answer": "NORWICH",
+      "clue": "Which football club appointed Jon Dahl Tomasson as head coach after Philippe Clement's diagnosis?",
+      "topic": "sports",
+      "source": {
+        "title": "Norwich appoint Tomasson until end of season after Clement\u2019s cancer diagnosis",
+        "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "HOLMES",
+      "clue": "What is the surname of the high-profile tech figure portrayed by Amanda Seyfried in television and documentary projects?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sex! Demons! Awkwardness! Writers on the most unforgettable movie moments of 2026",
+        "url": "https://www.theguardian.com/film/2026/dec/24/best-movie-moments-2026",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "MAMMA",
+      "clue": "What is the first word of the popular musical films heavily referenced in the final season of Emily in Paris?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Au revoir, Emily in Paris \u2013 the frothy fantasy so comforting it left me in the foetal position ",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/au-revoir-emily-in-paris-ending-comfort-tv",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 4,
       "answer": "HART",
-      "clue": "What is the surname of the presenter hosting the Victorian parlour games special on BBC One?",
+      "clue": "Give the surname of the comedian hosting the festive television special Celebrity Parlour Games.",
       "topic": "entertainment",
       "source": {
         "title": "Celebrity Parlour Games review \u2013 Miranda Hart is back \u2026 with half an hour of absolute nonsense",
@@ -56,72 +98,30 @@
       }
     },
     {
-      "id": "3D",
-      "direction": "down",
-      "row": 3,
-      "col": 5,
-      "answer": "HALES",
-      "clue": "State the surname of the former England international who lost his appeal against an ECB block on playing in the Afghanistan Premier League.",
-      "topic": "sports",
-      "source": {
-        "title": "Moeen Ali and Alex Hales lose appeals over ECB block on Afghanistan T20 league",
-        "url": "https://www.theguardian.com/sport/2026/dec/24/moeen-ali-and-alex-hales-lose-appeals-over-ecb-block-on-afghanistan-t20-league",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "4D",
-      "direction": "down",
-      "row": 4,
-      "col": 1,
-      "answer": "ALTRIA",
-      "clue": "Which tobacco company's Marlboro men teamed up with Japan Tobacco to make a joint bid for Imperial Brands?",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Look through the boardroom fug: Imperial Brands has capitulated too cheaply | Nils Pratley",
-        "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/24/imperial-brands-capitulated-too-cheaply-altria-japan-tobacco",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "5A",
-      "direction": "across",
-      "row": 6,
-      "col": 1,
-      "answer": "TRIBE",
-      "clue": "Which debutant batsman was placed in isolation after missing training due to illness?",
-      "topic": "sports",
-      "source": {
-        "title": "Fearless Tribe\u2019s debut reminded me of Alastair Cook and he must keep England place if fit | Mark Ramprakash",
-        "url": "https://www.theguardian.com/sport/2026/dec/24/asa-tribe-england-south-africa-cricket-second-test-alastair-cook",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "6A",
+      "id": "7A",
       "direction": "across",
       "row": 7,
-      "col": 5,
-      "answer": "SMITH",
-      "clue": "Give the surname of the England player who pulled out of the game in Johannesburg due to illness.",
+      "col": 1,
+      "answer": "DUBAI",
+      "clue": "Which city hosted the boxing match where C\u00e9dric Doumb\u00e9 knocked out Jake Paul?",
       "topic": "sports",
       "source": {
-        "title": "Fearless Tribe\u2019s debut reminded me of Alastair Cook and he must keep England place if fit | Mark Ramprakash",
-        "url": "https://www.theguardian.com/sport/2026/dec/24/asa-tribe-england-south-africa-cricket-second-test-alastair-cook",
+        "title": "Jake Paul\u2019s boxing career at a crossroads after brutal knockout by C\u00e9dric Doumb\u00e9",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
         "published_date": "2026-12-24"
       }
     },
     {
-      "id": "7A",
+      "id": "8A",
       "direction": "across",
       "row": 9,
       "col": 1,
-      "answer": "ANTHROPIC",
-      "clue": "Name the AI company founded alongside OpenAI and Google whose chatbots were tested for abandoning sound medical advice.",
+      "answer": "BATTERSEA",
+      "clue": "Which iconic London power station was photographed beneath the supermoon on Christmas Eve?",
       "topic": "other",
       "source": {
-        "title": "Fear among doctors after AI found to abandon medical advice as patients push back ",
-        "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+        "title": "Stunning supermoon lights up Christmas Eve sky",
+        "url": "https://www.theguardian.com/science/2026/dec/24/supermoon-cold-moon-christmas-eve-sky-largest-since-2018",
         "published_date": "2026-12-24"
       }
     }
@@ -132,113 +132,137 @@
       "attempts": [
         {
           "word": "1D",
-          "guess": "HART"
+          "guess": "SHARD",
+          "confidence": 0.9
         },
         {
-          "word": "2D",
-          "guess": "FTSE"
+          "word": "2A",
+          "guess": "SHELTER",
+          "confidence": 1.0
         },
         {
           "word": "3A",
-          "guess": "HART"
-        },
-        {
-          "word": "3D",
-          "guess": "HALES"
+          "guess": "NORWICH",
+          "confidence": 1.0
         },
         {
           "word": "4D",
-          "guess": "PHILIP"
+          "guess": "HOLMES",
+          "confidence": 0.2
         },
         {
-          "word": "5A",
-          "guess": "TRIBE"
+          "word": "5D",
+          "guess": "SOUND",
+          "confidence": 0.3
         },
         {
-          "word": "6A",
-          "guess": "SMITH"
+          "word": "6D",
+          "guess": "HART",
+          "confidence": 1.0
         },
         {
           "word": "7A",
-          "guess": "ANTHROPIC"
+          "guess": "DUBAI",
+          "confidence": 1.0
+        },
+        {
+          "word": "8A",
+          "guess": "BATTERSEA",
+          "confidence": 0.9
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 7
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
           "word": "1D",
-          "guess": "SINGH"
+          "guess": "SHARD",
+          "confidence": 0.9
         },
         {
-          "word": "2D",
-          "guess": "FTSE"
+          "word": "2A",
+          "guess": "SHELTER",
+          "confidence": 1.0
         },
         {
           "word": "3A",
-          "guess": "HART"
-        },
-        {
-          "word": "3D",
-          "guess": "HALES"
+          "guess": "NORWICH",
+          "confidence": 1.0
         },
         {
           "word": "4D",
-          "guess": "PHILIP"
+          "guess": "HOLMES",
+          "confidence": 1.0
         },
         {
-          "word": "5A",
-          "guess": "TRIBE"
+          "word": "5D",
+          "guess": "MAMMA",
+          "confidence": 1.0
         },
         {
-          "word": "6A",
-          "guess": "TRIBE"
+          "word": "6D",
+          "guess": "HART",
+          "confidence": 1.0
         },
         {
           "word": "7A",
-          "guess": "ANTHROPIC"
+          "guess": "PARIS",
+          "confidence": 0.8
+        },
+        {
+          "word": "8A",
+          "guess": "BATTERSEA",
+          "confidence": 0.9
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 7
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
           "word": "1D",
-          "guess": "HART"
+          "guess": "SHARD",
+          "confidence": 0.9
         },
         {
-          "word": "2D",
-          "guess": "FTSE"
+          "word": "2A",
+          "guess": "SHELTER",
+          "confidence": 1.0
         },
         {
           "word": "3A",
-          "guess": "HART"
-        },
-        {
-          "word": "3D",
-          "guess": "HALES"
+          "guess": "NORWICH",
+          "confidence": 1.0
         },
         {
           "word": "4D",
-          "guess": "ALTRIA"
+          "guess": "HOLMES",
+          "confidence": 0.4
         },
         {
-          "word": "5A",
-          "guess": "TRIBE"
+          "word": "5D",
+          "guess": "SOUND",
+          "confidence": 0.3
         },
         {
-          "word": "6A",
-          "guess": "TRIBE"
+          "word": "6D",
+          "guess": "HART",
+          "confidence": 1.0
         },
         {
           "word": "7A",
-          "guess": "ANTHROPIC"
+          "guess": "DOHA",
+          "confidence": 0.4
+        },
+        {
+          "word": "8A",
+          "guess": "BATTERSEA",
+          "confidence": 0.9
         }
       ],
       "gave_up": false,

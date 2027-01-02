@@ -2,38 +2,38 @@
   "puzzle_id": "eval-baseline-2026-12-30-0",
   "news_date": "2026-12-30",
   "grid": [
-    "#D#######",
-    "#I##WANG#",
-    "#J#####U#",
-    "#O#####R#",
-    "ANDERSON#",
-    "###F###E#",
-    "KEMI#FRY#",
-    "###R#####",
-    "#COATES##"
+    "F##W#D###",
+    "E##A#E###",
+    "REINHARDT",
+    "N##G#L##H",
+    "A#####D#I",
+    "N###EFIRA",
+    "D#####J#G",
+    "E#RUBIO#O",
+    "S#####N##"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 2,
-      "answer": "DIJON",
-      "clue": "Which mustard variety is specifically excepted in the advice about buying cheap supermarket mustard?",
-      "topic": "other",
+      "col": 1,
+      "answer": "FERNANDES",
+      "clue": "Which Manchester United captain praised teammate Marcus Rashford for playing with joy?",
+      "topic": "sports",
       "source": {
-        "title": "Buy the cheapest mustard \u2013 except Dijon: my lessons from eating 268 supermarket products in 2026",
-        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/31/buy-the-cheapest-mustard-except-dijon-my-lessons-from-eating-237-supermarket-products-in-2026",
+        "title": "Rashford and Fernandes sink Sunderland as Manchester United turn on style",
+        "url": "https://www.theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report",
         "published_date": "2026-12-30"
       }
     },
     {
-      "id": "2A",
-      "direction": "across",
-      "row": 2,
-      "col": 5,
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
       "answer": "WANG",
-      "clue": "What is the surname of Meta\u2019s chief AI officer who apologized for remarks calling humans stupid?",
+      "clue": "What is the surname of Meta's chief AI officer who apologized for calling humans stupid?",
       "topic": "current_affairs",
       "source": {
         "title": "Meta AI chief apologizes for saying AI is superior to \u2018stupid\u2019 humans, using slur",
@@ -44,38 +44,66 @@
     {
       "id": "3D",
       "direction": "down",
-      "row": 2,
-      "col": 8,
-      "answer": "GURNEY",
-      "clue": "Which opponent was breezed past 4-0 by Gary Anderson at Alexandra Palace?",
-      "topic": "sports",
+      "row": 1,
+      "col": 6,
+      "answer": "DEAL",
+      "clue": "What four-letter financial arrangement did US officials suggest to Ra\u00fal Guillermo Rodr\u00edguez Castro regarding Cuba?",
+      "topic": "current_affairs",
       "source": {
-        "title": "Gary Anderson\u2019s vintage display sets up blockbuster clash with Ross Smith",
-        "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
+        "title": "\u2018The focus on the family is intentional\u2019: the Castros who could be key to how Cuba crisis plays out",
+        "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
         "published_date": "2026-12-30"
       }
     },
     {
       "id": "4A",
       "direction": "across",
-      "row": 5,
+      "row": 3,
       "col": 1,
-      "answer": "ANDERSON",
-      "clue": "Which veteran darts player aims for a third world title at Alexandra Palace?",
-      "topic": "sports",
+      "answer": "REINHARDT",
+      "clue": "What is the surname of the jazz manouche innovator whose music was played on a family holiday?",
+      "topic": "entertainment",
       "source": {
-        "title": "Gary Anderson\u2019s vintage display sets up blockbuster clash with Ross Smith",
-        "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
+        "title": "Midwest emo, jazz manouche and innards-wobbling metal: the best old music we discovered in 2026",
+        "url": "https://www.theguardian.com/music/2026/dec/30/the-best-old-music-we-discovered-in-2026",
         "published_date": "2026-12-30"
       }
     },
     {
       "id": "5D",
       "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "THIAGO",
+      "clue": "Which player scored from the penalty spot to help Brentford beat Coventry?",
+      "topic": "sports",
+      "source": {
+        "title": "Igor Thiago pulls the strings as Brentford punish 10-man Coventry",
+        "url": "https://www.theguardian.com/football/2026/dec/30/coventry-brentford-premier-league-match-report",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
       "row": 5,
-      "col": 4,
+      "col": 7,
+      "answer": "DIJON",
+      "clue": "Which type of mustard did an Australian supermarket reviewer advise against buying in the cheapest variety?",
+      "topic": "other",
+      "source": {
+        "title": "Buy the cheapest mustard \u2013 except Dijon: my lessons from eating 268 supermarket products in 2026",
+        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/31/buy-the-cheapest-mustard-except-dijon-my-lessons-from-eating-237-supermarket-products-in-2026",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
       "answer": "EFIRA",
-      "clue": "What is the surname of the actor who felt insecure about her career before starring in In Bed with Victoria?",
+      "clue": "What is the surname of the Belgian-born actor who starred in In Bed with Victoria and talked about insecurity?",
       "topic": "entertainment",
       "source": {
         "title": "\u2018I like taking risks. I\u2019m not scared at all\u2019: Virginie Efira on sex scenes, insecurity and learning Japanese",
@@ -84,44 +112,16 @@
       }
     },
     {
-      "id": "6A",
-      "direction": "across",
-      "row": 7,
-      "col": 1,
-      "answer": "KEMI",
-      "clue": "What is the first name of the Conservative leader criticized for silence over the US attack on Cuba?",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
-        "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "7A",
-      "direction": "across",
-      "row": 7,
-      "col": 6,
-      "answer": "FRY",
-      "clue": "What is the surname of the mathematician and television presenter who is traumatised by her time on The Traitors?",
-      "topic": "entertainment",
-      "source": {
-        "title": "The Secret Genius of The Traitors review \u2013 so pointless even Hannah Fry asks \u2018how has this ended up being my job?\u2019",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/the-secret-genius-of-the-traitors-review-so-pointless-even-hannah-fry-asks-how-has-this-ended-up-being-my-job",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
       "id": "8A",
       "direction": "across",
-      "row": 9,
-      "col": 2,
-      "answer": "COATES",
-      "clue": "What is the surname of the Bet365 tycoon who awarded herself \u00a3276m in pay and dividends?",
+      "row": 8,
+      "col": 3,
+      "answer": "RUBIO",
+      "clue": "What is the surname of the US secretary of state who called Ra\u00fal Guillermo Rodr\u00edguez Castro after the Cuba strikes?",
       "topic": "current_affairs",
       "source": {
-        "title": "Bet365 boss receives \u00a3276m in pay and dividends, taking lifetime earnings past \u00a33bn",
-        "url": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
+        "title": "\u2018The focus on the family is intentional\u2019: the Castros who could be key to how Cuba crisis plays out",
+        "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
         "published_date": "2026-12-30"
       }
     }
@@ -132,74 +132,90 @@
       "attempts": [
         {
           "word": "1D",
-          "guess": "DIJON"
+          "guess": "FERNANDES",
+          "confidence": 1.0
         },
         {
-          "word": "2A",
-          "guess": "LECU"
+          "word": "2D",
+          "guess": "LECU",
+          "confidence": 0.7
         },
         {
           "word": "3D",
-          "guess": "GURNEY"
+          "guess": "LOAN",
+          "confidence": 0.6
         },
         {
           "word": "4A",
-          "guess": "ANDERSON"
+          "guess": "REINHARDT",
+          "confidence": 0.8
         },
         {
           "word": "5D",
-          "guess": "EFIRA"
+          "guess": "THIAGO",
+          "confidence": 1.0
         },
         {
-          "word": "6A",
-          "guess": "KEMI"
+          "word": "6D",
+          "guess": "DIJON",
+          "confidence": 1.0
         },
         {
           "word": "7A",
-          "guess": "FRY"
+          "guess": "EFIRA",
+          "confidence": 1.0
         },
         {
           "word": "8A",
-          "guess": "COATES"
+          "guess": "RUBIO",
+          "confidence": 0.4
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 6
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
           "word": "1D",
-          "guess": "DIJON"
+          "guess": "FERNANDES",
+          "confidence": 1.0
         },
         {
-          "word": "2A",
-          "guess": "LECU"
+          "word": "2D",
+          "guess": "LECU",
+          "confidence": 0.6
         },
         {
           "word": "3D",
-          "guess": "SMITH"
+          "guess": "LOAN",
+          "confidence": 0.4
         },
         {
           "word": "4A",
-          "guess": "ANDERSON"
+          "guess": "REINHARDT",
+          "confidence": 1.0
         },
         {
           "word": "5D",
-          "guess": "EFIRA"
+          "guess": "THIAGO",
+          "confidence": 1.0
         },
         {
-          "word": "6A",
-          "guess": "KEMI"
+          "word": "6D",
+          "guess": "DIJON",
+          "confidence": 1.0
         },
         {
           "word": "7A",
-          "guess": "FRY"
+          "guess": "EFIRA",
+          "confidence": 1.0
         },
         {
           "word": "8A",
-          "guess": "COATES"
+          "guess": "RUBIO",
+          "confidence": 0.7
         }
       ],
       "gave_up": false,
@@ -210,39 +226,47 @@
       "attempts": [
         {
           "word": "1D",
-          "guess": "DIJON"
+          "guess": "FERNANDES",
+          "confidence": 1.0
         },
         {
-          "word": "2A",
-          "guess": "WANG"
+          "word": "2D",
+          "guess": "WANG",
+          "confidence": 1.0
         },
         {
           "word": "3D",
-          "guess": "GARYSM"
+          "guess": "DEAL",
+          "confidence": 1.0
         },
         {
           "word": "4A",
-          "guess": "ANDERSON"
+          "guess": "REINHARDT",
+          "confidence": 0.8
         },
         {
           "word": "5D",
-          "guess": "EFIRA"
+          "guess": "THIAGO",
+          "confidence": 1.0
         },
         {
-          "word": "6A",
-          "guess": "KEMI"
+          "word": "6D",
+          "guess": "DIJON",
+          "confidence": 1.0
         },
         {
           "word": "7A",
-          "guess": "FRY"
+          "guess": "EFIRA",
+          "confidence": 1.0
         },
         {
           "word": "8A",
-          "guess": "COATES"
+          "guess": "RUBIO",
+          "confidence": 1.0
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 8
     }
   ]
 }

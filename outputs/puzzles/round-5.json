@@ -2,56 +2,56 @@
   "puzzle_id": "round-5",
   "news_date": "2026-12-26",
   "grid": [
-    "#########",
-    "###C#P###",
-    "SHEARING#",
-    "#A#R#C###",
-    "#R#L#K##H",
-    "#J#E#L##U",
-    "ROOT#ELBA",
-    "###O####N",
-    "EGAN####G"
+    "#J#O#####",
+    "#U#D#F###",
+    "#M#U#O#M#",
+    "#ANDERSON",
+    "#N#U#D#Y#",
+    "#J##E##E#",
+    "PICKLE#S#",
+    "####B####",
+    "#LULAMBA#"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
-      "row": 2,
-      "col": 4,
-      "answer": "CARLETON",
-      "clue": "What is the surname of the environmental economist at UC Berkeley discussing the unprecedented El Ni\u00f1o?",
-      "topic": "other",
+      "row": 1,
+      "col": 2,
+      "answer": "JUMANJI",
+      "clue": "What is the title of the fifth and final body-swapping instalment in a popular adventure film series?",
+      "topic": "entertainment",
       "source": {
-        "title": "Effects of \u2018Godzilla\u2019 El Ni\u00f1o could revive US interest in climate crisis, experts say",
-        "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
+        "title": "From Jumanji to The Traitors: your complete entertainment guide to the week ahead",
+        "url": "https://www.theguardian.com/culture/2026/dec/26/jumanji-making-wallace-hokusai-gromit-your-complete-entertainment-guide-to-the-week-ahead",
         "published_date": "2026-12-26"
       }
     },
     {
       "id": "2D",
       "direction": "down",
-      "row": 2,
-      "col": 6,
-      "answer": "PICKLE",
-      "clue": "What flavour of juice drinks and other foods is seeing a festive surge in sales?",
-      "topic": "current_affairs",
+      "row": 1,
+      "col": 4,
+      "answer": "ODUDU",
+      "clue": "What is the surname of the television presenter who recently survived the jungle on I\u2019m a Celebrity?",
+      "topic": "entertainment",
       "source": {
-        "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
-        "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+        "title": "\u2018It was psychological warfare\u2019: AJ Odudu on her I\u2019m a Celebrity jungle nightmare",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/aj-odudu-on-her-im-a-celebrity-jungle-nightmare-mariella-frostrup",
         "published_date": "2026-12-26"
       }
     },
     {
-      "id": "3A",
-      "direction": "across",
-      "row": 3,
-      "col": 1,
-      "answer": "SHEARING",
-      "clue": "What is the surname of Capital Economics' chief economist discussing stock market valuations?",
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "FORD",
+      "clue": "Which US car manufacturer announced it will halt vehicle production at its Cologne-Niehl plant?",
       "topic": "current_affairs",
       "source": {
-        "title": "From AI crash to El Ni\u00f1o: five threats to the global economy in 2027",
-        "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+        "title": "\u2018Into the unknown\u2019: Cologne closure to end 100 years of Ford making cars in Germany",
+        "url": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
         "published_date": "2026-12-26"
       }
     },
@@ -59,51 +59,37 @@
       "id": "4D",
       "direction": "down",
       "row": 3,
-      "col": 2,
-      "answer": "HARJO",
-      "clue": "What is the surname of the showrunner behind Reservation Dogs and The Lowdown?",
-      "topic": "entertainment",
-      "source": {
-        "title": "The Lowdown review \u2013 can someone please shower Ethan Hawke with all the awards?",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-awards",
-        "published_date": "2026-12-26"
-      }
-    },
-    {
-      "id": "5D",
-      "direction": "down",
-      "row": 5,
-      "col": 9,
-      "answer": "HUANG",
-      "clue": "What is the surname of Nvidia\u2019s CEO who described datacenters as a massive infrastructure buildout?",
-      "topic": "current_affairs",
-      "source": {
-        "title": "The year the big tech backlash got real",
-        "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
-        "published_date": "2026-12-26"
-      }
-    },
-    {
-      "id": "6A",
-      "direction": "across",
-      "row": 7,
-      "col": 1,
-      "answer": "ROOT",
-      "clue": "What is the surname of the England cricket captain who fell on a boundary stake?",
+      "col": 8,
+      "answer": "MOYES",
+      "clue": "What is the surname of Everton's manager who oversaw a damaging defeat against Sunderland?",
       "topic": "sports",
       "source": {
-        "title": "Ground staff remove boundary stakes after injury to England captain Joe Root",
-        "url": "https://www.theguardian.com/sport/2026/dec/26/ground-staff-remove-boundary-stakes-injury-england-captain-joe-root-south-africa-cricket-second-test",
+        "title": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win",
+        "url": "https://www.theguardian.com/football/2026/dec/26/everton-sunderland-premier-league-match-report",
         "published_date": "2026-12-26"
       }
     },
     {
-      "id": "7A",
+      "id": "5A",
       "direction": "across",
-      "row": 7,
-      "col": 6,
+      "row": 4,
+      "col": 2,
+      "answer": "ANDERSON",
+      "clue": "What is the surname of the creative director of Dior who designed the costumes for Luca Guadagnino\u2019s Artificial?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cash for cachet: tech bros are buying their way into fashion and film",
+        "url": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 5,
       "answer": "ELBA",
-      "clue": "What is the surname of the presenter who shows brilliant chemistry with King Charles in The Trust?",
+      "clue": "What is the surname of the actor who presents the documentary about the King\u2019s Trust?",
       "topic": "entertainment",
       "source": {
         "title": "The Trust review \u2013 longtime friends Idris Elba and King Charles have brilliant chemistry",
@@ -112,16 +98,30 @@
       }
     },
     {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "PICKLE",
+      "clue": "What surprising new soft drink flavour is growing in demand this Christmas?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
+        "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
       "id": "8A",
       "direction": "across",
       "row": 9,
-      "col": 1,
-      "answer": "EGAN",
-      "clue": "Who earned Hull a point against Liverpool with a controversial goal?",
+      "col": 2,
+      "answer": "LULAMBA",
+      "clue": "Which young horse secured an outstanding victory in the King George VI Chase?",
       "topic": "sports",
       "source": {
-        "title": "Liverpool\u2019s Iraola left fuming as Egan earns Hull point with controversial goal",
-        "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
+        "title": "Lulamba makes serious Gold Cup statement with outstanding King George win",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/lulamba-serious-gold-cup-statement-outstanding-king-george-vi-chase-win-horse-racing-tips",
         "published_date": "2026-12-26"
       }
     }
@@ -132,117 +132,141 @@
       "attempts": [
         {
           "word": "1D",
-          "guess": "PORTER"
+          "guess": "JUMANJI",
+          "confidence": 0.9
         },
         {
           "word": "2D",
-          "guess": "PICKLE"
+          "guess": "ODUDU",
+          "confidence": 0.9
         },
         {
-          "word": "3A",
-          "guess": "SHEPPARD"
+          "word": "3D",
+          "guess": "FORD",
+          "confidence": 1.0
         },
         {
           "word": "4D",
-          "guess": "HARJO"
+          "guess": "MOYES",
+          "confidence": 1.0
         },
         {
-          "word": "5D",
-          "guess": "HUANG"
+          "word": "5A",
+          "guess": "ADRIANO",
+          "confidence": 0.6
         },
         {
-          "word": "6A",
-          "guess": "ROOT"
+          "word": "6D",
+          "guess": "ELBA",
+          "confidence": 0.9
         },
         {
           "word": "7A",
-          "guess": "ELBA"
+          "guess": "PICKLE",
+          "confidence": 0.9
         },
         {
           "word": "8A",
-          "guess": "EGAN"
+          "guess": "LULAMBA",
+          "confidence": 1.0
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 7
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
           "word": "1D",
-          "guess": "PORTER"
+          "guess": "JUMANJI",
+          "confidence": 1.0
         },
         {
           "word": "2D",
-          "guess": "PICKLE"
+          "guess": "ODUDU",
+          "confidence": 1.0
         },
         {
-          "word": "3A",
-          "guess": "SHERWOOD"
+          "word": "3D",
+          "guess": "FORD",
+          "confidence": 1.0
         },
         {
           "word": "4D",
-          "guess": "HARJO"
+          "guess": "MOYES",
+          "confidence": 1.0
         },
         {
-          "word": "5D",
-          "guess": "HUANG"
+          "word": "5A",
+          "guess": "ADROMARE",
+          "confidence": 0.2
         },
         {
-          "word": "6A",
-          "guess": "ROOT"
+          "word": "6D",
+          "guess": "ELBA",
+          "confidence": 0.9
         },
         {
           "word": "7A",
-          "guess": "ELBA"
+          "guess": "PICKLE",
+          "confidence": 0.9
         },
         {
           "word": "8A",
-          "guess": "EGAN"
+          "guess": "LULAMBA",
+          "confidence": 0.9
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 7
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
           "word": "1D",
-          "guess": "PORTER"
+          "guess": "JUMANJI",
+          "confidence": 0.9
         },
         {
           "word": "2D",
-          "guess": "PICKLE"
+          "guess": "ODUDU",
+          "confidence": 1.0
         },
         {
-          "word": "3A",
-          "guess": "SHEARING"
+          "word": "3D",
+          "guess": "FORD",
+          "confidence": 1.0
         },
         {
           "word": "4D",
-          "guess": "HAWKE"
+          "guess": "MOYES",
+          "confidence": 1.0
         },
         {
-          "word": "5D",
-          "guess": "HUANG"
+          "word": "5A",
+          "guess": "ANDERSON",
+          "confidence": 0.9
         },
         {
-          "word": "6A",
-          "guess": "ROOT"
+          "word": "6D",
+          "guess": "ELBA",
+          "confidence": 1.0
         },
         {
           "word": "7A",
-          "guess": "ELBA"
+          "guess": "PICKLE",
+          "confidence": 1.0
         },
         {
           "word": "8A",
-          "guess": "EGAN"
+          "guess": "LULAMBA",
+          "confidence": 1.0
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 8
     }
   ]
 }

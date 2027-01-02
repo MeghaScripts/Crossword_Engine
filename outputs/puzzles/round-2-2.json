@@ -2,28 +2,42 @@
   "puzzle_id": "round-2-2",
   "news_date": "2026-12-23",
   "grid": [
-    "#VISCUM##",
-    "###O#####",
-    "#FIDELITY",
-    "###A#A###",
-    "##S##Z##H",
-    "QUENTIN#O",
-    "##L##O##U",
-    "##I#####L",
-    "TUGENDHAT"
+    "#C#TUMBLR",
+    "#A#E#####",
+    "#R#SORATA",
+    "#M#T###E#",
+    "#E##K##H#",
+    "OLIVER#R#",
+    "####R##A#",
+    "##HARKIN#",
+    "#########"
   ],
   "words": [
     {
-      "id": "1A",
-      "direction": "across",
+      "id": "1D",
+      "direction": "down",
       "row": 1,
       "col": 2,
-      "answer": "VISCUM",
-      "clue": "What is the first part of the binomial name for European mistletoe studied by researchers at the Wellcome Sanger Institute?",
-      "topic": "other",
+      "answer": "CARMEL",
+      "clue": "Which California seaside town was Clint Eastwood the mayor of during the 1980s?",
+      "topic": "entertainment",
       "source": {
-        "title": "Mistletoe claims world record for largest genome ever assembled",
-        "url": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled",
+        "title": "Most people thought Clint Eastwood was a Republican. The truth was complicated | David Smith",
+        "url": "https://www.theguardian.com/global/2026/dec/23/clint-eastwood-politics",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "TUMBLR",
+      "clue": "Which blogging website was the author's earliest data breach recorded on Have I Been Pwned since 2013?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "I tried to delete my online accounts to protect myself from cyber-attacks. Here\u2019s what happened ",
+        "url": "https://www.theguardian.com/technology/2026/dec/24/data-deletion-cyber-breach-protection-australia",
         "published_date": "2026-12-23"
       }
     },
@@ -32,12 +46,12 @@
       "direction": "down",
       "row": 1,
       "col": 4,
-      "answer": "SODA",
-      "clue": "Which musical moniker does Australian artist Brae Luafalealo use to close out his year on a high?",
-      "topic": "entertainment",
+      "answer": "TEST",
+      "clue": "What format of international cricket is Rahul starring in for India?",
+      "topic": "sports",
       "source": {
-        "title": "\u2018I feel like a walking miracle\u2019: from Terrigal to Tokyo, Boy Soda closes out the year on a high",
-        "url": "https://www.theguardian.com/music/2026/dec/24/i-feel-like-a-walking-miracle-from-terrigal-to-tokyo-boy-soda-closes-out-the-year-on-a-high",
+        "title": "The Spin | The men\u2019s Test cricket team of the year: from KL Rahul to Mohammad Abbas",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/mens-test-cricket-team-of-the-year-2026",
         "published_date": "2026-12-23"
       }
     },
@@ -45,13 +59,13 @@
       "id": "3A",
       "direction": "across",
       "row": 3,
-      "col": 2,
-      "answer": "FIDELITY",
-      "clue": "Which corporate pension provider announced that customer names, birth dates, and postcodes were stolen in a cyber-attack?",
-      "topic": "current_affairs",
+      "col": 4,
+      "answer": "SORATA",
+      "clue": "What is the name of the Bolivian municipality where miners were trapped by flash floods?",
+      "topic": "other",
       "source": {
-        "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
-        "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+        "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Ni\u00f1o bites",
+        "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
         "published_date": "2026-12-23"
       }
     },
@@ -59,13 +73,13 @@
       "id": "4D",
       "direction": "down",
       "row": 3,
-      "col": 6,
-      "answer": "LAZIO",
-      "clue": "Which Italian football club's cast-offs are celebrated for riding to Supercoppa glory under Gennaro Gattuso?",
-      "topic": "sports",
+      "col": 8,
+      "answer": "TEHRAN",
+      "clue": "What capital city is the target of potential military actions discussed by Donald Trump?",
+      "topic": "current_affairs",
       "source": {
-        "title": " \u2018Shut up and start pedalling\u2019: Gattuso\u2019s Lazio cast-offs ride to Supercoppa glory | Nicky Bandini",
-        "url": "https://www.theguardian.com/football/2026/dec/23/lazio-revival-gennaro-gattuso-supercoppa-italiana-inter",
+        "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+        "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
         "published_date": "2026-12-23"
       }
     },
@@ -73,37 +87,23 @@
       "id": "5D",
       "direction": "down",
       "row": 5,
-      "col": 3,
-      "answer": "SELIG",
-      "clue": "What is the surname of the interim baseball commissioner whose admiration for Pete Rozelle is discussed?",
+      "col": 5,
+      "answer": "KERR",
+      "clue": "What is the surname of the star striker who dramatically returned to sign a new contract with Chelsea?",
       "topic": "sports",
       "source": {
-        "title": "Baseball wants to be the NFL. It should be careful what it wishes for | Howard Bryant",
-        "url": "https://www.theguardian.com/sport/2026/dec/23/mlb-lockout-salary-cap-baseball-owners-nfl-labor",
+        "title": "Chelsea decide the best option to replace Sam Kerr \u2026 is to sign Sam Kerr",
+        "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
         "published_date": "2026-12-23"
       }
     },
     {
-      "id": "6D",
-      "direction": "down",
-      "row": 5,
-      "col": 9,
-      "answer": "HOULT",
-      "clue": "What is the surname of the late former West Brom goalkeeper who played in the 2004-05 great escape?",
-      "topic": "sports",
-      "source": {
-        "title": "Russell Hoult, goalkeeper and hero of West Brom\u2019s \u2018great escape\u2019, dies aged 54",
-        "url": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
-        "published_date": "2026-12-23"
-      }
-    },
-    {
-      "id": "7A",
+      "id": "6A",
       "direction": "across",
       "row": 6,
       "col": 1,
-      "answer": "QUENTIN",
-      "clue": "What is the surname of the presenter kicking off a Dickensian Christmas with a reading of Oliver Twist?",
+      "answer": "OLIVER",
+      "clue": "What is the first name of Dickens' famous orphan in the Caroline Quentin reading on BBC Four?",
       "topic": "entertainment",
       "source": {
         "title": "TV tonight: Caroline Quentin kicks off a Dickensian Christmas ",
@@ -112,16 +112,16 @@
       }
     },
     {
-      "id": "8A",
+      "id": "7A",
       "direction": "across",
-      "row": 9,
-      "col": 1,
-      "answer": "TUGENDHAT",
-      "clue": "What is the surname of the shadow foreign secretary who combines his policy role with seven private sector jobs?",
+      "row": 8,
+      "col": 3,
+      "answer": "HARKIN",
+      "clue": "What is the surname of the former US senator leading the new US Health and Education Trust?",
       "topic": "current_affairs",
       "source": {
-        "title": "More than 100 MPs earn total of \u00a38m from second jobs and freelance work",
-        "url": "https://www.theguardian.com/politics/2026/dec/23/mps-second-jobs-freelance-work-earnings-8m",
+        "title": "Top UAE official offloads 49% stake in Trump family\u2019s World Liberty Financial",
+        "url": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
         "published_date": "2026-12-23"
       }
     }
@@ -131,118 +131,142 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "VISCUM"
-        },
-        {
-          "word": "2D",
-          "guess": "SODA"
-        },
-        {
-          "word": "3A",
-          "guess": "FIDELITY"
-        },
-        {
-          "word": "4D",
-          "guess": "LAZIO"
+          "word": "1D",
+          "guess": "CARMEL",
+          "confidence": 0.95
         },
         {
           "word": "5D",
-          "guess": "SELIG"
+          "guess": "KERR",
+          "confidence": 1.0
         },
         {
-          "word": "6D",
-          "guess": "HOULT"
+          "word": "2D",
+          "guess": "TEST",
+          "confidence": 0.9
+        },
+        {
+          "word": "4D",
+          "guess": "TEHRAN",
+          "confidence": 0.8
+        },
+        {
+          "word": "6A",
+          "guess": "OLIVER",
+          "confidence": 0.7
+        },
+        {
+          "word": "2A",
+          "guess": "",
+          "confidence": 0
+        },
+        {
+          "word": "3A",
+          "guess": "",
+          "confidence": 0
         },
         {
           "word": "7A",
-          "guess": "QUENTIN"
-        },
-        {
-          "word": "8A",
-          "guess": "LAMMYWEST"
+          "guess": "",
+          "confidence": 0
         }
       ],
-      "gave_up": false,
-      "words_solved": 7
+      "gave_up": true,
+      "words_solved": 5
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "VISCUM"
+          "word": "1D",
+          "guess": "CARMEL",
+          "confidence": 1.0
         },
         {
-          "word": "2D",
-          "guess": "SODA"
-        },
-        {
-          "word": "3A",
-          "guess": "FIDELITY"
-        },
-        {
-          "word": "4D",
-          "guess": "LAZIO"
+          "word": "6A",
+          "guess": "OLIVER",
+          "confidence": 1.0
         },
         {
           "word": "5D",
-          "guess": "SELIG"
+          "guess": "KERR",
+          "confidence": 1.0
         },
         {
-          "word": "6D",
-          "guess": "HOULT"
+          "word": "2D",
+          "guess": "TEST",
+          "confidence": 0.9
+        },
+        {
+          "word": "2A",
+          "guess": "",
+          "confidence": 0
+        },
+        {
+          "word": "3A",
+          "guess": "",
+          "confidence": 0
+        },
+        {
+          "word": "4D",
+          "guess": "TEHRAN",
+          "confidence": 0.4
         },
         {
           "word": "7A",
-          "guess": "QUENTIN"
-        },
-        {
-          "word": "8A",
-          "guess": "LAMMY"
+          "guess": "",
+          "confidence": 0
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 5
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "VISCUM"
+          "word": "1D",
+          "guess": "CARMEL",
+          "confidence": 0.95
+        },
+        {
+          "word": "2A",
+          "guess": "TUMBLR",
+          "confidence": 1.0
         },
         {
           "word": "2D",
-          "guess": "SODA"
+          "guess": "TEST",
+          "confidence": 1.0
         },
         {
           "word": "3A",
-          "guess": "FIDELITY"
+          "guess": "SORATA",
+          "confidence": 0.7
         },
         {
           "word": "4D",
-          "guess": "LAZIO"
+          "guess": "TEHRAN",
+          "confidence": 1.0
         },
         {
           "word": "5D",
-          "guess": "HOULT"
+          "guess": "KERR",
+          "confidence": 1.0
         },
         {
-          "word": "6D",
-          "guess": "HOULT"
+          "word": "6A",
+          "guess": "OLIVER",
+          "confidence": 0.9
         },
         {
           "word": "7A",
-          "guess": "QUENTIN"
-        },
-        {
-          "word": "8A",
-          "guess": "TUGENDHAT"
+          "guess": "HARKIN",
+          "confidence": 1.0
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 8
     }
   ]
 }

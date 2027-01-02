@@ -1,0 +1,272 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2027-01-01",
+  "grid": [
+    "###MUSTER",
+    "#G####A##",
+    "#RAMSEY##",
+    "#A####L##",
+    "#N#OXFORD",
+    "#M####R#U",
+    "FARAGE##B",
+    "########A",
+    "###LLYNFI"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "MUSTER",
+      "clue": "What is the second word of the ABC TV series featuring huntaways in its fifth season?",
+      "topic": "entertainment",
+      "source": {
+        "title": "\u2018People said we couldn\u2019t do this show with a huntaway\u2019: meet the new breed coming to ABC\u2019s Muster Dogs",
+        "url": "https://www.theguardian.com/tv-and-radio/2027/jan/02/abc-muster-dogs-new-breed-huntaway",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "TAYLOR",
+      "clue": "What is the surname of the 31-year-old wrestler and brand manager on The Traitors?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Traitors review \u2013 the nation\u2019s favourite bloodsport is back ... and someone\u2019s dropped a Richard E Grant",
+        "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/the-traitors-review-bbc-season-5",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "GRANMA",
+      "clue": "Which Cuban military base was attacked by Donald Trump with small diameter glide bombs?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "A tour of the Cuban military base attacked by Trump suggests US had little to fear",
+        "url": "https://www.theguardian.com/world/2027/jan/01/tour-cuba-military-base-drones",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "RAMSEY",
+      "clue": "What is the surname of Bristol City's new manager whose reign started with a late defeat?",
+      "topic": "sports",
+      "source": {
+        "title": "Aaron Ramsey\u2019s Bristol City reign starts with painful late defeat to West Ham",
+        "url": "https://www.theguardian.com/football/2027/jan/01/bristol-city-west-ham-championship-match-report",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "OXFORD",
+      "clue": "Name the university where Prof Chris Lintott works as an astrophysicist.",
+      "topic": "other",
+      "source": {
+        "title": "\u2018A hidden gem\u2019: Quadrantid meteor shower set to peak on Sunday night",
+        "url": "https://www.theguardian.com/science/2027/jan/01/a-hidden-gem-quadrantid-meteor-shower-set-to-peak-on-sunday-night",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "DUBAI",
+      "clue": "TravelSupermarket said this Middle Eastern destination's share of 2027 bookings is down 62%.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "\u2018Sunshine Saturday\u2019: Britons\u2019 holiday plans clouded by Iran war, AI and climate crisis",
+        "url": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "FARAGE",
+      "clue": "What is the surname of the Reform UK leader who married Laure Ferrari on New Year's Eve?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
+        "url": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "LLYNFI",
+      "clue": "At which former coal-fired power station in south Wales could a micro nuclear plant be built?",
+      "topic": "other",
+      "source": {
+        "title": "Nuclear plant could be built in south Wales without UK government signoff",
+        "url": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
+        "published_date": "2027-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MUSTER",
+          "confidence": 0.9
+        },
+        {
+          "word": "4A",
+          "guess": "RAMSEY",
+          "confidence": 1.0
+        },
+        {
+          "word": "7A",
+          "guess": "FARAGE",
+          "confidence": 1.0
+        },
+        {
+          "word": "2D",
+          "guess": "TYRANT",
+          "confidence": 0.2
+        },
+        {
+          "word": "3D",
+          "guess": "ARROYA",
+          "confidence": 0.3
+        },
+        {
+          "word": "5A",
+          "guess": "OXFORD",
+          "confidence": 0.6
+        },
+        {
+          "word": "6D",
+          "guess": "IRAN",
+          "confidence": 0.9
+        },
+        {
+          "word": "8A",
+          "guess": "ABERTHAW",
+          "confidence": 0.8
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "DOGS",
+          "confidence": 1.0
+        },
+        {
+          "word": "2D",
+          "guess": "TAYLOR",
+          "confidence": 1.0
+        },
+        {
+          "word": "3D",
+          "guess": "GUANTANAMO",
+          "confidence": 0.9
+        },
+        {
+          "word": "4A",
+          "guess": "RAMSEY",
+          "confidence": 1.0
+        },
+        {
+          "word": "5A",
+          "guess": "OXFORD",
+          "confidence": 0.8
+        },
+        {
+          "word": "6D",
+          "guess": "DUBAI",
+          "confidence": 0.9
+        },
+        {
+          "word": "7A",
+          "guess": "FARAGE",
+          "confidence": 1.0
+        },
+        {
+          "word": "8A",
+          "guess": "ABERTH",
+          "confidence": 0.9
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MUSTER",
+          "confidence": 0.9
+        },
+        {
+          "word": "3D",
+          "guess": "GRANMA",
+          "confidence": 0.9
+        },
+        {
+          "word": "4A",
+          "guess": "RAMSEY",
+          "confidence": 0.9
+        },
+        {
+          "word": "5A",
+          "guess": "OXFORD",
+          "confidence": 0.5
+        },
+        {
+          "word": "6D",
+          "guess": "DUBAI",
+          "confidence": 0.9
+        },
+        {
+          "word": "7A",
+          "guess": "FARAGE",
+          "confidence": 0.9
+        },
+        {
+          "word": "2D",
+          "guess": "TYSON",
+          "confidence": 0.8
+        },
+        {
+          "word": "8A",
+          "guess": "ABERTH",
+          "confidence": 0.7
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

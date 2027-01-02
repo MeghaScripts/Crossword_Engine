@@ -2,28 +2,28 @@
   "puzzle_id": "eval-learned-2026-12-29-1",
   "news_date": "2026-12-29",
   "grid": [
-    "########C",
-    "##DARROCH",
-    "########A",
-    "MAGNUS##R",
-    "##R###M#L",
-    "##A##VOLE",
-    "DAVIS#Y#S",
-    "##E###E#O",
-    "HOSKINS#N"
+    "##B######",
+    "#NASH####",
+    "##S#A####",
+    "##F#V##W#",
+    "#E#BALFE#",
+    "#L##N##Y#",
+    "#DONALD##",
+    "#E#######",
+    "ANFIELD##"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 9,
-      "answer": "CHARLESON",
-      "clue": "Which Chariots of Fire star played Hamlet while dying of AIDS in 1989?",
-      "topic": "entertainment",
+      "col": 3,
+      "answer": "BASF",
+      "clue": "Which German chemical company was named alongside Ineos and Dow for releasing toxic pollution?",
+      "topic": "other",
       "source": {
-        "title": "Elsinore\u2019s invented reconciliation between Ian Charleson and Derek Jarman is an abuse of artistic licence",
-        "url": "https://www.theguardian.com/film/2026/dec/29/elsinore-biopics-derek-jarman-hiv",
+        "title": "Three petrochemical companies produce \u2018staggering concentration of toxic pollution\u2019",
+        "url": "https://www.theguardian.com/environment/2026/dec/29/petrochemical-companies-toxic-pollution-ineos-dow-basf-analysis",
         "published_date": "2026-12-29"
       }
     },
@@ -31,9 +31,23 @@
       "id": "2A",
       "direction": "across",
       "row": 2,
-      "col": 3,
-      "answer": "DARROCH",
-      "clue": "Which former British ambassador commented on the diplomatic dilemmas surrounding the US strikes on Cuba?",
+      "col": 2,
+      "answer": "NASH",
+      "clue": "What is the surname of the British bobsleigh gold medalist who partnered Robin Dixon in 1964?",
+      "topic": "sports",
+      "source": {
+        "title": "Robin Dixon obituary",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/robin-dixon-obituary-lord-glentoran-obituary",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "HAVANA",
+      "clue": "In which Cuban capital city did the United States launch missile attacks that prompted international diplomatic reactions?",
       "topic": "current_affairs",
       "source": {
         "title": "Burnham says UK \u2018can\u2019t support\u2019 Trump\u2019s strikes on Cuba as ministers urge de-escalation",
@@ -42,54 +56,12 @@
       }
     },
     {
-      "id": "3A",
-      "direction": "across",
-      "row": 4,
-      "col": 1,
-      "answer": "MAGNUS",
-      "clue": "Which author penned an analysis on Europe needing courage to tackle China\u2019s economic threat?",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Europe needs cohesion and courage to tackle China\u2019s economic threat and avoid further tilt to right | George Magnus",
-        "url": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
       "id": "4D",
       "direction": "down",
       "row": 4,
-      "col": 3,
-      "answer": "GRAVES",
-      "clue": "Which Australian writer was accused of winning literary prizes using generative AI?",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
-        "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
-      "id": "5D",
-      "direction": "down",
-      "row": 5,
-      "col": 7,
-      "answer": "MOYES",
-      "clue": "Which manager found respite after Everton produced a vastly improved display?",
-      "topic": "sports",
-      "source": {
-        "title": "Manchester City drop Donnarumma then two points at improved Everton",
-        "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
-      "id": "6A",
-      "direction": "across",
-      "row": 6,
-      "col": 6,
-      "answer": "VOLE",
-      "clue": "Which semi-aquatic rodent known as Ratty in The Wind in the Willows has been reintroduced to the River Wey?",
+      "col": 8,
+      "answer": "WEY",
+      "clue": "What river in Hampshire and Surrey has seen the reintroduction of water voles?",
       "topic": "other",
       "source": {
         "title": "A \u2018plop\u2019 and tiny footprints: water vole scheme brings Ratty back to the Wey ",
@@ -98,16 +70,44 @@
       }
     },
     {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "ELDEN",
+      "clue": "What is the first word of the FromSoftware dark fantasy role-playing game being adapted into an expensive A24 film?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Why 2026 was the best year for gamer cinema yet",
+        "url": "https://www.theguardian.com/film/2026/dec/29/why-2026-was-the-best-year-for-gamer-cinema-yet",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "BALFE",
+      "clue": "What is the surname of the actress who plays Louise in Andrew Haigh\u2019s western drama A Long Winter?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
+        "url": "https://www.theguardian.com/film/2026/dec/29/30-films-to-look-forward-to-in-2027",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
       "id": "7A",
       "direction": "across",
       "row": 7,
-      "col": 1,
-      "answer": "DAVIS",
-      "clue": "Which basketball star moved from the Wizards to the Warriors in a 2026 trade?",
-      "topic": "sports",
+      "col": 2,
+      "answer": "DONALD",
+      "clue": "What is the first name of the US president who launched military strikes on Cuba?",
+      "topic": "current_affairs",
       "source": {
-        "title": "Can Anthony Davis give Steph Curry and the Warriors one last shot at an NBA title?",
-        "url": "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis",
+        "title": "Burnham avoids risk of retaliation by pulling punches over Trump\u2019s Cuba strikes ",
+        "url": "https://www.theguardian.com/politics/2026/dec/29/andy-burnham-avoids-risk-of-retaliation-by-pulling-punches-over-trumps-cuba-strikes-",
         "published_date": "2026-12-29"
       }
     },
@@ -116,12 +116,12 @@
       "direction": "across",
       "row": 9,
       "col": 1,
-      "answer": "HOSKINS",
-      "clue": "Which actor lamented playing in the 1993 Super Mario Bros movie after previously performing Shakespeare?",
-      "topic": "entertainment",
+      "answer": "ANFIELD",
+      "clue": "At which Liverpool football stadium did Arsenal last secure an away win in the league prior to December?",
+      "topic": "sports",
       "source": {
-        "title": "Why 2026 was the best year for gamer cinema yet",
-        "url": "https://www.theguardian.com/film/2026/dec/29/why-2026-was-the-best-year-for-gamer-cinema-yet",
+        "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
+        "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
         "published_date": "2026-12-29"
       }
     }
@@ -132,113 +132,137 @@
       "attempts": [
         {
           "word": "1D",
-          "guess": "CHARLESAN"
+          "guess": "BASF",
+          "confidence": 0.9
         },
         {
           "word": "2A",
-          "guess": "BURNHAM"
+          "guess": "NASH",
+          "confidence": 1.0
         },
         {
-          "word": "3A",
-          "guess": "MAGNUS"
+          "word": "3D",
+          "guess": "HAVANA",
+          "confidence": 1.0
         },
         {
           "word": "4D",
-          "guess": "GALEAS"
+          "guess": "WEY",
+          "confidence": 1.0
         },
         {
           "word": "5D",
-          "guess": "MOYES"
+          "guess": "ELDEN",
+          "confidence": 0.8
         },
         {
           "word": "6A",
-          "guess": "VOLE"
+          "guess": "LINNEY",
+          "confidence": 0.9
         },
         {
           "word": "7A",
-          "guess": "DAVIS"
+          "guess": "DONALD",
+          "confidence": 0.9
         },
         {
           "word": "8A",
-          "guess": "HOSKINS"
+          "guess": "ANFIELD",
+          "confidence": 1.0
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 7
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
           "word": "1D",
-          "guess": "CHARLESON"
+          "guess": "BASF",
+          "confidence": 0.9
         },
         {
           "word": "2A",
-          "guess": "BURNHAM"
+          "guess": "NASH",
+          "confidence": 0.9
         },
         {
-          "word": "3A",
-          "guess": "MAGNUS"
+          "word": "3D",
+          "guess": "HAVANA",
+          "confidence": 0.9
         },
         {
           "word": "4D",
-          "guess": "GALLOW"
+          "guess": "WEY",
+          "confidence": 1.0
         },
         {
           "word": "5D",
-          "guess": "DYCHE"
+          "guess": "ELDEN",
+          "confidence": 1.0
         },
         {
           "word": "6A",
-          "guess": "VOLE"
+          "guess": "BALFE",
+          "confidence": 0.9
         },
         {
           "word": "7A",
-          "guess": "DAVIS"
+          "guess": "DONALD",
+          "confidence": 0.9
         },
         {
           "word": "8A",
-          "guess": "HOSKINS"
+          "guess": "ANFIELD",
+          "confidence": 0.8
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 8
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
           "word": "1D",
-          "guess": "CHARLESON"
+          "guess": "BASF",
+          "confidence": 0.9
         },
         {
           "word": "2A",
-          "guess": "DARROCH"
+          "guess": "NASH",
+          "confidence": 0.9
         },
         {
-          "word": "3A",
-          "guess": "MAGNUS"
+          "word": "3D",
+          "guess": "HAVANA",
+          "confidence": 1.0
         },
         {
           "word": "4D",
-          "guess": "GRAVES"
-        },
-        {
-          "word": "6A",
-          "guess": "VOLE"
-        },
-        {
-          "word": "7A",
-          "guess": "DAVIS"
+          "guess": "WEY",
+          "confidence": 1.0
         },
         {
           "word": "5D",
-          "guess": "DYCHE"
+          "guess": "ELDEN",
+          "confidence": 0.8
+        },
+        {
+          "word": "6A",
+          "guess": "HAIGH",
+          "confidence": 0.4
+        },
+        {
+          "word": "7A",
+          "guess": "DONALD",
+          "confidence": 1.0
         },
         {
           "word": "8A",
-          "guess": "HOSKINS"
+          "guess": "ANFIELD",
+          "confidence": 0.9
         }
       ],
       "gave_up": false,

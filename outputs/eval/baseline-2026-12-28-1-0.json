@@ -1,0 +1,272 @@
+{
+  "puzzle_id": "eval-baseline-2026-12-28-1",
+  "news_date": "2026-12-28",
+  "grid": [
+    "#####CUBA",
+    "#######I#",
+    "#BITCOIN#",
+    "#U#####G#",
+    "#R#B##K#C",
+    "INFANTINO",
+    "#H#Y##K#R",
+    "#A#E##I#A",
+    "#M#R####L"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 6,
+      "answer": "CUBA",
+      "clue": "Which country faced a US strike that prompted concern from the UK government?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK expresses \u2018concern\u2019 over US strike on Cuba without condemning Trump\u2019s actions",
+        "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "BING",
+      "clue": "What is the first name of the legendary singer who topped the US album chart after 69 years?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record",
+        "url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "BITCOIN",
+      "clue": "Which cryptocurrency lost almost half of its value in dollar terms in 2026?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+        "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "BURNHAM",
+      "clue": "What is the surname of the British prime minister leading a new 10-year plan called Hope for Britain?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "\u2018Just give him a chance\u2019: Andy Burnham\u2019s constituents on his first months in office",
+        "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "BAYER",
+      "clue": "What drug company is resuming a free early access scheme for UK cancer patients after VAT charges were removed?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bayer to resume scheme giving UK patients early access to cancer drugs ",
+        "url": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "KIKI",
+      "clue": "What is the name of the 13-year-old witch in the 1989 Studio Ghibli film who starts a delivery service?",
+      "topic": "entertainment",
+      "source": {
+        "title": "\u2018Whenever I feel like I\u2019ve lost my direction\u2019: why Kiki\u2019s Delivery Service is my feelgood movie",
+        "url": "https://www.theguardian.com/film/2026/dec/28/kikis-delivery-service-hayao-miyazaki-feelgood-movie",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "CORAL",
+      "clue": "What marine organisms did scientists discover a new way to reverse bleaching in?",
+      "topic": "other",
+      "source": {
+        "title": "Seven pieces of good US environment news that defied Trump\u2019s rollbacks",
+        "url": "https://www.theguardian.com/environment/2026/dec/28/good-environment-news-trump-rollbacks",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "INFANTINO",
+      "clue": "What is the surname of the Fifa president criticized by European council members over scrapped project costs?",
+      "topic": "sports",
+      "source": {
+        "title": "Gianni Infantino pledges to detail costs of scrapped Fifa Forward Enterprise plans",
+        "url": "https://www.theguardian.com/football/2026/dec/28/gianni-infantino-pledges-detail-costs-scrapped-fifa-forward-enterprise-plans",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CUBA",
+          "confidence": 1.0
+        },
+        {
+          "word": "2D",
+          "guess": "BING",
+          "confidence": 1.0
+        },
+        {
+          "word": "3A",
+          "guess": "BITCOIN",
+          "confidence": 1.0
+        },
+        {
+          "word": "4D",
+          "guess": "BAYER",
+          "confidence": 1.0
+        },
+        {
+          "word": "5D",
+          "guess": "KIKI",
+          "confidence": 1.0
+        },
+        {
+          "word": "6D",
+          "guess": "CORAL",
+          "confidence": 0.8
+        },
+        {
+          "word": "7A",
+          "guess": "INFANTINO",
+          "confidence": 1.0
+        },
+        {
+          "word": "3D",
+          "guess": "BURNHAM",
+          "confidence": 0.8
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CUBA",
+          "confidence": 1.0
+        },
+        {
+          "word": "2D",
+          "guess": "BING",
+          "confidence": 1.0
+        },
+        {
+          "word": "3A",
+          "guess": "BITCOIN",
+          "confidence": 1.0
+        },
+        {
+          "word": "3D",
+          "guess": "BURNHAM",
+          "confidence": 0.9
+        },
+        {
+          "word": "4D",
+          "guess": "BAYER",
+          "confidence": 1.0
+        },
+        {
+          "word": "5D",
+          "guess": "KIKI",
+          "confidence": 1.0
+        },
+        {
+          "word": "6D",
+          "guess": "CORAL",
+          "confidence": 0.8
+        },
+        {
+          "word": "7A",
+          "guess": "INFANTINO",
+          "confidence": 1.0
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CUBA",
+          "confidence": 1.0
+        },
+        {
+          "word": "2D",
+          "guess": "BING",
+          "confidence": 1.0
+        },
+        {
+          "word": "3A",
+          "guess": "BITCOIN",
+          "confidence": 1.0
+        },
+        {
+          "word": "3D",
+          "guess": "BURNHAM",
+          "confidence": 1.0
+        },
+        {
+          "word": "4D",
+          "guess": "BAYER",
+          "confidence": 1.0
+        },
+        {
+          "word": "5D",
+          "guess": "KIKI",
+          "confidence": 1.0
+        },
+        {
+          "word": "6D",
+          "guess": "CORAL",
+          "confidence": 0.8
+        },
+        {
+          "word": "7A",
+          "guess": "INFANTINO",
+          "confidence": 1.0
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

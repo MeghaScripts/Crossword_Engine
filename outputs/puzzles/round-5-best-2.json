@@ -1,0 +1,272 @@
+{
+  "puzzle_id": "round-5-best-2",
+  "news_date": "2026-12-26",
+  "grid": [
+    "#########",
+    "O#Y######",
+    "E#O##F###",
+    "CLUEDO#M#",
+    "D#G##ROOT",
+    "##O##D#R#",
+    "DAVID##G#",
+    "#######A#",
+    "####HUANG"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "OECD",
+      "clue": "Which international organisation reported that the quality-adjusted cost per AI task has fallen by half?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AI is everywhere. Why aren\u2019t more businesses embracing it?  | Eduardo Porter",
+        "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "YOUGOV",
+      "clue": "Which polling organisation conducted the December survey revealing Western Europeans and Americans are sceptical of AI?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Western public opinion towards AI defined by distrust, survey finds",
+        "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "FORD",
+      "clue": "Which car manufacturer announced it would halt all vehicle production at its Cologne plant?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "\u2018Into the unknown\u2019: Cologne closure to end 100 years of Ford making cars in Germany",
+        "url": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "CLUEDO",
+      "clue": "What classic board game style inspired the setting of the Ludwig Christmas special?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ludwig Christmas special review \u2013 not even David Suchet can save this weak, will-this-do festive aside",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/ludwig-christmas-special-review-not-even-david-suchet-can-save-it",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "MORGAN",
+      "clue": "What is the surname of Gloucester's back-row player who faced Ben Curry in a tough match-up?",
+      "topic": "sports",
+      "source": {
+        "title": "Gloucester roar into Prem top four after red mist descends on Sale",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/sale-gloucester-prem-rugby-union-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "ROOT",
+      "clue": "What is the surname of the England Test captain who fell on a boundary stake?",
+      "topic": "sports",
+      "source": {
+        "title": "Ground staff remove boundary stakes after injury to England captain Joe Root",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/ground-staff-remove-boundary-stakes-injury-england-captain-joe-root-south-africa-cricket-second-test",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "DAVID",
+      "clue": "What is the first name of the actor playing puzzle-book author John Taylor in Ludwig?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ludwig Christmas special review \u2013 not even David Suchet can save this weak, will-this-do festive aside",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/ludwig-christmas-special-review-not-even-david-suchet-can-save-it",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "HUANG",
+      "clue": "What is the surname of Nvidia's CEO who called the AI datacenter buildout the largest infrastructure project in human history?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The year the big tech backlash got real",
+        "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "ROOT",
+          "confidence": 1.0
+        },
+        {
+          "word": "3D",
+          "guess": "FORD",
+          "confidence": 1.0
+        },
+        {
+          "word": "5D",
+          "guess": "MORGAN",
+          "confidence": 0.9
+        },
+        {
+          "word": "7A",
+          "guess": "DAVID",
+          "confidence": 0.9
+        },
+        {
+          "word": "4A",
+          "guess": "CLUEDO",
+          "confidence": 0.8
+        },
+        {
+          "word": "1D",
+          "guess": "OECD",
+          "confidence": 0.8
+        },
+        {
+          "word": "2D",
+          "guess": "YOUGOV",
+          "confidence": 0.9
+        },
+        {
+          "word": "8A",
+          "guess": "HUANG",
+          "confidence": 0.9
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "CLUEDO",
+          "confidence": 1.0
+        },
+        {
+          "word": "6A",
+          "guess": "ROOT",
+          "confidence": 1.0
+        },
+        {
+          "word": "7A",
+          "guess": "DAVID",
+          "confidence": 1.0
+        },
+        {
+          "word": "3D",
+          "guess": "FORD",
+          "confidence": 0.9
+        },
+        {
+          "word": "1D",
+          "guess": "OECD",
+          "confidence": 0.5
+        },
+        {
+          "word": "2D",
+          "guess": "YOUGOV",
+          "confidence": 0.4
+        },
+        {
+          "word": "5D",
+          "guess": "HINSHELWOOD",
+          "confidence": 0.4
+        },
+        {
+          "word": "8A",
+          "guess": "HUANG",
+          "confidence": 0.9
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "OECD",
+          "confidence": 1.0
+        },
+        {
+          "word": "2D",
+          "guess": "YOUGOV",
+          "confidence": 1.0
+        },
+        {
+          "word": "3D",
+          "guess": "FORD",
+          "confidence": 1.0
+        },
+        {
+          "word": "4A",
+          "guess": "CLUEDO",
+          "confidence": 0.9
+        },
+        {
+          "word": "6A",
+          "guess": "ROOT",
+          "confidence": 1.0
+        },
+        {
+          "word": "8A",
+          "guess": "HUANG",
+          "confidence": 1.0
+        },
+        {
+          "word": "7A",
+          "guess": "DAVID",
+          "confidence": 0.9
+        },
+        {
+          "word": "5D",
+          "guess": "HOSKINS",
+          "confidence": 0.4
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

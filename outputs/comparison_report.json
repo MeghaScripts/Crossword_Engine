@@ -1,11 +1,13 @@
 {
   "dates": [
+    "2026-12-27",
+    "2026-12-28",
     "2026-12-29",
     "2026-12-30"
   ],
-  "repeats": 3,
+  "repeats": 1,
   "samples_per_date": 2,
-  "learned_from_round": 2,
+  "learned_from_round": 4,
   "results": {
     "baseline": {
       "strategy": {
@@ -28,106 +30,650 @@
           "Avoid puns that hide what is being asked."
         ]
       },
-      "loss_mean": 1.847,
-      "loss_stdev": 1.218,
-      "mean_deviation": 1.056,
+      "loss_mean": 2.729,
+      "loss_stdev": 0.574,
+      "mean_deviation": 1.667,
       "mean_solved": {
-        "sports_fan": 5.33,
-        "entertainment_fan": 4.75,
-        "current_affairs_fan": 6.08
+        "sports_fan": 6.88,
+        "entertainment_fan": 7.25,
+        "current_affairs_fan": 7.25
       },
-      "personas_in_target": "20/36",
+      "personas_in_target": "3/24",
+      "independent_puzzles": 8,
+      "article_only_mean_solved": 4.88,
+      "rejected_by_reviewer": 118,
+      "puzzle_loss_stdev": 0.574,
       "puzzles": [
         {
-          "date": "2026-12-29",
-          "solved_without_any_news": [
-            1,
-            2,
-            2
+          "clues": [
+            {
+              "answer": "BEAU",
+              "clue": "What is the first name of the darts player who became the first woman to reach the PDC World Championship last 16?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "EXETER",
+              "clue": "Which Devon rugby club beat Saracens in a tense festive thriller?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "BEKAA",
+              "clue": "In which eastern region of Lebanon did Israel launch a wave of airstrikes targeting Hezbollah?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "PETITIONS",
+              "clue": "Reform UK was reported to the data rights watchdog over claims it harvested data from online what?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "EISENKOT",
+              "clue": "What is the surname of Israel's new prime minister who promised firm action after protests?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "SERBIA",
+              "clue": "In which European country did political newcomer Radomir Sai\u010di\u0107 win the presidential election?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "KING",
+              "clue": "What is the title of the Bollywood blockbuster starring Shah Rukh Khan that faced protests?",
+              "solve_rate": 0.33
+            },
+            {
+              "answer": "PARIS",
+              "clue": "In which European capital does a Dickens adaptation begin with exposition heavy air in 1764?",
+              "solve_rate": 1.0
+            }
           ],
+          "rejected_by_reviewer": 8,
+          "rejected_as_unclear": 12,
+          "date": "2026-12-27",
+          "solved_without_any_news": [
+            5,
+            5,
+            5
+          ],
+          "solved_article_only": [
+            4,
+            6,
+            5
+          ],
+          "mean_loss": 3.083,
+          "mean_solved": {
+            "sports_fan": 7,
+            "entertainment_fan": 8,
+            "current_affairs_fan": 7
+          },
+          "repeats_identical": true,
           "creator_models": [
             "gemini:gemini-3.5-flash-lite"
           ],
-          "candidate_pass_rate": 0.19,
-          "strategy_fit": -2.5,
+          "candidate_pass_rate": 0.26,
+          "strategy_fit": -6.875,
           "topics": [
-            "other",
+            "sports",
+            "sports",
+            "current_affairs",
+            "current_affairs",
             "current_affairs",
             "current_affairs",
             "entertainment",
-            "sports",
-            "sports",
-            "current_affairs",
-            "other"
+            "entertainment"
           ]
         },
         {
-          "date": "2026-12-29",
-          "solved_without_any_news": [
-            3,
-            3,
-            3
+          "clues": [
+            {
+              "answer": "YEAMAN",
+              "clue": "What is the surname of the Commonwealth Bank chief economist discussing Australia's economic outlook?",
+              "solve_rate": 0.33
+            },
+            {
+              "answer": "ECONOMY",
+              "clue": "What broad topic covers the challenges of inflation, stagflation, and potential recession in Australia?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "CHOI",
+              "clue": "What is the surname of the architect who teamed up with Thomas Shine to design the Land of Giants pylons?",
+              "solve_rate": 0.33
+            },
+            {
+              "answer": "MUSIC",
+              "clue": "What cultural area is celebrated by enthusiasts wanting to preserve London's hidden pirate radio transmitters?",
+              "solve_rate": 0.67
+            },
+            {
+              "answer": "SERBIA",
+              "clue": "In which European country did chemistry professor Radomir Sai\u010di\u0107 declare victory in a presidential election?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "DUNNE",
+              "clue": "What is the surname of the former LSU gymnast who announced her engagement to Paul Skenes?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "BOXING",
+              "clue": "What sport is featured in the sluggish Amazon drama executive produced by 50 Cent named Fightland?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "SLADE",
+              "clue": "What is the surname of the Exeter player who kicked a 76th-minute winning penalty against Saracens?",
+              "solve_rate": 1.0
+            }
           ],
+          "rejected_by_reviewer": 3,
+          "rejected_as_unclear": 3,
+          "date": "2026-12-27",
+          "solved_without_any_news": [
+            6,
+            5,
+            6
+          ],
+          "solved_article_only": [
+            3,
+            5,
+            4
+          ],
+          "mean_loss": 1.917,
+          "mean_solved": {
+            "sports_fan": 5,
+            "entertainment_fan": 7,
+            "current_affairs_fan": 7
+          },
+          "repeats_identical": true,
+          "creator_models": [
+            "gemini:gemini-3.5-flash-lite"
+          ],
+          "candidate_pass_rate": 0.42,
+          "strategy_fit": -3.5,
+          "topics": [
+            "current_affairs",
+            "current_affairs",
+            "other",
+            "entertainment",
+            "current_affairs",
+            "sports",
+            "entertainment",
+            "sports"
+          ]
+        },
+        {
+          "clues": [
+            {
+              "answer": "FULHAM",
+              "clue": "Which Premier League football club considered appointing V\u00edtor Pereira as manager?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "HAVANA",
+              "clue": "Which Cuban port city was targeted in a series of US bomb blasts?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "BRAZIL",
+              "clue": "Which largest democracy in Latin America denounced the US military strikes on Cuba?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "BURNHAM",
+              "clue": "What is the surname of the UK prime minister who announced a 10-year plan called Hope for Britain?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "BLONDE",
+              "clue": "What is the title of Frank Ocean\u2019s previous studio album released a decade ago?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "WARSAW",
+              "clue": "In which European capital city does Charli xcx wander unnoticed in the micro-budget film Erupcja?",
+              "solve_rate": 0.33
+            },
+            {
+              "answer": "BAYER",
+              "clue": "Which pharmaceutical company resumed its free early access scheme for cancer drugs after a VAT change?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "LEEDS",
+              "clue": "Which football club did Carlos Corber\u00e1n work for as a coach under Marcelo Bielsa?",
+              "solve_rate": 1.0
+            }
+          ],
+          "rejected_by_reviewer": 4,
+          "rejected_as_unclear": 1,
+          "date": "2026-12-28",
+          "solved_without_any_news": [
+            4,
+            6,
+            6
+          ],
+          "solved_article_only": [
+            5,
+            6,
+            5
+          ],
+          "mean_loss": 3.083,
+          "mean_solved": {
+            "sports_fan": 7,
+            "entertainment_fan": 8,
+            "current_affairs_fan": 7
+          },
+          "repeats_identical": true,
+          "creator_models": [
+            "gemini:gemini-3.5-flash-lite"
+          ],
+          "candidate_pass_rate": 0.47,
+          "strategy_fit": -3.875,
+          "topics": [
+            "sports",
+            "current_affairs",
+            "current_affairs",
+            "current_affairs",
+            "entertainment",
+            "entertainment",
+            "current_affairs",
+            "sports"
+          ]
+        },
+        {
+          "clues": [
+            {
+              "answer": "CUBA",
+              "clue": "Which country faced a US strike that prompted concern from the UK government?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "BING",
+              "clue": "What is the first name of the legendary singer who topped the US album chart after 69 years?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "BITCOIN",
+              "clue": "Which cryptocurrency lost almost half of its value in dollar terms in 2026?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "BURNHAM",
+              "clue": "What is the surname of the British prime minister leading a new 10-year plan called Hope for Britain?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "BAYER",
+              "clue": "What drug company is resuming a free early access scheme for UK cancer patients after VAT charges were removed?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "KIKI",
+              "clue": "What is the name of the 13-year-old witch in the 1989 Studio Ghibli film who starts a delivery service?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "CORAL",
+              "clue": "What marine organisms did scientists discover a new way to reverse bleaching in?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "INFANTINO",
+              "clue": "What is the surname of the Fifa president criticized by European council members over scrapped project costs?",
+              "solve_rate": 1.0
+            }
+          ],
+          "rejected_by_reviewer": 12,
+          "rejected_as_unclear": 5,
+          "date": "2026-12-28",
+          "solved_without_any_news": [
+            1,
+            4,
+            4
+          ],
+          "solved_article_only": [
+            4,
+            6,
+            6
+          ],
+          "mean_loss": 3.75,
+          "mean_solved": {
+            "sports_fan": 8,
+            "entertainment_fan": 8,
+            "current_affairs_fan": 8
+          },
+          "repeats_identical": true,
           "creator_models": [
             "gemini:gemini-3.5-flash-lite"
           ],
           "candidate_pass_rate": 0.25,
-          "strategy_fit": -4.5,
+          "strategy_fit": -5.625,
           "topics": [
-            "entertainment",
-            "sports",
-            "sports",
             "current_affairs",
-            "sports",
-            "other",
             "entertainment",
-            "current_affairs"
+            "current_affairs",
+            "current_affairs",
+            "current_affairs",
+            "entertainment",
+            "other",
+            "sports"
           ]
         },
         {
-          "date": "2026-12-30",
-          "solved_without_any_news": [
-            6,
-            6,
-            6
+          "clues": [
+            {
+              "answer": "LAMBRINI",
+              "clue": "What was the brand of cheap drink mixed into the \u201ccocktail of dreams\u201d at a 23rd birthday party?",
+              "solve_rate": 0.0
+            },
+            {
+              "answer": "LONDON",
+              "clue": "Which capital city has experienced the largest exodus of residents among industrialised nations since 2006?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "IFANS",
+              "clue": "What is the surname of the actor starring opposite Laura Linney in the TV movie Onwards and Sideways?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "DAVIS",
+              "clue": "What is the surname of the basketball star traded to the Golden State Warriors?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "BURNHAM",
+              "clue": "What is the surname of the UK prime minister who stated that the country cannot support US strikes on Cuba?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "DOOM",
+              "clue": "Which 2005 Dwayne Johnson-starring film is mentioned as an ill-fated video game adaptation?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "HOSKINS",
+              "clue": "What is the surname of the star of the 1993 film Super Mario Bros who lamented playing King Lear?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "GEMINI",
+              "clue": "Which AI models had their code stolen during a Christmas Eve cyber-attack on Google?",
+              "solve_rate": 1.0
+            }
           ],
-          "creator_models": [
-            "gemini:gemini-3.5-flash-lite"
-          ],
-          "candidate_pass_rate": 0.5,
-          "strategy_fit": -2.125,
-          "topics": [
-            "other",
-            "current_affairs",
-            "sports",
-            "sports",
-            "entertainment",
-            "current_affairs",
-            "entertainment",
-            "current_affairs"
-          ]
-        },
-        {
-          "date": "2026-12-30",
+          "rejected_by_reviewer": 64,
+          "rejected_as_unclear": 7,
+          "date": "2026-12-29",
           "solved_without_any_news": [
-            4,
+            3,
             3,
             3
           ],
+          "solved_article_only": [
+            5,
+            7,
+            5
+          ],
+          "mean_loss": 2.25,
+          "mean_solved": {
+            "sports_fan": 7,
+            "entertainment_fan": 7,
+            "current_affairs_fan": 7
+          },
+          "repeats_identical": true,
           "creator_models": [
             "gemini:gemini-3.5-flash-lite"
           ],
-          "candidate_pass_rate": 0.51,
+          "candidate_pass_rate": 0.08,
+          "strategy_fit": -6.0,
+          "topics": [
+            "other",
+            "current_affairs",
+            "entertainment",
+            "sports",
+            "current_affairs",
+            "entertainment",
+            "entertainment",
+            "current_affairs"
+          ]
+        },
+        {
+          "clues": [
+            {
+              "answer": "WOMBAT",
+              "clue": "What type of baby marsupial was collected by Colin MacKenzie in 1924 for the National Museum of Australia?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "WEY",
+              "clue": "Along which Hampshire and Surrey river has a water vole reintroduction scheme brought Ratty back?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "BLUNT",
+              "clue": "What is the surname of the singer who responded to Richard E Grant on The Celebrity Traitors?",
+              "solve_rate": 0.33
+            },
+            {
+              "answer": "BURNHAM",
+              "clue": "What is the surname of the UK prime minister who reposted Ed Miliband's statement on US strikes on Cuba?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "AUSTRIA",
+              "clue": "In which country did Robin Dixon and Tony Nash win Olympic bobsleigh gold in 1964?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "HAVANA",
+              "clue": "Which Cuban capital city was targeted in missile attacks launched by Washington?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "GUS",
+              "clue": "What is the first name of the English cricketer who top-scored with 48 in the second Test defeat against South Africa?",
+              "solve_rate": 0.67
+            },
+            {
+              "answer": "ANTHROPIC",
+              "clue": "Which AI company turned off a fraud-prevention test called Umber Finch after privacy concerns?",
+              "solve_rate": 1.0
+            }
+          ],
+          "rejected_by_reviewer": 6,
+          "rejected_as_unclear": 0,
+          "date": "2026-12-29",
+          "solved_without_any_news": [
+            5,
+            4,
+            4
+          ],
+          "solved_article_only": [
+            5,
+            5,
+            4
+          ],
+          "mean_loss": 2.25,
+          "mean_solved": {
+            "sports_fan": 7,
+            "entertainment_fan": 7,
+            "current_affairs_fan": 7
+          },
+          "repeats_identical": true,
+          "creator_models": [
+            "gemini:gemini-3.5-flash-lite"
+          ],
+          "candidate_pass_rate": 0.68,
+          "strategy_fit": -3.75,
+          "topics": [
+            "entertainment",
+            "other",
+            "entertainment",
+            "current_affairs",
+            "sports",
+            "current_affairs",
+            "sports",
+            "current_affairs"
+          ]
+        },
+        {
+          "clues": [
+            {
+              "answer": "FERNANDES",
+              "clue": "Which Manchester United captain praised teammate Marcus Rashford for playing with joy?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "WANG",
+              "clue": "What is the surname of Meta's chief AI officer who apologized for calling humans stupid?",
+              "solve_rate": 0.33
+            },
+            {
+              "answer": "DEAL",
+              "clue": "What four-letter financial arrangement did US officials suggest to Ra\u00fal Guillermo Rodr\u00edguez Castro regarding Cuba?",
+              "solve_rate": 0.33
+            },
+            {
+              "answer": "REINHARDT",
+              "clue": "What is the surname of the jazz manouche innovator whose music was played on a family holiday?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "THIAGO",
+              "clue": "Which player scored from the penalty spot to help Brentford beat Coventry?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "DIJON",
+              "clue": "Which type of mustard did an Australian supermarket reviewer advise against buying in the cheapest variety?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "EFIRA",
+              "clue": "What is the surname of the Belgian-born actor who starred in In Bed with Victoria and talked about insecurity?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "RUBIO",
+              "clue": "What is the surname of the US secretary of state who called Ra\u00fal Guillermo Rodr\u00edguez Castro after the Cuba strikes?",
+              "solve_rate": 1.0
+            }
+          ],
+          "rejected_by_reviewer": 9,
+          "rejected_as_unclear": 13,
+          "date": "2026-12-30",
+          "solved_without_any_news": [
+            0,
+            4,
+            4
+          ],
+          "solved_article_only": [
+            1,
+            5,
+            7
+          ],
+          "mean_loss": 2.417,
+          "mean_solved": {
+            "sports_fan": 6,
+            "entertainment_fan": 6,
+            "current_affairs_fan": 8
+          },
+          "repeats_identical": true,
+          "creator_models": [
+            "gemini:gemini-3.5-flash-lite"
+          ],
+          "candidate_pass_rate": 0.28,
           "strategy_fit": -2.875,
           "topics": [
-            "current_affairs",
-            "current_affairs",
-            "sports",
-            "entertainment",
             "sports",
             "current_affairs",
+            "current_affairs",
             "entertainment",
-            "other"
+            "sports",
+            "other",
+            "entertainment",
+            "current_affairs"
+          ]
+        },
+        {
+          "clues": [
+            {
+              "answer": "AVENGERS",
+              "clue": "Which superhero film franchise is poised to help UK cinema box office top \u00a31bn?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "VUE",
+              "clue": "Name the European cinema operator whose chief executive is Tim Richards.",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "LIDL",
+              "clue": "Which rival discounter increased its market share while Aldi's takings flatlined?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "CHIESA",
+              "clue": "Which Liverpool substitute scored with his first touch during a dramatic five-goal fightback against Aston Villa?",
+              "solve_rate": 0.33
+            },
+            {
+              "answer": "SMITH",
+              "clue": "What is the surname of the darts player set for a quarter-final clash against Gary Anderson?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "CHELSEA",
+              "clue": "Which football club ran riot against Ipswich in a match featuring Mois\u00e9s Caicedo's goals?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "CUBA",
+              "clue": "Which Caribbean country was the target of US military strikes on a base this Christmas?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "SNAP",
+              "clue": "Which social media company agreed to pay up to $500m to settle a child privacy lawsuit?",
+              "solve_rate": 1.0
+            }
+          ],
+          "rejected_by_reviewer": 12,
+          "rejected_as_unclear": 7,
+          "date": "2026-12-30",
+          "solved_without_any_news": [
+            7,
+            7,
+            7
+          ],
+          "solved_article_only": [
+            4,
+            5,
+            5
+          ],
+          "mean_loss": 3.083,
+          "mean_solved": {
+            "sports_fan": 8,
+            "entertainment_fan": 7,
+            "current_affairs_fan": 7
+          },
+          "repeats_identical": true,
+          "creator_models": [
+            "gemini:gemini-3.5-flash-lite"
+          ],
+          "candidate_pass_rate": 0.26,
+          "strategy_fit": -4.125,
+          "topics": [
+            "entertainment",
+            "entertainment",
+            "current_affairs",
+            "sports",
+            "sports",
+            "sports",
+            "current_affairs",
+            "current_affairs"
           ]
         }
       ]
@@ -137,15 +683,15 @@
         "topic_mix": {
           "sports": 2,
           "entertainment": 2,
-          "current_affairs": 3,
-          "other": 1
+          "current_affairs": 2,
+          "other": 2
         },
         "difficulty": {
           "easy": 3,
           "medium": 4,
           "hard": 1
         },
-        "headline_words": 5,
+        "headline_words": 3,
         "target_length": 5,
         "clue_rules": [
           "Write one clear sentence of at most 15 words.",
@@ -153,103 +699,647 @@
           "Avoid puns that hide what is being asked."
         ]
       },
-      "loss_mean": 1.458,
-      "loss_stdev": 0.431,
-      "mean_deviation": 0.833,
+      "loss_mean": 3.0,
+      "loss_stdev": 0.782,
+      "mean_deviation": 1.875,
       "mean_solved": {
-        "sports_fan": 6,
-        "entertainment_fan": 5.75,
-        "current_affairs_fan": 6.5
+        "sports_fan": 7.25,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 6.62
       },
-      "personas_in_target": "24/36",
+      "personas_in_target": "3/24",
+      "independent_puzzles": 8,
+      "article_only_mean_solved": 3.92,
+      "rejected_by_reviewer": 185,
+      "puzzle_loss_stdev": 0.782,
       "puzzles": [
         {
-          "date": "2026-12-29",
+          "clues": [
+            {
+              "answer": "GIANTS",
+              "clue": "What is the second word of the award-winning architectural concept by Choi+Shine that reimagines electricity pylons?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "DISASI",
+              "clue": "What is the surname of the Crystal Palace player whose header secured a draw against Arsenal?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "LEBANON",
+              "clue": "In which country did Israel launch a wave of airstrikes targeting the Bekaa region and Hezbollah facilities?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "CARTON",
+              "clue": "What is the surname of the debauched lawyer played by Kit Harington in a BBC adaptation of A Tale of Two Cities?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "EXETER",
+              "clue": "Which rugby club won nine of their past 10 home fixtures against Saracens after a tense festive match?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "SERBIAN",
+              "clue": "What nationality is the political newcomer Radomir Sai\u010di\u0107, who declared victory in the presidential election?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "DUNNE",
+              "clue": "What is the surname of the former LSU gymnast who announced her engagement to MLB pitcher Paul Skenes?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "KING",
+              "clue": "What is the title of the Bollywood blockbuster edited after nationalist protests?",
+              "solve_rate": 0.33
+            }
+          ],
+          "rejected_by_reviewer": 9,
+          "rejected_as_unclear": 5,
+          "date": "2026-12-27",
           "solved_without_any_news": [
-            1,
-            2,
-            2
-          ],
-          "creator_models": [
-            "gemini:gemini-3.5-flash-lite"
-          ],
-          "candidate_pass_rate": 0.67,
-          "strategy_fit": -2.625,
-          "topics": [
-            "current_affairs",
-            "sports",
-            "current_affairs",
-            "current_affairs",
-            "entertainment",
-            "sports",
-            "other",
-            "entertainment"
-          ]
-        },
-        {
-          "date": "2026-12-29",
-          "solved_without_any_news": [
-            3,
-            3,
-            3
-          ],
-          "creator_models": [
-            "gemini:gemini-3.5-flash-lite"
-          ],
-          "candidate_pass_rate": 0.86,
-          "strategy_fit": -3.125,
-          "topics": [
-            "entertainment",
-            "current_affairs",
-            "current_affairs",
-            "current_affairs",
-            "sports",
-            "other",
-            "sports",
-            "entertainment"
-          ]
-        },
-        {
-          "date": "2026-12-30",
-          "solved_without_any_news": [
-            1,
-            7,
+            6,
+            5,
             6
           ],
+          "solved_article_only": [
+            4,
+            6,
+            4
+          ],
+          "mean_loss": 3.083,
+          "mean_solved": {
+            "sports_fan": 7,
+            "entertainment_fan": 8,
+            "current_affairs_fan": 7
+          },
+          "repeats_identical": true,
           "creator_models": [
             "gemini:gemini-3.5-flash-lite"
           ],
-          "candidate_pass_rate": 0.49,
-          "strategy_fit": -3.5,
+          "candidate_pass_rate": 0.44,
+          "strategy_fit": -4.875,
           "topics": [
+            "other",
+            "sports",
+            "current_affairs",
+            "entertainment",
+            "sports",
+            "current_affairs",
+            "sports",
+            "entertainment"
+          ]
+        },
+        {
+          "clues": [
+            {
+              "answer": "FRANK",
+              "clue": "What is the surname of the manager whose Crystal Palace side claimed a late draw against Arsenal at the Emirates?",
+              "solve_rate": 0.33
+            },
+            {
+              "answer": "NETANYAHU",
+              "clue": "Which former Israeli leader urged his supporters to stage protests until the new government falls?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "FARRELL",
+              "clue": "What is the surname of the famous actor who had recently appeared on an Irish daily magazine program?",
+              "solve_rate": 0.0
+            },
+            {
+              "answer": "BISHOP",
+              "clue": "What was the name of the dutiful android played by Lance Henriksen in James Cameron\u2019s Aliens?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "PARIS",
+              "clue": "Which European capital is the setting for the opening scenes of A Tale of Two Cities?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "JOE",
+              "clue": "What is the first name of the England batter who scored 46 runs in the second Test?",
+              "solve_rate": 0.33
+            },
+            {
+              "answer": "JIM",
+              "clue": "What is the first name of the presenter delivering the Royal Institution Christmas Lectures on time?",
+              "solve_rate": 0.33
+            },
+            {
+              "answer": "OURA",
+              "clue": "What is the brand name of the smart ring that released a new model 40% smaller than before?",
+              "solve_rate": 1.0
+            }
+          ],
+          "rejected_by_reviewer": 7,
+          "rejected_as_unclear": 15,
+          "date": "2026-12-27",
+          "solved_without_any_news": [
+            5,
+            6,
+            6
+          ],
+          "solved_article_only": [
+            3,
+            5,
+            2
+          ],
+          "mean_loss": 1.583,
+          "mean_solved": {
+            "sports_fan": 6,
+            "entertainment_fan": 5,
+            "current_affairs_fan": 4
+          },
+          "repeats_identical": true,
+          "creator_models": [
+            "gemini:gemini-3.5-flash-lite"
+          ],
+          "candidate_pass_rate": 0.3,
+          "strategy_fit": -4.25,
+          "topics": [
+            "sports",
+            "current_affairs",
+            "other",
+            "entertainment",
+            "entertainment",
+            "sports",
+            "entertainment",
+            "current_affairs"
+          ]
+        },
+        {
+          "clues": [
+            {
+              "answer": "BITCOIN",
+              "clue": "What prominent cryptocurrency lost almost half of its value in dollar terms during 2026?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "CORAL",
+              "clue": "What marine organisms did Stanford researchers find a way to reverse bleaching in?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "LESTAT",
+              "clue": "Which vampire character became a glam-rock star in the third season of Anne Rice's adapted series?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "SIESTA",
+              "clue": "What afternoon nap tradition does a working parent praise as self-care?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "BAYER",
+              "clue": "Which drug company announced it would resume free early access schemes for cancer patients?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "KIKI",
+              "clue": "What is the first name of the 13-year-old witch in the 1989 Studio Ghibli film set in Koriko?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "SHANAHAN",
+              "clue": "What is the surname of the 49ers head coach who has a 0-6 record against Andy Reid\u2019s Chiefs?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "MACRON",
+              "clue": "What is the surname of the French leader who accused the US of violating international law over Cuba?",
+              "solve_rate": 1.0
+            }
+          ],
+          "rejected_by_reviewer": 15,
+          "rejected_as_unclear": 15,
+          "date": "2026-12-28",
+          "solved_without_any_news": [
+            8,
+            8,
+            8
+          ],
+          "solved_article_only": [
+            3,
+            5,
+            4
+          ],
+          "mean_loss": 3.75,
+          "mean_solved": {
+            "sports_fan": 8,
+            "entertainment_fan": 8,
+            "current_affairs_fan": 8
+          },
+          "repeats_identical": true,
+          "creator_models": [
+            "gemini:gemini-3.5-flash-lite"
+          ],
+          "candidate_pass_rate": 0.26,
+          "strategy_fit": -5.875,
+          "topics": [
+            "current_affairs",
+            "other",
+            "entertainment",
+            "other",
+            "current_affairs",
+            "entertainment",
+            "sports",
+            "current_affairs"
+          ]
+        },
+        {
+          "clues": [
+            {
+              "answer": "AXIOS",
+              "clue": "Which news site was told by US sources in May that Cuba had acquired more than 300 drones from Russia and Iran?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "SEATTLE",
+              "clue": "In which city's Pioneer Square did Alexander Abnos watch England v Mexico during the 2026 World Cup?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "CROSBY",
+              "clue": "What is the surname of the legendary singer who topped the US album chart nearly 69 years after his previous No 1?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "MADURO",
+              "clue": "What is the surname of the authoritarian leader whose government in Venezuela was captured by the US?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "BAYER",
+              "clue": "Which German drug company resumed its free early access scheme for cancer drugs after a VAT rule change?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "BRAZIL",
+              "clue": "Which country, as Latin America's largest democracy, strongly denounced the US military attack on Cuba?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "RIZZLE",
+              "clue": "What is the first word of the UK music duo name associated with podcast host Jordan Stephens?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "FULHAM",
+              "clue": "Which football club considered V\u00edtor Pereira as a replacement for under-fire manager \u00c1lvaro Arbeloa?",
+              "solve_rate": 1.0
+            }
+          ],
+          "rejected_by_reviewer": 55,
+          "rejected_as_unclear": 6,
+          "date": "2026-12-28",
+          "solved_without_any_news": [
+            5,
+            5,
+            6
+          ],
+          "solved_article_only": [
+            5,
+            5,
+            6
+          ],
+          "mean_loss": 3.75,
+          "mean_solved": {
+            "sports_fan": 8,
+            "entertainment_fan": 8,
+            "current_affairs_fan": 8
+          },
+          "repeats_identical": true,
+          "creator_models": [
+            "gemini:gemini-3.5-flash-lite"
+          ],
+          "candidate_pass_rate": 0.17,
+          "strategy_fit": -6.875,
+          "topics": [
+            "current_affairs",
+            "sports",
             "entertainment",
             "current_affairs",
             "current_affairs",
             "current_affairs",
-            "sports",
-            "other",
             "entertainment",
             "sports"
           ]
         },
         {
-          "date": "2026-12-30",
+          "clues": [
+            {
+              "answer": "GEMINI",
+              "clue": "Which AI models had their underlying code stolen by hackers from a testing environment?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "BASF",
+              "clue": "Which major petrochemical company joined Ineos and Dow in generating significant toxic air emissions?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "BURNHAM",
+              "clue": "What is the surname of the UK prime minister who stated that the UK cannot support US strikes on Cuba?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "HOSKINS",
+              "clue": "What is the surname of the star of the 1993 Super Mario Bros film who lamented playing King Lear?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "IFANS",
+              "clue": "What is the surname of the actor starring alongside Laura Linney in the Parkinson's romcom Onwards and Sideways?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "MINK",
+              "clue": "Which predatory American animal caused the decline of water voles along the River Wey before an eradication programme?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "LAMBRINI",
+              "clue": "What cheap brand of perry was mixed with cheap spirits and Ribena to form a 'cocktail of dreams' at a disastrous 23rd birthday party?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "DAVIS",
+              "clue": "What is the surname of the 10-time NBA All-Star acquired by the Golden State Warriors in a blockbuster trade?",
+              "solve_rate": 1.0
+            }
+          ],
+          "rejected_by_reviewer": 59,
+          "rejected_as_unclear": 10,
+          "date": "2026-12-29",
           "solved_without_any_news": [
-            4,
+            3,
             3,
             3
           ],
+          "solved_article_only": [
+            4,
+            5,
+            4
+          ],
+          "mean_loss": 3.75,
+          "mean_solved": {
+            "sports_fan": 8,
+            "entertainment_fan": 8,
+            "current_affairs_fan": 8
+          },
+          "repeats_identical": true,
           "creator_models": [
             "gemini:gemini-3.5-flash-lite"
           ],
-          "candidate_pass_rate": 0.57,
-          "strategy_fit": -3.625,
+          "candidate_pass_rate": 0.11,
+          "strategy_fit": -4.75,
           "topics": [
             "current_affairs",
+            "other",
             "current_affairs",
             "entertainment",
             "entertainment",
+            "other",
+            "other",
+            "sports"
+          ]
+        },
+        {
+          "clues": [
+            {
+              "answer": "BASF",
+              "clue": "Which German chemical company was named alongside Ineos and Dow for releasing toxic pollution?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "NASH",
+              "clue": "What is the surname of the British bobsleigh gold medalist who partnered Robin Dixon in 1964?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "HAVANA",
+              "clue": "In which Cuban capital city did the United States launch missile attacks that prompted international diplomatic reactions?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "WEY",
+              "clue": "What river in Hampshire and Surrey has seen the reintroduction of water voles?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "ELDEN",
+              "clue": "What is the first word of the FromSoftware dark fantasy role-playing game being adapted into an expensive A24 film?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "BALFE",
+              "clue": "What is the surname of the actress who plays Louise in Andrew Haigh\u2019s western drama A Long Winter?",
+              "solve_rate": 0.33
+            },
+            {
+              "answer": "DONALD",
+              "clue": "What is the first name of the US president who launched military strikes on Cuba?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "ANFIELD",
+              "clue": "At which Liverpool football stadium did Arsenal last secure an away win in the league prior to December?",
+              "solve_rate": 1.0
+            }
+          ],
+          "rejected_by_reviewer": 17,
+          "rejected_as_unclear": 16,
+          "date": "2026-12-29",
+          "solved_without_any_news": [
+            7,
+            7,
+            7
+          ],
+          "solved_article_only": [
+            2,
+            3,
+            2
+          ],
+          "mean_loss": 3.083,
+          "mean_solved": {
+            "sports_fan": 7,
+            "entertainment_fan": 8,
+            "current_affairs_fan": 7
+          },
+          "repeats_identical": true,
+          "creator_models": [
+            "gemini:gemini-3.5-flash-lite"
+          ],
+          "candidate_pass_rate": 0.26,
+          "strategy_fit": -2.0,
+          "topics": [
+            "other",
             "sports",
+            "current_affairs",
+            "other",
+            "entertainment",
+            "entertainment",
+            "current_affairs",
+            "sports"
+          ]
+        },
+        {
+          "clues": [
+            {
+              "answer": "MUSTARD",
+              "clue": "Which yellow condiment did an Australian shopper rank and review alongside 268 other supermarket products in 2026?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "TRAITORS",
+              "clue": "What is the last word of the reality TV show's title analysed by Prof Hannah Fry in a new BBC special?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "CHIESA",
+              "clue": "Which Italian forward scored with his first touch in Liverpool's dramatic five-goal comeback win against Aston Villa?",
+              "solve_rate": 0.33
+            },
+            {
+              "answer": "COATES",
+              "clue": "What is the surname of the Bet365 billionaire who awarded herself \u00a3276m in pay and dividends?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "CUBA",
+              "clue": "Name the Caribbean island nation targeted by US military strikes on a military base in Havana this Christmas.",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "ALDI",
+              "clue": "Name the supermarket chain whose festive takings flatlined in Great Britain despite a record 65m transactions.",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "TAYLOR",
+              "clue": "What is the surname of the darts champion whose record for the oldest world title holder was chased by Gary Anderson?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "SNAP",
+              "clue": "Name the social media company that agreed to pay up to $500m to settle a child privacy lawsuit.",
+              "solve_rate": 1.0
+            }
+          ],
+          "rejected_by_reviewer": 14,
+          "rejected_as_unclear": 2,
+          "date": "2026-12-30",
+          "solved_without_any_news": [
+            7,
+            6,
+            4
+          ],
+          "solved_article_only": [
+            5,
+            3,
+            5
+          ],
+          "mean_loss": 3.083,
+          "mean_solved": {
+            "sports_fan": 8,
+            "entertainment_fan": 7,
+            "current_affairs_fan": 7
+          },
+          "repeats_identical": true,
+          "creator_models": [
+            "gemini:gemini-3.5-flash-lite"
+          ],
+          "candidate_pass_rate": 0.31,
+          "strategy_fit": -6.625,
+          "topics": [
+            "other",
+            "entertainment",
+            "sports",
+            "current_affairs",
+            "current_affairs",
+            "current_affairs",
+            "sports",
+            "current_affairs"
+          ]
+        },
+        {
+          "clues": [
+            {
+              "answer": "CHIESA",
+              "clue": "Which Liverpool player scored with his first touch in a five-goal comeback win against Aston Villa?",
+              "solve_rate": 0.33
+            },
+            {
+              "answer": "COATES",
+              "clue": "Give the surname of the billionaire Bet365 tycoon who awarded herself \u00a3276m in pay and dividends.",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "EFIRA",
+              "clue": "What is the surname of the actor who felt insecure about her acting and became 'the French Cameron Diaz'?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "ALLIANA",
+              "clue": "What is the surname of the president of Paraguay who declared a 'climate catastrophe' due to displacement from rainfall?",
+              "solve_rate": 0.0
+            },
+            {
+              "answer": "LIDL",
+              "clue": "Which rival discount supermarket chain increased its market share to 8.5% while Aldi slipped?",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "ALUKO",
+              "clue": "What is the surname of the caretaker charge managing Ipswich as they end 2026 at the bottom of the Premier League?",
+              "solve_rate": 0.33
+            },
+            {
+              "answer": "CUBA",
+              "clue": "Name the Caribbean island targeted by Donald Trump in a controversial Christmas military strike.",
+              "solve_rate": 1.0
+            },
+            {
+              "answer": "WEGOVY",
+              "clue": "Name one of the GLP-1 weight-loss medications that experts warned people should not purchase from unregulated online sellers.",
+              "solve_rate": 0.0
+            }
+          ],
+          "rejected_by_reviewer": 9,
+          "rejected_as_unclear": 7,
+          "date": "2026-12-30",
+          "solved_without_any_news": [
+            2,
+            2,
+            2
+          ],
+          "solved_article_only": [
+            3,
+            2,
+            4
+          ],
+          "mean_loss": 1.917,
+          "mean_solved": {
+            "sports_fan": 6,
+            "entertainment_fan": 4,
+            "current_affairs_fan": 4
+          },
+          "repeats_identical": true,
+          "creator_models": [
+            "gemini:gemini-3.5-flash-lite"
+          ],
+          "candidate_pass_rate": 0.39,
+          "strategy_fit": -4.375,
+          "topics": [
+            "sports",
+            "current_affairs",
+            "entertainment",
+            "other",
+            "current_affairs",
             "sports",
             "current_affairs",
             "other"
@@ -259,9 +1349,11 @@
     }
   },
   "loss_gain_by_date": {
-    "2026-12-29": 1.195,
-    "2026-12-30": -0.417
+    "2026-12-27": 0.167,
+    "2026-12-28": -0.333,
+    "2026-12-29": -1.167,
+    "2026-12-30": 0.25
   },
   "verdict": "Inconclusive: the result differs between dates.",
-  "caveat": "Only 2 dates; this is not a significance test."
+  "caveat": "Only 4 dates; this is not a significance test."
 }

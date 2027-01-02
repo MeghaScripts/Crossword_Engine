@@ -2,6 +2,7 @@
 import json
 import logging
 import os
+import re
 import time
 import urllib.error
 import urllib.parse
@@ -66,13 +67,27 @@ def _fetch_guardian(day: str) -> list[dict]:
 PROVIDERS = {"guardian": _fetch_guardian}
 
 
+def _old_story(url: str, day: str) -> bool:
+    """True if the address shows the story first appeared well before `day`.
+    The publication date can move when a story is updated. One day either side
+    is allowed, because addresses follow the local date of the newsroom."""
+    match = re.search(r"/(\d{4})/([a-z]{3})/(\d{2})/", url)
+    if not match:
+        return False
+    try:
+        first = datetime.strptime("-".join(match.groups()), "%Y-%b-%d").date()
+    except ValueError:
+        return False
+    return abs((first - date.fromisoformat(day)).days) > 1
+
+
 def clean(articles: list[dict], day: str) -> list[dict]:
     """Keep only articles from `day`, without duplicate URLs or titles."""
     seen: set[str] = set()
     kept = []
     for article in articles:
         keys = {article["url"], article["title"].strip().lower()}
-        if article["published_date"] != day or keys & seen:
+        if article["published_date"] != day or keys & seen or _old_story(article["url"], day):
             continue
         seen |= keys
         kept.append(article)
