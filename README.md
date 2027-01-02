@@ -79,3 +79,8 @@ Terminal 2: `pip install -r requirements.txt` once, then `streamlit run app.py`
 The first page, **Live agents**, shows which agent is working, the clues, what each reader
 guessed and what the learner changed. It only reads `outputs/activity.jsonl`, so it makes
 no model calls.
+
+## Submitted final puzzles
+They used the models set in .env.example and these dates:
+
+    python run_final.py --dates 2026-12-21 2026-12-31 2027-01-01
